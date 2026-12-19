@@ -1,77 +1,55 @@
 <script setup lang="ts">
-import { onUnmounted, ref } from 'vue'
-import { L, calls } from '../catalog'
+import { L, calls, site } from '../catalog'
 import Icon from '../components/Icon.vue'
-const patterns = { tap: 'x.x.x.x.', fast: 'xxxxxxxx', hit: '..x...x.', jump: '..↑...↑.', clap: 'x..xx...', ppph: 'x...xx↑.' }
-const steps = ['1', '&', '2', '&', '3', '&', '4', '&']
-const reading = [
-  ['timesShort', 'times', 'repeat'],
-  ['railShort', 'rail', 'waves'],
-  ['notesShort', 'voices', 'sing'],
+
+const videos = ['youtube', 'bilibili'] as const
+const notices = ['venueRules', 'seating', 'cheering'] as const
+const etiquette = ['seats', 'voice', 'lights', 'recording']
+const actions = [
+  'tap', 'fast', 'hit', 'jump', 'raise', 'clap', 'ppph', 'alert',
+  'sing', 'reply', 'choreo', 'wave', 'special',
 ]
-const beat = ref(-1)
-let timer = 0
-function toggle() {
-  if (beat.value >= 0) {
-    clearInterval(timer)
-    beat.value = -1
-    return
-  }
-  const began = performance.now()
-  beat.value = 0
-  timer = window.setInterval(
-    () => (beat.value = Math.floor(((performance.now() - began) * 180) / 60000) % 8),
-    32,
-  )
-}
-onUnmounted(() => clearInterval(timer))
 </script>
 <template>
   <section class="listing guide">
     <div class="list-title">
       <h1>{{ L.guide }}</h1>
     </div>
-    <div class="lessons">
-      <div class="paper training">
-        <div class="lessonTitle">
-          <h2>{{ L.counting }}</h2>
-          <small>{{ L.example }}</small>
-          <button id="countIn" data-do="countIn" :aria-pressed="beat >= 0" @click="toggle">
-            <Icon :name="beat >= 0 ? 'pause' : 'play'" :size="14" />{{ beat >= 0 ? L.stopDemo : L.startDemo }}
-          </button>
-        </div>
-        <div class="rhythm">
-          <b>90 BPM</b><b v-for="(v, i) in steps" :key="i" :class="{ now: beat === i }">{{ v }}</b>
-          <template v-for="(seq, k) in patterns" :key="k">
-            <span :class="['cue', k]"><Icon :name="k" :size="16" />{{ calls[k][0] }}</span>
-            <i v-for="(c, i) in seq" :key="i" :class="[c === '.' ? 'rest' : k, { now: beat === i }]">{{
-              c === '↑' ? c : ''
-            }}</i>
-          </template>
-        </div>
-        <p class="muted">{{ L.guideNote }}</p>
+    <section class="paper lesson">
+      <div>
+        <h2>{{ L.officialGuide }}</h2>
+        <p>{{ L.lessonIntro }}</p>
       </div>
-      <div class="paper reading">
-        <h2>{{ L.reading }}</h2>
-        <div v-for="[a, b, i] in reading" :key="a">
-          <Icon :name="i" />
-          <div>
-            <b>{{ L[a] }}</b>
-            <p>{{ L[b] }}</p>
-          </div>
-        </div>
+      <div class="videos">
+        <a v-for="key in videos" :key="key" :href="site.guideLinks[key]" target="_blank" rel="noopener noreferrer">
+          <Icon name="play" :size="15" />
+          <span>{{ L[key] }}<small>{{ L[key + 'Credit'] }}</small></span>
+          <Icon name="external" :size="15" />
+        </a>
       </div>
-    </div>
+    </section>
+
     <h2 class="subTitle">{{ L.actions }}</h2>
+    <p class="guideIntro">{{ L.actionIntro }}</p>
     <div class="paper glossary">
-      <article v-for="([title, desc], kind) in calls" :key="kind">
-        <div class="cue" :class="kind"><Icon :name="kind" :size="17" />{{ title }}</div>
-        <p>{{ desc }}</p>
+      <article v-for="kind in actions" :key="kind">
+        <h3 class="cue" :class="kind"><Icon :name="kind" :size="17" />{{ calls[kind][0] }}</h3>
+        <p>{{ calls[kind][1] }}</p>
       </article>
     </div>
+
     <h2 class="subTitle">{{ L.rules }}</h2>
-    <ul class="rules">
-      <li v-for="n in 3" :key="n">{{ L['etiquette' + n] }}</li>
-    </ul>
+    <p class="guideIntro">{{ L.rulesIntro }}</p>
+    <div class="paper rules">
+      <article v-for="key in etiquette" :key="key">
+        <h3>{{ L[key + 'Title'] }}</h3>
+        <p>{{ L[key + 'Rule'] }}</p>
+      </article>
+      <div class="notices">
+        <a v-for="key in notices" :key="key" :href="site.guideLinks[key]" class="link" target="_blank" rel="noopener noreferrer">
+          {{ L[key] }} <Icon name="external" :size="14" />
+        </a>
+      </div>
+    </div>
   </section>
 </template>

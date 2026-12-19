@@ -28,6 +28,7 @@ export interface Song {
   units: string[]
   aliases: string[]
   cover: string
+  callGroups: string[]
   appearances: Appearance[]
   editions: Appearance[]
   keys: string[]
@@ -87,8 +88,10 @@ export interface Catalog {
     defaultTrack: string
     legacySongIds?: Record<string, string>
     defaultLocale: string
+    guideLinks: Record<'youtube' | 'bilibili' | 'venueRules' | 'seating' | 'cheering', string>
     locales: string[]
     pageSize: Record<ViewMode, number>
+    callGroups: Record<string, string[]>
     series: Record<string, string>
     teams: Record<string, [string, string]>
   }

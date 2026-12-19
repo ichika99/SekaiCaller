@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-166",
+  "date": "2026-12-19",
+  "recording": "https://music.163.com/song?id=2019337031",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2019337031&lv=-1",
+  "draft": [
+    {
+      "id": "live",
+      "url": "https://note.com/sunny__32_/n/nbdcb3b21d64f",
+      "note": "依 5th 现场手记与民间分声逐处区分领唱和短答，第一轮接歌いたい，第二轮接踊りたい，末轮让出主唱拖腔。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "对照民间整理的带喊、分句和各轮短答，落点以本站全曲为准。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/3337954",
+      "note": "对照另一份同阵容分行歌词，核查重复句与首尾。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-166_Glory Steady Go!.m4a",
+      "note": "听齐喊、数拍、三轮 Wake up 和 Stand up 的后声与桥段掌声，末轮保留独白，最后いぇい停手。"
+    }
+  ]
+}

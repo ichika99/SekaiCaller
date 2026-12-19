@@ -5,6 +5,13 @@
     "im-mine": "pjsk-368"
   },
   "defaultLocale": "zh-CN",
+  "guideLinks": {
+    "youtube": "https://www.youtube.com/watch?v=iOFCa8N7eZY",
+    "bilibili": "https://www.bilibili.com/video/BV1xcxFeYEH5/",
+    "venueRules": "https://pjsekai.sega.jp/colorfullive/5th-frontier/guideline.html",
+    "seating": "https://pjsekai.sega.jp/colorfullive/5th-frontier/schedule-and-ticket.html",
+    "cheering": "https://pjsekai.sega.jp/colorfullive/2nd-will/info/20221222.html"
+  },
   "locales": [
     "zh-CN",
     "en"
@@ -12,6 +19,11 @@
   "pageSize": {
     "list": 20,
     "grid": 48
+  },
+  "callGroups": {
+    "voice": ["sing", "reply"],
+    "ppph": ["ppph", "alert"],
+    "motion": ["choreo", "wave", "clap", "special"]
   },
   "series": {
     "colorful": "COLORFUL LIVE",
@@ -442,6 +454,83 @@
       "duration": 199.787,
       "bytes": 4895276,
       "sha256": "ee2b0dca700160f4547532b2ef48d49f1b3b4f1f4b8ce3162636ce3135f6c5ae"
+    },
+    {
+      "id": "pjsk-520",
+      "file": "pjsk-520_透明エレジー.m4a",
+      "duration": 261.45,
+      "bytes": 5345663,
+      "sha256": "0f4d0f5ec79ff33e2c0c99fc31e8784f722ef14a550718282b2cdbfe1a6a718e"
+    },
+    {
+      "id": "pjsk-499",
+      "file": "pjsk-499_混沌ブギ.m4a",
+      "duration": 153.53,
+      "bytes": 3118474,
+      "sha256": "bbc0dceff8c995cbd18714c2ff630f10988d2908945880d459bdad7ece11094f"
+    },
+    {
+      "id": "pjsk-560",
+      "file": "pjsk-560_アイリッド.m4a",
+      "duration": 186.633,
+      "bytes": 4529306,
+      "sha256": "fd416ee7394687781dcac417e165314c2accf24116368b2c642cf4c86d3cc5fa"
+    },
+    {
+      "id": "pjsk-356",
+      "file": "pjsk-356_リアライズ.m4a",
+      "duration": 159.333,
+      "bytes": 3854106,
+      "sha256": "1a300b40330a85f5abcadfbd7e57bcdeeed38a613e650fa0b52c538768321716"
+    },
+    {
+      "id": "pjsk-521",
+      "file": "pjsk-521_オーバーライド.m4a",
+      "duration": 138.1,
+      "bytes": 2811218,
+      "sha256": "e7073950afa546345a6debf71312774490d276bcc8d03c41d1588ad187b5a1ac"
+    },
+    {
+      "id": "pjsk-582",
+      "file": "pjsk-582_アンチユー.m4a",
+      "duration": 208.0,
+      "bytes": 5008159,
+      "sha256": "9e23788c19f8d71c81e0e41e74a8f22af8f93453fcced63aed1cfd88d3e6aeb6"
+    },
+    {
+      "id": "pjsk-500",
+      "file": "pjsk-500_余花にみとれて.m4a",
+      "duration": 283.093,
+      "bytes": 6846747,
+      "sha256": "d0e85b7687bc3d0bae14d2fb071aea7e8e6ef7410d6b20f6ddc45b0ae35ac290"
+    },
+    {
+      "id": "pjsk-353",
+      "file": "pjsk-353_キティ.m4a",
+      "duration": 210.282,
+      "bytes": 5603631,
+      "sha256": "f9d3fdf9c518c575491cf53d9d381a5099a7c94e9583abd55c63758e98d5a79d"
+    },
+    {
+      "id": "pjsk-166",
+      "file": "pjsk-166_Glory Steady Go!.m4a",
+      "duration": 239.0,
+      "bytes": 5741816,
+      "sha256": "3741b00c45e13e9e866ed3d803e940f6f4b1452e388b155be97b91f98f3d6994"
+    },
+    {
+      "id": "pjsk-429",
+      "file": "pjsk-429_はぐ.m4a",
+      "duration": 161.0,
+      "bytes": 3909781,
+      "sha256": "d4c8aeafe145e21ce541a1f81c0d7ab2a5f840c2b353f3554f96915351040d51"
+    },
+    {
+      "id": "pjsk-257",
+      "file": "pjsk-257_てらてら.m4a",
+      "duration": 198.826,
+      "bytes": 2625949,
+      "sha256": "8ca593503562fbe74ef1f28663aeb0f06c39541cfd78fe235a3350dd78ad81cd"
     }
   ]
 }

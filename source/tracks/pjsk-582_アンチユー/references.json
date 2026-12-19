@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-582",
+  "date": "2026-12-19",
+  "recording": "https://music.163.com/song?id=2743471299",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2743471299&lv=-1",
+  "draft": [
+    {
+      "id": "live",
+      "url": "https://note.com/sunny__32_/n/nbdcb3b21d64f",
+      "note": "手记列出两轮英语短答、マンマミーヤ、ルララ与落副歌手拍。末轮选有指向的ジャンピン句。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "对照民间整理的带喊、分句和各轮短答，落点以本站全曲为准。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/25333724",
+      "note": "对照另一份同阵容分行歌词，核查重复句与首尾。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-582_アンチユー.m4a",
+      "note": "分声道核对 Clap 后三掌的短间距，弱段则跟稳定的单拍掌声。末句只跟拟声合唱。"
+    }
+  ]
+}

@@ -72,6 +72,13 @@ export function buildContent(){
     }else if(bundleAudio)throw Error('缺少发布所需的全曲 assets/'+t.file)
     compiled.set(t.id,compileTrack(t,stem,dictionaries[site.defaultLocale].calls))
   }
+  const groups=Object.keys(site.callGroups)
+  for(const song of catalog.songs){
+    const track=compiled.get(song.id)
+    const cues=track?.reviewed?.cues ?? track?.draft.cues ?? []
+    const kinds=new Set(cues.map(c=>c.kind))
+    song.callGroups=groups.filter(key=>site.callGroups[key].some(kind=>kinds.has(kind)))
+  }
   const out=file('.generated/')
   if(fs.existsSync(out)){
     assert(!fs.lstatSync(file('.generated')).isSymbolicLink()&&fs.existsSync(new URL('data/catalog.json',out)), '未知的 .generated 目录')

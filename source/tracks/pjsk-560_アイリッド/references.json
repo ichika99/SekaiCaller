@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-560",
+  "date": "2026-12-19",
+  "recording": "https://music.163.com/song?id=3374340128",
+  "lyrics": "https://lrclib.net/api/get/36743706",
+  "draft": [
+    {
+      "id": "live",
+      "url": "https://note.com/sunny__32_/n/nbdcb3b21d64f",
+      "note": "按手记核对两组 Great job 与两轮 Yeah。弱副歌末句按原声改正分行稿误听的英语。"
+    },
+    {
+      "id": "words",
+      "url": "https://music.163.com/api/song/lyric?id=3374340128&lv=-1",
+      "note": "对照另一份同阵容分行歌词，核查重复句与首尾。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-560_アイリッド.m4a",
+      "note": "序唱与回归主旋律前各有双音短答，开头三声 Yeah，最后一组多出第四声，手部先收。"
+    }
+  ]
+}

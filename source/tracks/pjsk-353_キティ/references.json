@@ -1,0 +1,35 @@
+{
+  "songId": "pjsk-353",
+  "date": "2026-12-19",
+  "recording": "https://www.bilibili.com/video/BV1Ph4y1n7WG/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2094458243&lv=-1",
+  "draft": [
+    {
+      "id": "live",
+      "url": "https://note.com/sunny__32_/n/nbdcb3b21d64f",
+      "note": "手记与民间谱核对两轮接唱和英语数拍。器乐段按手记选反拍上击，Ooh yeah 只唱第一轮。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "对照民间整理的带喊、分句和各轮短答，落点以本站全曲为准。"
+    },
+    {
+      "id": "mv",
+      "url": "https://www.youtube.com/watch?v=l-OtSO4dsLM",
+      "note": "核对完整 2DMV 与演唱者署名，按 MV 片头对齐首句。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/5178533",
+      "note": "对照另一份同阵容分行歌词，核查重复句与首尾。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-353_キティ.m4a",
+      "note": "以 MV 起始吸气对齐首句。对照两次「旋律」附近的切分掌声和四声数拍，手声间预留换势。"
+    }
+  ]
+}

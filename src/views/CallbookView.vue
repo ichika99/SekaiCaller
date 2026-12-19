@@ -157,6 +157,9 @@ onBeforeUnmount(() => window.removeEventListener('resize', align))
           <div class="credit">
             {{ song.artist }} <span>·</span> {{ song.units.map((k) => teams[k]).join(' / ') }}
           </div>
+          <div v-if="song.callGroups.length" class="callGroups" role="group" :aria-label="L.callGroup">
+            <span v-for="k in song.callGroups" :key="k" :class="k">{{ L['group.' + k] }}</span>
+          </div>
           <a
             v-if="origin"
             class="origin"

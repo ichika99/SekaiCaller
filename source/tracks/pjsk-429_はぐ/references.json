@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-429",
+  "date": "2026-12-19",
+  "recording": "https://music.163.com/song?id=2148749221",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2148749221&lv=-1",
+  "draft": [
+    {
+      "id": "live",
+      "url": "https://note.com/sunny__32_/n/nbdcb3b21d64f",
+      "note": "5th 手记未列接声，保留独唱与钢琴段，以钢琴重音和反拍编排手轨。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/11170911",
+      "note": "对照另一份同阵容分行歌词，核查重复句与首尾。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-429_はぐ.m4a",
+      "note": "检查钢琴起手、弱副歌到末副歌的变密与尾句延长，空出的琴声单独抬棒。"
+    }
+  ]
+}

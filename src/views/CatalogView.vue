@@ -29,6 +29,7 @@ const units = Object.keys(teams).filter((u) => songs.some((s) => s.units.include
 const q = ref(''),
   unit = ref(''),
   live = ref(''),
+  callGroup = ref(''),
   ready = ref(false)
 const view = ref<ViewMode>(loadPref('view', 'list') === 'grid' ? 'grid' : 'list')
 const page = ref(1),
@@ -43,6 +44,7 @@ const matches = computed(() => {
         r < 99 &&
         (!unit.value || s.units.includes(unit.value)) &&
         (!live.value || s.editions.some((a) => seriesId(a.show) === live.value)) &&
+        (!callGroup.value || s.callGroups.includes(callGroup.value)) &&
         (!ready.value || readyFor(s)),
     )
   const k = sort.value
@@ -71,7 +73,7 @@ const links = (s: Song) => {
   const first = s.editions.find((a) => seriesId(a.show) === live.value)
   return (first ? [first, ...s.editions.filter((a) => a !== first)] : s.editions).slice(0, 2)
 }
-watch([q, unit, live, ready], () => (page.value = 1))
+watch([q, unit, live, callGroup, ready], () => (page.value = 1))
 function setView(next: ViewMode) {
   const first = (page.value - 1) * size.value
   view.value = next
@@ -88,7 +90,7 @@ function go(n: number) {
   window.scrollTo(0, 0)
 }
 function reset() {
-  q.value = unit.value = live.value = ''
+  q.value = unit.value = live.value = callGroup.value = ''
   ready.value = false
   sort.value = 'default'
   asc.value = true
@@ -138,14 +140,20 @@ function reset() {
     </div>
     <div class="filters">
       <SearchBox id="q" v-model="q" :label="L.query" />
-      <select id="unit" v-model="unit" :aria-label="L.unit">
-        <option value="">{{ L.allUnits }}</option>
-        <option v-for="k in units" :key="k" :value="k">{{ teams[k] }}</option>
-      </select>
-      <select id="live" v-model="live" :aria-label="L.edition">
-        <option value="">{{ L.allShows }}</option>
-        <option v-for="[k, v] in editions" :key="k" :value="k">{{ v }}</option>
-      </select>
+      <div class="filterSelects">
+        <select id="unit" v-model="unit" :aria-label="L.unit">
+          <option value="">{{ L.allUnits }}</option>
+          <option v-for="k in units" :key="k" :value="k">{{ teams[k] }}</option>
+        </select>
+        <select id="live" v-model="live" :aria-label="L.edition">
+          <option value="">{{ L.allShows }}</option>
+          <option v-for="[k, v] in editions" :key="k" :value="k">{{ v }}</option>
+        </select>
+        <select id="callGroup" v-model="callGroup" :aria-label="L.callGroup">
+          <option value="">{{ L.allCallGroups }}</option>
+          <option v-for="k in Object.keys(site.callGroups)" :key="k" :value="k">{{ L['group.' + k] }}</option>
+        </select>
+      </div>
       <label class="check"><input type="checkbox" id="ready" v-model="ready" />{{ L.ready }}</label
       ><button data-do="reset" class="link" @click="reset">{{ L.reset }}</button>
     </div>

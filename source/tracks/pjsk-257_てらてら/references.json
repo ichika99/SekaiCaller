@@ -1,0 +1,35 @@
+{
+  "songId": "pjsk-257",
+  "date": "2026-12-19",
+  "recording": "https://www.bilibili.com/video/BV1XG41187jZ/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2057797339&lv=-1",
+  "draft": [
+    {
+      "id": "live",
+      "url": "https://note.com/sunny__32_/n/nbdcb3b21d64f",
+      "note": "开头和弱段的手拍、两段主歌末句、桥段两轮跟喊均参考手记。过门和尾奏里跳按反拍选八击。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "对照民间整理的带喊、分句和各轮短答，落点以本站全曲为准。"
+    },
+    {
+      "id": "mv",
+      "url": "https://www.youtube.com/watch?v=diDsFjpV8yw",
+      "note": "核对完整 2DMV 与演唱者署名，按 MV 片头对齐首句。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/5178493",
+      "note": "对照另一份同阵容分行歌词，核查重复句与首尾。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-257_てらてら.m4a",
+      "note": "核对左右差声道的掌声和底鼓错位，桥段在主唱收声后接入，末轮第四组缩短，预留换手。"
+    }
+  ]
+}

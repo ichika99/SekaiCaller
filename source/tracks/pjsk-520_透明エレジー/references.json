@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-520",
+  "date": "2026-12-19",
+  "recording": "https://www.bilibili.com/video/BV1bfmBBVE9u/?t=2564",
+  "lyrics": "https://lrclib.net/api/get/8952471",
+  "draft": [
+    {
+      "id": "live",
+      "url": "https://note.com/sunny__32_/n/nbdcb3b21d64f",
+      "note": "现场手记提及首段合いの手、题名收句和尾奏。第一组按台上示范四次，尾奏八次是练习编排。"
+    },
+    {
+      "id": "program",
+      "url": "https://columbia.jp/projectsekai/",
+      "note": "对照发行方的 5th 曲序和组合，练习使用大阪夜场的现场编曲。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-520_透明エレジー.m4a",
+      "note": "5th 大阪夜场全曲，取连续音轨 2564 至 2825.45 秒，核对演唱、台词和尾奏。核对长前奏、第一处四声ハイ和「透明哀歌」收音，跟完末段鼓花后让出余响。"
+    }
+  ]
+}

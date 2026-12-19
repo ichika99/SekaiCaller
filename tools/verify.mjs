@@ -16,20 +16,29 @@ assert.equal(songsById.size,songs.length)
 assert.equal(new Set(shows.map(x=>x.id)).size,shows.length)
 const base=dictionaries[site.defaultLocale]
 const settings = catalog.cueSfx.defaults.cues
+for(const kinds of Object.values(site.callGroups)){
+  assert(kinds.length && kinds.every(kind=>Object.hasOwn(settings,kind)), '应援大类包含未知类型或为空')
+}
 assert.deepEqual(Object.keys(settings), Object.keys(base.calls))
 assert.deepEqual(Object.keys(catalog.hitTimeline.kinds).sort(), Object.keys(settings).sort())
+const hitColor = kind => catalog.hitTimeline.kinds[kind].color ?? catalog.hitTimeline.defaultHit.color
+const groups = [['tap','fast','hit','jump'], ['ppph','alert'], ['choreo','wave'], ['special']]
+for(const group of groups) assert.equal(new Set(group.map(hitColor)).size,1)
+assert.equal(new Set(groups.map(([kind])=>hitColor(kind))).size,groups.length)
 for (const [kind, value] of Object.entries(settings)) {
   assert.equal(value.visible, kind !== 'alert')
   assert.equal(value.sound, ['sing','reply','special','choreo'].includes(kind) ? null : !['tap','fast','raise'].includes(kind))
 }
 for(const d of Object.values(dictionaries)){
   for(const k of Object.keys(base))assert(d[k],k+' 缺少界面词条')
+  for(const key of Object.keys(site.callGroups))assert(d['group.'+key],key+' 缺少应援大类名称')
   assert.deepEqual(Object.keys(d.calls).sort(),Object.keys(base.calls).sort())
   assert.equal(typeof d.sectionTitle,'string')
   assert.equal(typeof d.sections,'object')
   for(const pair of Object.values(d.calls))assert(pair.length===2&&pair.every(Boolean))
 }
 for(const s of songs){
+  if(!available.includes(s.id))assert.deepEqual(s.callGroups,[],s.id+' 待补曲目不应有应援大类')
   assert(s.title&&s.artist&&s.units.length&&Array.isArray(s.aliases))
   assert(s.units.every(k=>site.teams[k]))
   assert(/^[a-z0-9-]+$/.test(s.id))
@@ -83,6 +92,8 @@ for(const id of available){
     }
   }
   const cues = (reviewed ?? draft).cues
+  const expectedGroups = Object.keys(site.callGroups).filter(key=>cues.some(c=>site.callGroups[key].includes(c.kind)))
+  assert.deepEqual(songsById.get(id).callGroups,expectedGroups,id+' 应援大类与生效谱面不符')
   const builtIn = new Set(cues.flatMap(c => c.kind === 'jump' ? c.hits :
     c.kind === 'ppph' ? c.hits.filter((_,i) => i % 4 === 3) : []))
   for (const c of cues.filter(c => c.kind === 'reply')) {
@@ -114,7 +125,15 @@ const deployedFiles=readdirSync(local('dist/'),{recursive:true,withFileTypes:tru
 assert(!deployedFiles.some(f=>f.isSymbolicLink()))
 for(const f of files)assert(existsSync(local('dist/'+f)))
 assert.equal(deployedFiles.filter(f=>f.isFile()).length,new Set(files).size)
+// The public lesson is also cited in private track notes. Only allow it in the guide.
+assert.equal(site.guideLinks.youtube, 'https://www.youtube.com/watch?v=iOFCa8N7eZY')
+for(const key of ['youtube','bilibili','venueRules','seating','cheering']){
+  assert.equal(new URL(site.guideLinks[key]).protocol,'https:')
+}
 for(const name of [...bundles,'data/catalog.json','index.html']){
-  assert(!/iOFCa8N7eZY|references\.json|source\/tracks\//.test(read('dist/'+name)))
+  const content = name === 'data/catalog.json'
+    ? JSON.stringify({...catalog, site: {...site, guideLinks: {...site.guideLinks, youtube: undefined}}})
+    : read('dist/'+name)
+  assert(!/iOFCa8N7eZY|references\.json|source\/tracks\//.test(content))
 }
 console.log('校验通过',songs.length,'首',shows.length,'场',shows.reduce((n,s)=>n+s.entries.length,0),'条节目',available.length,'份谱')

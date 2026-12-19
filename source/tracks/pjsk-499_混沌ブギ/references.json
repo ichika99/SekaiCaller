@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-499",
+  "date": "2026-12-19",
+  "recording": "https://www.bilibili.com/video/BV1bfmBBVE9u/?t=3056",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3329394103&lv=-1",
+  "draft": [
+    {
+      "id": "live",
+      "url": "https://note.com/sunny__32_/n/nbdcb3b21d64f",
+      "note": "手记只明确在 Get Down 之后尝试合いの手，前两次器乐段保留无声挥棒，初稿尾段按反拍编排八击。"
+    },
+    {
+      "id": "program",
+      "url": "https://columbia.jp/projectsekai/",
+      "note": "对照发行方的 5th 曲序和组合，练习使用大阪夜场的现场编曲。"
+    },
+    {
+      "id": "original",
+      "url": "https://www.youtube.com/watch?v=1Swg-aBO9eY",
+      "note": "核对第二轮变化、后半新增唱段与末句 Get Down。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-499_混沌ブギ.m4a",
+      "note": "5th 大阪夜场全曲，取连续音轨 3056.6 至 3210.13 秒，核对演唱、台词和尾奏。核对起唱、Get Down 长音后起势和末尾抽掉乐队的电子节奏，台上数词留给演唱者。复核去掉压住长音的第一击，最终七击。"
+    }
+  ]
+}

@@ -36,7 +36,7 @@ const points = computed(() =>
         height: h + 'px',
         margin: -h / 2 + 'px 0 0 ' + -w / 2 + 'px',
         top: (cfg.lanes[spec.lane] ?? cfg.lanes.hand).top,
-        background: spec.color,
+        background: cfg.kinds[kind]?.color ?? cfg.defaultHit.color,
         borderRadius: spec.radius,
       },
     }

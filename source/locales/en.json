@@ -37,6 +37,11 @@
   "query": "Title, alias or artist",
   "allUnits": "All groups",
   "allShows": "All editions",
+  "callGroup": "Call category",
+  "allCallGroups": "All calls",
+  "group.voice": "Vocals",
+  "group.ppph": "PPPH",
+  "group.motion": "Moves",
   "ready": "Ready",
   "reset": "Reset",
   "list": "List view",
@@ -166,79 +171,80 @@
   "continuous": "Continue {n}",
   "loadError": "Could not load this call sheet",
   "retry": "Retry",
-  "reading": "Reading the sheet",
+  "officialGuide": "Official cheering guide",
+  "lessonIntro": "Practice call and response with the Virtual Singers. Listen for the lead call, then join in with the answer.",
+  "youtube": "YouTube",
+  "youtubeCredit": "Official video",
+  "bilibili": "Bilibili",
+  "bilibiliCredit": "Fan reupload",
   "actions": "Motion and voice",
-  "counting": "Count along",
+  "actionIntro": "These are practice suggestions for our call sheets. The examples use four beats. Timing varies by song. At the show, follow the performers and join in if you like.",
   "rules": "At the venue",
-  "slow": "Slow",
-  "pattern": "Pattern",
-  "example": "4/4 examples",
-  "times": "Follow the dots for regular motions. Clap ×4 means four claps. PPPH ×4 means four complete patterns.",
+  "rulesIntro": "These tips draw on past COLORFUL LIVE notices. Check the rules for your date and ticket type before you go, and follow staff instructions at the venue.",
+  "seatsTitle": "Check your seating area",
+  "seatsRule": "In seated-only sections, stay seated even during the chorus. Keep light stick movements small and in front of you. Walk in line when entering or leaving.",
+  "voiceTitle": "Listen for the lead",
+  "voiceRule": "Vocal rules can vary between stops on the same tour. At quiet shows, stick to permitted gestures. When cheering is allowed, follow the lead and avoid unrelated shouts or loud noises.",
+  "lightsTitle": "Keep sightlines clear",
+  "lightsRule": "Keep fans and towels at chest height. Avoid wide or forceful swings. COLORFUL LIVE 5th asked fans to avoid light sticks 25 cm or longer, extra-bright models, and homemade or modified lights.",
+  "recordingTitle": "Put cameras away",
+  "recordingRule": "COLORFUL LIVE 5th banned recording equipment and laser pointers, as well as photos, audio and video taken on phones. Put your phone away before the show so the screen won’t distract others.",
+  "venueRules": "5th venue rules",
+  "seating": "5th seating",
+  "cheering": "2nd cheering update",
   "move.起跳": "Jump",
-  "rail": "A continuous motion is marked once. Follow the beat strip until the line on the right ends in a dot.",
-  "voices": "Pink cues are vocal. Sing the underlined words. Hand and voice cues can overlap.",
-  "guideNote": "Each number is one beat. & falls halfway between beats. Act on the lit steps and lift on ↑.",
-  "etiquette1": "Check the event rules. Stay quiet or seated where required.",
-  "etiquette2": "Keep your light stick close and others’ views clear. Put it away before clapping.",
-  "etiquette3": "Follow the lead and the crowd. Leave space for the singer and skip unmarked chants.",
-  "startDemo": "Start counting",
-  "stopDemo": "Stop counting",
-  "railShort": "Keep going",
-  "notesShort": "Vocals",
-  "timesShort": "Counts",
-  "dance": "Beat",
   "calls": {
     "hit": [
       "Ura hit",
-      "Use sparingly with a clear backbeat. Pull back on 1 and 3 and push forward on 2 and 4."
+      "Listen for the backbeat. Count to four, drawing the stick toward you on 1 and 3 and striking forward on 2 and 4. Count only the outward strokes. This move is usually silent."
     ],
     "jump": [
       "Ura lift",
-      "Common in fast intros, breaks and outros. Say Hai on each lift, even without a reply mark. You can keep your feet planted."
+      "In fast intros, breaks and outros, follow the backbeat as for the Ura hit. Strike upward and call Hai once on each lift. You can keep both feet planted. Skip the call at quiet shows."
     ],
     "tap": [
       "Forward swing",
-      "The usual stroke. Swing forward on each mark and return naturally. Fast songs may use half time."
+      "Relax your elbow and swing forward from the wrist. Let the tip reach the front on the beat, then draw it back. Try one swing per beat, or every other beat in a fast song."
     ],
     "fast": [
       "Fast swing",
-      "Use smaller, quicker forward strokes to follow the closely spaced marks in fast passages."
+      "Keep your elbow close and shorten each stroke. For two swings per beat, count “one and two and” and flick forward on each syllable. Leave room to draw back between strokes."
     ],
     "raise": [
       "Rise",
-      "Start low on each mark and slowly raise your light stick with the phrase. Lower it gently as the phrase ends."
+      "Start low and lift your stick gradually through a sustained note or phrase. Make one smooth lift for the whole note. Lower it gently at the end so you can start the next lift from low down."
     ],
     "ppph": [
       "PPPH",
-      "Often leads from a calmer pre-chorus into a big chorus. Sustain a soft Wu as you clap on 1, 3 and 3&, then lift and shout Hai on 4."
+      "One round goes “clap, clap-clap, Hai.” Hold a soft Wu as you clap on beat 1, beat 3 and halfway between 3 and 4. On 4, thrust your empty hand up and call Hai. PPPH ×4 means four rounds."
     ],
     "alert": [
       "Lead-in",
-      "Hai　Se-no　Hai-Hai-HaiHaiHaiHai. Two long calls and four short calls follow Se-no, usually before PPPH. Hidden by default."
+      "This call usually signals that PPPH is coming. Call “Hai　Se-no　Hai-Hai-HaiHaiHaiHai” with two long and four short Hai calls after Se-no. If you hear just せーの, wait for the next cue. Hidden by default."
     ],
     "sing": [
       "Sing along",
-      "Sing the underlined words with the vocalist and stop at the end of the line under them. Leave unmarked words to the lead."
+      "Match the singer’s melody and timing on the underlined words. Hold long notes together and stop where the underline ends. If only the last word is marked, wait for it before joining in."
     ],
     "reply": [
       "Reply",
-      "Follow the highlighted words. Answer in the gap or join a chant on the recording in unison. Say each word once."
+      "Listen for the gap after the lead call. For example, answer “Say yeah” with “Yeah.” If the recording already has a group chant, join it in unison and let the next beat pass without an echo."
     ],
     "clap": [
       "Clap",
-      "Clap once per mark. Follow the exact spacing, including quick pairs."
+      "Put your stick away first. Clap once per mark, listening to the gaps. For a quick pair followed by a pause, clap twice close together, then wait for the third. Clap ×4 means four claps."
     ],
     "choreo": [
       "Choreography",
-      "Mirror the moves demonstrated on stage, keeping clear of others."
+      "Copy the short dance phrase shown on stage. Watch the direction of the hands and the beat when the pose changes. In tight spaces, use just your fingers and wrists and stay in place."
     ],
     "wave": [
       "Wiper",
-      "When prompted on stage, sweep from side to side. Change direction at each mark. Left and right count as two."
+      "When the performers lead a side-to-side sweep, move your stick gently across your own space. Change direction at each mark. Left and right count as two sweeps. Stop with the performers."
     ],
     "special": [
       "Custom",
-      "Follow the short note for this song and watch the performers for guidance."
+      "Follow the song’s short instruction. For example, “Jump” means one jump on the mark with no added Hai. If your seat or venue rules prevent jumping, lift your stick in place."
     ]
   },
   "sfxMode": "Cue audio",

@@ -23,16 +23,16 @@
   "kinds": {
     "fast": { "lane": "hand", "color": "#595acb", "width": 6, "height": 12, "radius": "2px" },
     "choreo": { "lane": "hand", "color": "#0ea5a4", "radius": "3px" },
-    "special": { "lane": "hand", "color": "#d97706", "radius": "1px", "rotate": 45 },
+    "special": { "lane": "hand", "color": "#ad50df", "radius": "1px", "rotate": 45 },
     "tap": { "lane": "hand", "color": "#595acb", "width": 10, "height": 10, "radius": "50%" },
     "clap": { "lane": "hand", "color": "#f59e0b", "width": 12, "height": 12, "radius": "50%" },
     "hit": { "lane": "hand", "color": "#595acb", "width": 11, "height": 11, "radius": "50%" },
-    "jump": { "lane": "hand", "color": "#8b5cf6", "width": 11, "height": 11, "radius": "2px", "rotate": 45 },
+    "jump": { "lane": "hand", "color": "#595acb", "width": 11, "height": 11, "radius": "2px", "rotate": 45 },
     "wave": { "lane": "hand", "color": "#0ea5a4", "width": 13, "height": 7, "radius": "4px" },
-    "raise": { "lane": "hand", "color": "#0ea5a4", "width": 7, "height": 16, "radius": "4px" },
-    "ppph": { "lane": "hand", "color": "#f97316", "width": 11, "height": 11, "radius": "2px", "rotate": 45 },
+    "raise": { "lane": "hand", "color": "#595acb", "width": 7, "height": 16, "radius": "4px" },
+    "ppph": { "lane": "hand", "color": "#e4543b", "width": 11, "height": 11, "radius": "2px", "rotate": 45 },
     "sing": { "lane": "vocal", "color": "#e11d74", "width": 10, "height": 8, "radius": "3px" },
     "reply": { "lane": "vocal", "color": "#ec4899", "width": 10, "height": 8, "radius": "3px" },
-    "alert": { "lane": "vocal", "color": "#be185d", "width": 12, "height": 8, "radius": "3px" }
+    "alert": { "lane": "vocal", "color": "#e4543b", "width": 12, "height": 8, "radius": "3px" }
   }
 }
