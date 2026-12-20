@@ -93,6 +93,11 @@ export function buildContent(){
   fs.mkdirSync(new URL('assets/sfx/',out),{recursive:true})
   for(const name of ['hai','wu'])copy('assets/sfx/'+name+'.wav')
   for(const s of catalog.songs)copy(s.cover)
+  fs.mkdirSync(new URL('assets/shows/',out),{recursive:true})
+  for(const poster of new Set(catalog.shows.map(s=>s.poster))){
+    assert(/^assets\/shows\/[a-z0-9-]+\.webp$/.test(poster),'演出封面路径无效 '+poster)
+    copy(poster)
+  }
   for(const t of tracks){
     const source=bundleAudio?'assets/'+t.file:media+'/'+t.file
     if(bundleAudio)copy(source)

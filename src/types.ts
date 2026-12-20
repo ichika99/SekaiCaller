@@ -11,6 +11,8 @@ export interface Show {
   unit?: string
   city: string
   slot: string
+  times?: string[]
+  poster: string
   date: string
   name: string
   source: string

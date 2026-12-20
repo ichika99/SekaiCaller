@@ -57,7 +57,8 @@ export const fmtEdition = (s: Show) =>
     .join(' ')
 export const fmtShow = (s: Show) =>
   [seriesName(s.series), editionLabel(s)].join(' ') + (s.name === site.series[s.series] ? '' : ' · ' + s.name)
-export const showInfo = (s: Show) => [L[s.city] || s.city, s.date, L[s.slot] || s.slot].join(' · ')
+export const showInfo = (s: Show) =>
+  [L[s.city] || s.city, s.date, L[s.slot] || s.slot, s.times?.join(' / ')].filter(Boolean).join(' · ')
 export const songs: Song[] = catalog.songs.map((s) => {
   const appearances = shows.flatMap((show) =>
     show.entries.filter((e) => e.songId === s.id).map((e) => ({ show, e })),

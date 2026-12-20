@@ -16,15 +16,21 @@ export default defineConfig(({ isPreview }) => {
         configureServer(server) {
           const inputs = ['source', 'assets'].map((dir) => normalizePath(resolve(dir)))
           server.watcher.add(inputs)
+          // Importing a setlist can add many covers in one batch.
+          let rebuild
           server.watcher.on('all', (_, path) => {
             if (!inputs.some((dir) => normalizePath(path).startsWith(dir + '/'))) return
-            try {
-              buildContent()
-              server.ws.send({ type: 'full-reload' })
-            } catch (error) {
-              server.config.logger.error(String(error))
-            }
+            clearTimeout(rebuild)
+            rebuild = setTimeout(() => {
+              try {
+                buildContent()
+                server.ws.send({ type: 'full-reload' })
+              } catch (error) {
+                server.config.logger.error(String(error))
+              }
+            }, 200)
           })
+          server.httpServer?.once('close', () => clearTimeout(rebuild))
         },
       },
     ],

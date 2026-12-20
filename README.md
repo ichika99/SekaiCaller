@@ -2,7 +2,9 @@
 
 SekaiCaller 是一个《世界计划》（Project SEKAI）演唱会应援练习站。从曲库或演唱会曲单找到可练习的歌曲，打开 Call 本，就能跟着同步歌词练习挥棒、拍手和喊词。切到其他页面，底部的迷你播放器可以继续放歌，也可以关闭「切页续播」让歌曲自动暂停。
 
-「演唱会」可按系列筛选 COLORFUL LIVE、世界计划交响乐（2021–2026）、世界计划感谢祭（2–6 周年）和 Unit Fan Meeting（2026 年五个组合）。选择场次后可搜索歌名、查看安可和曲单出处。带「练习」标记的歌曲已有可用的 Call 本。
+[演唱会](https://sekaicaller.ichika.cc/#live)可按系列和年份筛选。宽屏可并排对照场次，手机上按日期逐行浏览。COLORFUL LIVE 按届、Unit Fan Meeting 按组合、游戏内 CONNECT LIVE 按主题展示封面。交响乐（2021–2026）和感谢祭（2–6 周年）每年一张卡，分别按城市和日期选曲单。
+
+进入曲单后可切换同届场次、搜索歌名、查看安可和[曲单出处](source/catalog-notes.md)。CONNECT LIVE 收录 2022–2026 年 16 个主题的 20 份曲单，同一天共用曲单的开演时间列在详情里。带「练习」标记的歌曲已有可用的 Call 本。
 
 [在线站点](https://sekaicaller.ichika.cc/) · [资产管理](docs/03-assets.md) · [制谱指南](docs/04-callbook.md) · [维护说明](docs/07-maintenance.md)
 

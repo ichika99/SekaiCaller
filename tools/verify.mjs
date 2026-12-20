@@ -52,6 +52,10 @@ for(const s of shows){
   assert(/^https:\/\//.test(s.source)&&base[s.city]&&base[s.slot],s.id)
   assert(Number.isInteger(s.edition)||/^\d{4}$/.test(s.edition),s.id)
   if(s.unit)assert(site.teams[s.unit])
+  if(s.times){
+    assert(s.times.length && s.times.every(t=>/^([01]\d|2[0-3]):[0-5]\d$/.test(t)),s.id)
+    assert.deepEqual(s.times,[...new Set(s.times)].sort(),s.id)
+  }
   s.entries.forEach((e,i)=>{
     assert.equal(e.no,i+1)
     assert.equal(typeof e.encore,'boolean')
@@ -63,6 +67,10 @@ for(const s of shows){
 const bundles=Array.from(read('dist/index.html').matchAll(/(?:src|href)="\.\/(assets\/[^"]+\.(?:js|css))"/g),m=>m[1])
 for(const ext of ['.js','.css'])assert(bundles.some(f=>f.endsWith(ext)),'缺少前端入口 '+ext)
 const files=[...bundles,'index.html','assets/mark.svg','data/catalog.json',...songs.map(s=>s.cover)]
+for(const poster of new Set(shows.map(s=>s.poster))){
+  assert.equal(readFileSync(local('dist/'+poster)).toString('ascii',8,12),'WEBP',poster)
+  files.push(poster)
+}
 for (const word of ['hai','wu']) {
   const path = 'assets/sfx/'+word+'.wav'
   const wav = readFileSync(local('dist/'+path))

@@ -255,10 +255,76 @@
     {"id":"pjsk-765","gameId":765,"title":"レム","aliases":["れむ"],"units":["other"],"artist":"バルーン","cover":"assets/covers/pjsk-765_レム.webp"},
     {"id":"pjsk-788","gameId":788,"title":"アンチサイノウ","aliases":["あんちさいのう"],"units":["other"],"artist":"syudou","cover":"assets/covers/pjsk-788_アンチサイノウ.webp"},
     {"id":"pjsk-789","gameId":789,"title":"天秤、指先で触れて","aliases":["てんびん、ゆびさきでふれて"],"units":["ln"],"artist":"卯花ロク","cover":"assets/covers/pjsk-789_天秤、指先で触れて.webp"},
-    {"id":"pjsk-804","gameId":804,"title":"正解","aliases":["せいかい"],"units":["vbs"],"artist":"雨良 Amala","cover":"assets/covers/pjsk-804_正解.webp"}
+    {"id":"pjsk-804","gameId":804,"title":"正解","aliases":["せいかい"],"units":["vbs"],"artist":"雨良 Amala","cover":"assets/covers/pjsk-804_正解.webp"},
+    {"id":"pjsk-55","gameId":55,"title":"Forward","aliases":["ふぉわーど"],"units":["vbs"],"artist":"R Sound Design","cover":"assets/covers/pjsk-55_Forward.webp"},
+    {"id":"pjsk-95","gameId":95,"title":"威風堂々","aliases":["威风堂堂","Ifuudoudou","いふうどうどう"],"units":["vbs"],"artist":"梅とら","cover":"assets/covers/pjsk-95_威風堂々.webp"},
+    {"id":"pjsk-50","gameId":50,"title":"Blessing","aliases":["ぶれっしんぐ"],"units":["vs"],"artist":"halyosy","cover":"assets/covers/pjsk-50_Blessing.webp"},
+    {"id":"pjsk-140","gameId":140,"title":"アイスドロップ","aliases":["冰滴","icedrop","あいすどろっぷ"],"units":["mmj"],"artist":"Aqu3ra","cover":"assets/covers/pjsk-140_アイスドロップ.webp"},
+    {"id":"pjsk-121","gameId":121,"title":"ロミオとシンデレラ","aliases":["罗密欧与灰姑娘","Romeo & Cinderella","ろみおとしんでれら"],"units":["mmj"],"artist":"doriko","cover":"assets/covers/pjsk-121_ロミオとシンデレラ.webp"},
+    {"id":"pjsk-168","gameId":168,"title":"ダーリンダンス","aliases":["达令舞","DarlingDance","だーりんだんす"],"units":["mmj"],"artist":"かいりきベア","cover":"assets/covers/pjsk-168_ダーリンダンス.webp"},
+    {"id":"pjsk-194","gameId":194,"title":"妄想感傷代償連盟","aliases":["妄想感伤代偿联盟","DSCF","もうそうかんしょうだいしょうれんめい"],"units":["n25"],"artist":"DECO*27","cover":"assets/covers/pjsk-194_妄想感傷代償連盟.webp"},
+    {"id":"pjsk-170","gameId":170,"title":"ヴィラン","aliases":["反派","villain","ヴぃらん"],"units":["n25"],"artist":"てにをは","cover":"assets/covers/pjsk-170_ヴィラン.webp"},
+    {"id":"pjsk-122","gameId":122,"title":"ポジティブ☆ダンスタイム","aliases":["积极舞蹈时间","Positive☆Dance Time","ぽじてぃぶだんすたいむ"],"units":["wxs"],"artist":"キノシタ","cover":"assets/covers/pjsk-122_ポジティブ☆ダンスタイム.webp"},
+    {"id":"pjsk-119","gameId":119,"title":"ワールズエンド・ダンスホール","aliases":["世界末日舞厅","World's End Dancehall","わーるずえんどだんすほーる"],"units":["vs"],"artist":"wowaka","cover":"assets/covers/pjsk-119_ワールズエンド・ダンスホール.webp"},
+    {"id":"pjsk-86","gameId":86,"title":"on the rocks","aliases":["おんざろっくす"],"units":["vs"],"artist":"OSTER project","cover":"assets/covers/pjsk-86_on the rocks.webp"},
+    {"id":"pjsk-146","gameId":146,"title":"リモコン","aliases":["遥控器","Remote Control","りもこん"],"units":["wxs","vs"],"artist":"じーざす","cover":"assets/covers/pjsk-146_リモコン.webp"},
+    {"id":"pjsk-403","gameId":403,"title":"番凩","aliases":["TSUGAIKOGARASHI","つがいこがらし"],"units":["vs"],"artist":"hinayukki@仕事してP","cover":"assets/covers/pjsk-403_番凩.webp"},
+    {"id":"pjsk-256","gameId":256,"title":"ダブルラリアット","aliases":["双重套索","Double Lariat","だぶるらりあっと"],"units":["vs"],"artist":"アゴアニキ","cover":"assets/covers/pjsk-256_ダブルラリアット.webp"},
+    {"id":"pjsk-84","gameId":84,"title":"ジャンキーナイトタウンオーケストラ","aliases":["瘾者夜城管弦乐团","junky nighttown orchestra","じゃんきーないとたうんおーけすとら"],"units":["vs"],"artist":"すりぃ","cover":"assets/covers/pjsk-84_ジャンキーナイトタウンオーケストラ.webp"},
+    {"id":"pjsk-335","gameId":335,"title":"トラッシュ・アンド・トラッシュ！","aliases":["TRASH and TRASH!","とらっしゅあんどとらっしゅ"],"units":["vs"],"artist":"和田たけあき(くらげP)","cover":"assets/covers/pjsk-335_トラッシュ・アンド・トラッシュ！.webp"},
+    {"id":"pjsk-47","gameId":47,"title":"メルト","aliases":["熔化","Melt","めると"],"units":["vs"],"artist":"ryo","cover":"assets/covers/pjsk-47_メルト.webp"},
+    {"id":"pjsk-171","gameId":171,"title":"カゲロウデイズ","aliases":["阳炎眩乱","Kagerou Daze","かげろうでいず"],"units":["ln"],"artist":"じん","cover":"assets/covers/pjsk-171_カゲロウデイズ.webp"},
+    {"id":"pjsk-536","gameId":536,"title":"Fire◎Flower (Rerec)","aliases":["ふぁいあふらわー"],"units":["other"],"artist":"halyosy","cover":"assets/covers/pjsk-536_Fire◎Flower (Rerec).webp"},
+    {"id":"pjsk-462","gameId":462,"title":"レッドランドマーカー","aliases":["Red Land Marker","れっどらんどまーかー"],"units":["vs"],"artist":"Twinfield","cover":"assets/covers/pjsk-462_レッドランドマーカー.webp"},
+    {"id":"pjsk-216","gameId":216,"title":"ルカルカ★ナイトフィーバー","aliases":["巡音巡音夜之狂热","Luka Luka★Night Fever","るかるかないとふぃーばー"],"units":["vs"],"artist":"SAM（samfree）","cover":"assets/covers/pjsk-216_ルカルカ★ナイトフィーバー.webp"},
+    {"id":"pjsk-338","gameId":338,"title":"Where shall we go?","aliases":["うぇあしゃるうぃーごー"],"units":["vs"],"artist":"めろくる","cover":"assets/covers/pjsk-338_Where shall we go？.webp"},
+    {"id":"pjsk-271","gameId":271,"title":"あったかいと","aliases":["AttaKAITO"],"units":["vs"],"artist":"halyosy","cover":"assets/covers/pjsk-271_あったかいと.webp"},
+    {"id":"pjsk-470","gameId":470,"title":"ハジメテノオト","aliases":["最初的声音","Hajimete no Oto","はじめてのおと"],"units":["vs"],"artist":"malo","cover":"assets/covers/pjsk-470_ハジメテノオト.webp"},
+    {"id":"pjsk-475","gameId":475,"title":"ちがう!!!","aliases":["We Are Different !!! (or Same)","ちがう"],"units":["wxs"],"artist":"カルロス袴田(サイゼP)","cover":"assets/covers/pjsk-475_ちがう!!!.webp"},
+    {"id":"pjsk-377","gameId":377,"title":"悪役にキスシーンを","aliases":["给反派的吻","Kiss the Villain","あくやくにきすしーんを"],"units":["mmj"],"artist":"40mP","cover":"assets/covers/pjsk-377_悪役にキスシーンを.webp"},
+    {"id":"pjsk-436","gameId":436,"title":"古書屋敷殺人事件","aliases":["古书屋敷杀人事件","Kosho Yashiki Satsujin Jiken","こしょやしきさつじんじけん"],"units":["wxs"],"artist":"てにをは","cover":"assets/covers/pjsk-436_古書屋敷殺人事件.webp"},
+    {"id":"pjsk-346","gameId":346,"title":"嗚呼、素晴らしきニャン生","aliases":["啊，精彩的猫生","Ah, It's a Wonderful Cat Life","ああすばらしきにゃんせい"],"units":["wxs"],"artist":"Nem","cover":"assets/covers/pjsk-346_嗚呼、素晴らしきニャン生.webp"},
+    {"id":"pjsk-530","gameId":530,"title":"キャットフード","aliases":["猫粮","Cat Food","きゃっとふーど"],"units":["mmj"],"artist":"doriko","cover":"assets/covers/pjsk-530_キャットフード.webp"},
+    {"id":"pjsk-212","gameId":212,"title":"星空のメロディー","aliases":["星空的旋律","Starry sky melody","ほしぞらのめろでぃー"],"units":["wxs"],"artist":"ぽりふぉ","cover":"assets/covers/pjsk-212_星空のメロディー.webp"},
+    {"id":"pjsk-480","gameId":480,"title":"おちゃめ機能","aliases":["淘气机能","Mischievous Function","おちゃめきのう"],"units":["wxs"],"artist":"ゴジマジＰ","cover":"assets/covers/pjsk-480_おちゃめ機能.webp"},
+    {"id":"pjsk-329","gameId":329,"title":"ヤミナベ!!!!","aliases":["暗锅","YAMINABE!!!!","やみなべ"],"units":["vs"],"artist":"cosMo@暴走P","cover":"assets/covers/pjsk-329_ヤミナベ!!!!.webp"},
+    {"id":"pjsk-571","gameId":571,"title":"偽物人間40号","aliases":["伪人40号","nisemononingen40gou","にせものにんげんよんじゅうごう"],"units":["vbs"],"artist":"¿?shimon","cover":"assets/covers/pjsk-571_偽物人間40号.webp"},
+    {"id":"pjsk-242","gameId":242,"title":"トリノコシティ","aliases":["孤独之城","Torinokocity","とりのこしてぃ"],"units":["mmj"],"artist":"40mP","cover":"assets/covers/pjsk-242_トリノコシティ.webp"},
+    {"id":"pjsk-491","gameId":491,"title":"キャットラビング","aliases":["猫式恋爱","Cat Loving","きゃっとらびんぐ"],"units":["n25"],"artist":"香椎モイミ","cover":"assets/covers/pjsk-491_キャットラビング.webp"},
+    {"id":"pjsk-19","gameId":19,"title":"シャルル","aliases":["夏露露","Charles","しゃるる"],"units":["n25"],"artist":"バルーン","cover":"assets/covers/pjsk-19_シャルル.webp"},
+    {"id":"pjsk-229","gameId":229,"title":"脳漿炸裂ガール","aliases":["脑浆炸裂女孩","Brain Fluid Explosion Girl","のうしょうさくれつがーる"],"units":["vs"],"artist":"れるりり","cover":"assets/covers/pjsk-229_脳漿炸裂ガール.webp"},
+    {"id":"pjsk-667","gameId":667,"title":"㋰責任集合体","aliases":["无责任集合体","●utlaws","むせきにんしゅうごうたい"],"units":["vs"],"artist":"マサラダ","cover":"assets/covers/pjsk-667_㋰責任集合体.webp"},
+    {"id":"pjsk-208","gameId":208,"title":"僕らまだアンダーグラウンド","aliases":["我们仍在地下","We're Still Underground","ぼくらまだあんだーぐらうんど"],"units":["ln"],"artist":"Eve","cover":"assets/covers/pjsk-208_僕らまだアンダーグラウンド.webp"},
+    {"id":"pjsk-408","gameId":408,"title":"CIRCUS PANIC!!!","aliases":["さーかすぱにっく"],"units":["vs"],"artist":"サツキ","cover":"assets/covers/pjsk-408_CIRCUS PANIC!!!.webp"},
+    {"id":"pjsk-331","gameId":331,"title":"39","aliases":["さんきゅー"],"units":["vs"],"artist":"sasakure.UK","cover":"assets/covers/pjsk-331_39.webp"},
+    {"id":"pjsk-165","gameId":165,"title":"そうだった！！","aliases":["Soudatta!!","そうだった"],"units":["vs"],"artist":"タケノコ少年","cover":"assets/covers/pjsk-165_そうだった！！.webp"},
+    {"id":"pjsk-705","gameId":705,"title":"ラズベリー＊モンスター","aliases":["树莓怪物","らずべりーもんすたー"],"units":["ln"],"artist":"Gom","cover":"assets/covers/pjsk-705_ラズベリー＊モンスター.webp"},
+    {"id":"pjsk-15","gameId":15,"title":"drop pop candy","aliases":["どろっぷぽっぷきゃんでぃ"],"units":["vbs"],"artist":"ギガ","cover":"assets/covers/pjsk-15_drop pop candy.webp"},
+    {"id":"pjsk-381","gameId":381,"title":"新人類","aliases":["新人类","shinjinrui","しんじんるい"],"units":["vs"],"artist":"まらしぃ＆じん","cover":"assets/covers/pjsk-381_新人類.webp"},
+    {"id":"pjsk-660","gameId":660,"title":"とびだせ！わんだぴょい","aliases":["とびだせわんだぴょい"],"units":["wxs"],"artist":"なみぐる","cover":"assets/covers/pjsk-660_とびだせ！わんだぴょい.webp"},
+    {"id":"pjsk-124","gameId":124,"title":"みくみくにしてあげる♪【してやんよ】","aliases":["把你给MikuMiku掉","Mikumiku Ni Shiteageru [Shiteyanyo]","みくみくにしてあげるしてやんよ"],"units":["vs"],"artist":"ika_mo","cover":"assets/covers/pjsk-124_みくみくにしてあげる♪【してやんよ】.webp"},
+    {"id":"pjsk-128","gameId":128,"title":"Brand New Day","aliases":["ぶらんどにゅーでい"],"units":["vs"],"artist":"いるかアイス","cover":"assets/covers/pjsk-128_Brand New Day.webp"},
+    {"id":"pjsk-559","gameId":559,"title":"おどりゃんせ","aliases":["Odoryanse"],"units":["ln"],"artist":"ユリイ・カノン","cover":"assets/covers/pjsk-559_おどりゃんせ.webp"},
+    {"id":"pjsk-177","gameId":177,"title":"右肩の蝶","aliases":["右肩之蝶","Butterfly on Your Right Shoulder","みぎかたのちょう"],"units":["vs"],"artist":"のりぴー","cover":"assets/covers/pjsk-177_右肩の蝶.webp"},
+    {"id":"pjsk-590","gameId":590,"title":"マンハッタン","aliases":["曼哈顿","Manhattan","まんはったん"],"units":["vs"],"artist":"wotaku","cover":"assets/covers/pjsk-590_マンハッタン.webp"},
+    {"id":"pjsk-751","gameId":751,"title":"アディショナルメモリー","aliases":["追加记忆","あでぃしょなるめもりー"],"units":["ln"],"artist":"じん","cover":"assets/covers/pjsk-751_アディショナルメモリー.webp"},
+    {"id":"pjsk-175","gameId":175,"title":"拝啓ドッペルゲンガー","aliases":["敬启我的分身","Haikei Doppelganger","はいけいどっぺるげんがー"],"units":["vs"],"artist":"kemu","cover":"assets/covers/pjsk-175_拝啓ドッペルゲンガー.webp"},
+    {"id":"pjsk-519","gameId":519,"title":"夏夜ノ唄","aliases":["夏夜之歌","Natsuyo No Uta","なつよのうた"],"units":["vs"],"artist":"平田義久","cover":"assets/covers/pjsk-519_夏夜ノ唄.webp"},
+    {"id":"pjsk-606","gameId":606,"title":"スーサイドパレヱド","aliases":["自杀游行","Suicide Parade","すーさいどぱれえど"],"units":["n25"],"artist":"ユリイ・カノン","cover":"assets/covers/pjsk-606_スーサイドパレヱド.webp"},
+    {"id":"pjsk-258","gameId":258,"title":"深海少女","aliases":["Shinkai Shoujo","しんかいしょうじょ"],"units":["mmj"],"artist":"ゆうゆ","cover":"assets/covers/pjsk-258_深海少女.webp"},
+    {"id":"pjsk-490","gameId":490,"title":"ルーマー","aliases":["谣言","Rumor","るーまー"],"units":["vbs"],"artist":"ポリスピカデリー","cover":"assets/covers/pjsk-490_ルーマー.webp"},
+    {"id":"pjsk-296","gameId":296,"title":"カンタレラ","aliases":["坎特雷拉","Cantarella","かんたれら"],"units":["vs"],"artist":"黒うさ","cover":"assets/covers/pjsk-296_カンタレラ.webp"},
+    {"id":"pjsk-306","gameId":306,"title":"1925","aliases":["いちきゅーにーごー"],"units":["wxs"],"artist":"T-POCKET","cover":"assets/covers/pjsk-306_1925.webp"},
+    {"id":"pjsk-556","gameId":556,"title":"サイハテ","aliases":["天涯海角","saihate","さいはて"],"units":["n25"],"artist":"小林オニキス","cover":"assets/covers/pjsk-556_サイハテ.webp"},
+    {"id":"pjsk-663","gameId":663,"title":"ヴィーナス","aliases":["维纳斯","Venus","ヴぃーなす"],"units":["vs"],"artist":"岩見 陸","cover":"assets/covers/pjsk-663_ヴィーナス.webp"},
+    {"id":"pjsk-466","gameId":466,"title":"ガーネットの涙","aliases":["石榴石之泪","TEARS OF GARNET","がーねっとのなみだ"],"units":["vs"],"artist":"香椎モイミ","cover":"assets/covers/pjsk-466_ガーネットの涙.webp"},
+    {"id":"pjsk-643","gameId":643,"title":"About me","aliases":["あばうとみー"],"units":["vbs"],"artist":"蝶々P","cover":"assets/covers/pjsk-643_About me.webp"},
+    {"id":"pjsk-104","gameId":104,"title":"サンドリヨン 10th Anniversary","aliases":["灰姑娘","Cendrillon 10th Anniversary","さんどりよんてんすあにばーさりー"],"units":["vs"],"artist":"Dios/シグナルP","cover":"assets/covers/pjsk-104_サンドリヨン 10th Anniversary.webp"},
+    {"id":"pjsk-753","gameId":753,"title":"空想フォレスト","aliases":["空想森林","くうそうふぉれすと"],"units":["wxs"],"artist":"じん","cover":"assets/covers/pjsk-753_空想フォレスト.webp"},
+    {"id":"pjsk-484","gameId":484,"title":"Henceforth","aliases":["へんすふぉーす"],"units":["ln"],"artist":"Orangestar","cover":"assets/covers/pjsk-484_Henceforth.webp"}
   ],
   "shows": [
-    {"id":"cl1-tokyo-final","edition":1,"name":"Link","city":"tokyo","date":"2022-01-30","slot":"final","source":"https://columbia.jp/prod-info/COXA-1296/","series":"colorful", "entries": [
+    {"id":"cl1-tokyo-final","edition":1,"name":"Link","city":"tokyo","date":"2022-01-30","slot":"final","source":"https://columbia.jp/prod-info/COXA-1296/","series":"colorful","poster":"assets/shows/colorful-1.webp", "entries": [
       {"songId":"pjsk-63","no":1,"encore":false},
       {"songId":"pjsk-130","no":2,"encore":false},
       {"songId":"pjsk-57","no":3,"encore":false},
@@ -284,7 +350,7 @@
       {"songId":"pjsk-77","no":23,"encore":true},
       {"songId":"pjsk-141","no":24,"encore":true}
     ]},
-    {"id":"cl2-tokyo-final","edition":2,"name":"Will","city":"tokyo","date":"2023-01-09","slot":"final","source":"https://columbia.jp/prod-info/COXA-1311/","series":"colorful", "entries": [
+    {"id":"cl2-tokyo-final","edition":2,"name":"Will","city":"tokyo","date":"2023-01-09","slot":"final","source":"https://columbia.jp/prod-info/COXA-1311/","series":"colorful","poster":"assets/shows/colorful-2.webp", "entries": [
       {"songId":"pjsk-159","no":1,"encore":false},
       {"songId":"pjsk-243","no":2,"encore":false},
       {"songId":"pjsk-99","no":3,"encore":false},
@@ -309,7 +375,7 @@
       {"songId":"pjsk-141","no":22,"encore":true},
       {"songId":"pjsk-235","no":23,"encore":true}
     ]},
-    {"id":"cl3-tokyo-day","edition":3,"name":"Evolve","city":"tokyo","date":"2024-01-28","slot":"day","source":"https://columbia.jp/prod-info/COXA-1354-6/","series":"colorful", "entries": [
+    {"id":"cl3-tokyo-day","edition":3,"name":"Evolve","city":"tokyo","date":"2024-01-28","slot":"day","source":"https://columbia.jp/prod-info/COXA-1354-6/","series":"colorful","poster":"assets/shows/colorful-3.webp", "entries": [
       {"songId":"pjsk-235","no":1,"encore":false},
       {"songId":"pjsk-160","no":2,"encore":false},
       {"songId":"pjsk-183","no":3,"encore":false},
@@ -335,7 +401,7 @@
       {"songId":"pjsk-368","no":23,"encore":true},
       {"songId":"pjsk-366","no":24,"encore":true}
     ]},
-    {"id":"cl3-tokyo-night","edition":3,"name":"Evolve","city":"tokyo","date":"2024-01-28","slot":"night","source":"https://columbia.jp/prod-info/COXA-1354-6/","series":"colorful", "entries": [
+    {"id":"cl3-tokyo-night","edition":3,"name":"Evolve","city":"tokyo","date":"2024-01-28","slot":"night","source":"https://columbia.jp/prod-info/COXA-1354-6/","series":"colorful","poster":"assets/shows/colorful-3.webp", "entries": [
       {"songId":"pjsk-235","no":1,"encore":false},
       {"songId":"pjsk-160","no":2,"encore":false},
       {"songId":"pjsk-246","no":3,"encore":false},
@@ -361,7 +427,7 @@
       {"songId":"pjsk-368","no":23,"encore":true},
       {"songId":"pjsk-366","no":24,"encore":true}
     ]},
-    {"id":"cl4-tokyo-day","edition":4,"name":"Unison","city":"tokyo","date":"2025-01-26","slot":"day","source":"https://columbia.jp/projectsekai/COXA-1376.html","series":"colorful", "entries": [
+    {"id":"cl4-tokyo-day","edition":4,"name":"Unison","city":"tokyo","date":"2025-01-26","slot":"day","source":"https://columbia.jp/projectsekai/COXA-1376.html","series":"colorful","poster":"assets/shows/colorful-4.webp", "entries": [
       {"songId":"pjsk-368","no":1,"encore":false},
       {"songId":"pjsk-405","no":2,"encore":false},
       {"songId":"pjsk-213","no":3,"encore":false},
@@ -387,7 +453,7 @@
       {"songId":"pjsk-336","no":23,"encore":true},
       {"songId":"pjsk-489","no":24,"encore":true}
     ]},
-    {"id":"cl4-tokyo-night","edition":4,"name":"Unison","city":"tokyo","date":"2025-01-26","slot":"night","source":"https://columbia.jp/projectsekai/COXA-1376.html","series":"colorful", "entries": [
+    {"id":"cl4-tokyo-night","edition":4,"name":"Unison","city":"tokyo","date":"2025-01-26","slot":"night","source":"https://columbia.jp/projectsekai/COXA-1376.html","series":"colorful","poster":"assets/shows/colorful-4.webp", "entries": [
       {"songId":"pjsk-368","no":1,"encore":false},
       {"songId":"pjsk-405","no":2,"encore":false},
       {"songId":"pjsk-494","no":3,"encore":false},
@@ -413,7 +479,7 @@
       {"songId":"pjsk-336","no":23,"encore":true},
       {"songId":"pjsk-489","no":24,"encore":true}
     ]},
-    {"id":"cl5-tokyo-day","edition":5,"name":"Frontier","city":"tokyo","date":"2026-01-25","slot":"day","source":"https://columbia.jp/prod-info/COXA-1405-06/","series":"colorful", "entries": [
+    {"id":"cl5-tokyo-day","edition":5,"name":"Frontier","city":"tokyo","date":"2026-01-25","slot":"day","source":"https://columbia.jp/prod-info/COXA-1405-06/","series":"colorful","poster":"assets/shows/colorful-5.webp", "entries": [
       {"songId":"pjsk-583","no":1,"encore":false},
       {"songId":"pjsk-392","no":2,"encore":false},
       {"songId":"pjsk-521","no":3,"encore":false},
@@ -439,7 +505,7 @@
       {"songId":"pjsk-578","no":23,"encore":true},
       {"songId":"pjsk-585","no":24,"encore":true}
     ]},
-    {"id":"cl5-tokyo-night","edition":5,"name":"Frontier","city":"tokyo","date":"2026-01-25","slot":"night","source":"https://columbia.jp/prod-info/COXA-1405-06/","series":"colorful", "entries": [
+    {"id":"cl5-tokyo-night","edition":5,"name":"Frontier","city":"tokyo","date":"2026-01-25","slot":"night","source":"https://columbia.jp/prod-info/COXA-1405-06/","series":"colorful","poster":"assets/shows/colorful-5.webp", "entries": [
       {"songId":"pjsk-546","no":1,"encore":false},
       {"songId":"pjsk-520","no":2,"encore":false},
       {"songId":"pjsk-499","no":3,"encore":false},
@@ -465,7 +531,7 @@
       {"songId":"pjsk-578","no":23,"encore":true},
       {"songId":"pjsk-585","no":24,"encore":true}
     ]},
-    {"id":"symphony-20211016-day","edition":"2021","name":"Sekai Symphony","city":"yokohama","date":"2021-10-16","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2021","series":"symphony", "entries": [
+    {"id":"symphony-20211016-day","edition":"2021","name":"Sekai Symphony","city":"yokohama","date":"2021-10-16","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2021","series":"symphony","poster":"assets/shows/symphony-2021.webp", "entries": [
       {"songId":"pjsk-76","no":1,"encore":false},
       {"songId":"pjsk-64","no":2,"encore":false},
       {"songId":"pjsk-97","no":3,"encore":false},
@@ -485,7 +551,7 @@
       {"songId":"pjsk-127","no":17,"encore":true},
       {"songId":"pjsk-141","no":18,"encore":true}
     ]},
-    {"id":"symphony-20211016-night","edition":"2021","name":"Sekai Symphony","city":"yokohama","date":"2021-10-16","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2021","series":"symphony", "entries": [
+    {"id":"symphony-20211016-night","edition":"2021","name":"Sekai Symphony","city":"yokohama","date":"2021-10-16","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2021","series":"symphony","poster":"assets/shows/symphony-2021.webp", "entries": [
       {"songId":"pjsk-76","no":1,"encore":false},
       {"songId":"pjsk-64","no":2,"encore":false},
       {"songId":"pjsk-97","no":3,"encore":false},
@@ -505,7 +571,7 @@
       {"songId":"pjsk-127","no":17,"encore":true},
       {"songId":"pjsk-141","no":18,"encore":true}
     ]},
-    {"id":"symphony-20220611-day","edition":"2022","name":"Sekai Symphony","city":"yokohama","date":"2022-06-11","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2022","series":"symphony", "entries": [
+    {"id":"symphony-20220611-day","edition":"2022","name":"Sekai Symphony","city":"yokohama","date":"2022-06-11","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2022","series":"symphony","poster":"assets/shows/symphony-2022.webp", "entries": [
       {"songId":"pjsk-77","no":1,"encore":false},
       {"songId":"pjsk-63","no":2,"encore":false},
       {"songId":"pjsk-64","no":3,"encore":false},
@@ -528,7 +594,7 @@
       {"songId":"pjsk-148","no":20,"encore":true},
       {"songId":"pjsk-76","no":21,"encore":true}
     ]},
-    {"id":"symphony-20220611-night","edition":"2022","name":"Sekai Symphony","city":"yokohama","date":"2022-06-11","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2022","series":"symphony", "entries": [
+    {"id":"symphony-20220611-night","edition":"2022","name":"Sekai Symphony","city":"yokohama","date":"2022-06-11","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2022","series":"symphony","poster":"assets/shows/symphony-2022.webp", "entries": [
       {"songId":"pjsk-77","no":1,"encore":false},
       {"songId":"pjsk-63","no":2,"encore":false},
       {"songId":"pjsk-64","no":3,"encore":false},
@@ -551,7 +617,7 @@
       {"songId":"pjsk-148","no":20,"encore":true},
       {"songId":"pjsk-76","no":21,"encore":true}
     ]},
-    {"id":"symphony-20230610-day","edition":"2023","name":"Sekai Symphony","city":"yokohama","date":"2023-06-10","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2023","series":"symphony", "entries": [
+    {"id":"symphony-20230610-day","edition":"2023","name":"Sekai Symphony","city":"yokohama","date":"2023-06-10","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2023","series":"symphony","poster":"assets/shows/symphony-2023.webp", "entries": [
       {"songId":"pjsk-141","no":1,"encore":false},
       {"songId":"pjsk-252","no":2,"encore":false},
       {"songId":"pjsk-308","no":3,"encore":false},
@@ -574,7 +640,7 @@
       {"songId":"pjsk-321","no":20,"encore":true},
       {"songId":"pjsk-235","no":21,"encore":true}
     ]},
-    {"id":"symphony-20230610-night","edition":"2023","name":"Sekai Symphony","city":"yokohama","date":"2023-06-10","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2023","series":"symphony", "entries": [
+    {"id":"symphony-20230610-night","edition":"2023","name":"Sekai Symphony","city":"yokohama","date":"2023-06-10","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2023","series":"symphony","poster":"assets/shows/symphony-2023.webp", "entries": [
       {"songId":"pjsk-141","no":1,"encore":false},
       {"songId":"pjsk-252","no":2,"encore":false},
       {"songId":"pjsk-308","no":3,"encore":false},
@@ -597,7 +663,7 @@
       {"songId":"pjsk-321","no":20,"encore":true},
       {"songId":"pjsk-235","no":21,"encore":true}
     ]},
-    {"id":"symphony-20240608-day","edition":"2024","name":"Sekai Symphony","city":"yokohama","date":"2024-06-08","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2024-1","series":"symphony", "entries": [
+    {"id":"symphony-20240608-day","edition":"2024","name":"Sekai Symphony","city":"yokohama","date":"2024-06-08","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2024-1","series":"symphony","poster":"assets/shows/symphony-2024.webp", "entries": [
       {"title":"New Landscape","no":1,"encore":false},
       {"songId":"pjsk-159","no":2,"encore":false},
       {"songId":"pjsk-383","no":3,"encore":false},
@@ -621,7 +687,7 @@
       {"songId":"pjsk-398","no":21,"encore":true},
       {"songId":"pjsk-366","no":22,"encore":true}
     ]},
-    {"id":"symphony-20240608-night","edition":"2024","name":"Sekai Symphony","city":"yokohama","date":"2024-06-08","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2024-1","series":"symphony", "entries": [
+    {"id":"symphony-20240608-night","edition":"2024","name":"Sekai Symphony","city":"yokohama","date":"2024-06-08","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2024-1","series":"symphony","poster":"assets/shows/symphony-2024.webp", "entries": [
       {"title":"New Landscape","no":1,"encore":false},
       {"songId":"pjsk-159","no":2,"encore":false},
       {"songId":"pjsk-383","no":3,"encore":false},
@@ -645,7 +711,7 @@
       {"songId":"pjsk-398","no":21,"encore":true},
       {"songId":"pjsk-366","no":22,"encore":true}
     ]},
-    {"id":"symphony-20240720-day","edition":"2024","name":"Sekai Symphony","city":"osaka","date":"2024-07-20","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2024-2","series":"symphony", "entries": [
+    {"id":"symphony-20240720-day","edition":"2024","name":"Sekai Symphony","city":"osaka","date":"2024-07-20","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2024-2","series":"symphony","poster":"assets/shows/symphony-2024.webp", "entries": [
       {"title":"New Landscape","no":1,"encore":false},
       {"songId":"pjsk-159","no":2,"encore":false},
       {"songId":"pjsk-375","no":3,"encore":false},
@@ -669,7 +735,7 @@
       {"songId":"pjsk-471","no":21,"encore":true},
       {"songId":"pjsk-366","no":22,"encore":true}
     ]},
-    {"id":"symphony-20240720-night","edition":"2024","name":"Sekai Symphony","city":"osaka","date":"2024-07-20","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2024-2","series":"symphony", "entries": [
+    {"id":"symphony-20240720-night","edition":"2024","name":"Sekai Symphony","city":"osaka","date":"2024-07-20","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2024-2","series":"symphony","poster":"assets/shows/symphony-2024.webp", "entries": [
       {"title":"New Landscape","no":1,"encore":false},
       {"songId":"pjsk-159","no":2,"encore":false},
       {"songId":"pjsk-375","no":3,"encore":false},
@@ -693,7 +759,7 @@
       {"songId":"pjsk-471","no":21,"encore":true},
       {"songId":"pjsk-366","no":22,"encore":true}
     ]},
-    {"id":"symphony-20250615-day","edition":"2025","name":"Sekai Symphony","city":"yokohama","date":"2025-06-15","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2025-1","series":"symphony", "entries": [
+    {"id":"symphony-20250615-day","edition":"2025","name":"Sekai Symphony","city":"yokohama","date":"2025-06-15","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2025-1","series":"symphony","poster":"assets/shows/symphony-2025.webp", "entries": [
       {"songId":"pjsk-366","no":1,"encore":false},
       {"songId":"pjsk-132","no":2,"encore":false},
       {"songId":"pjsk-423","no":3,"encore":false},
@@ -716,7 +782,7 @@
       {"songId":"pjsk-57","no":20,"encore":true},
       {"songId":"pjsk-489","no":21,"encore":true}
     ]},
-    {"id":"symphony-20250615-night","edition":"2025","name":"Sekai Symphony","city":"yokohama","date":"2025-06-15","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2025-1","series":"symphony", "entries": [
+    {"id":"symphony-20250615-night","edition":"2025","name":"Sekai Symphony","city":"yokohama","date":"2025-06-15","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2025-1","series":"symphony","poster":"assets/shows/symphony-2025.webp", "entries": [
       {"songId":"pjsk-366","no":1,"encore":false},
       {"songId":"pjsk-132","no":2,"encore":false},
       {"songId":"pjsk-423","no":3,"encore":false},
@@ -739,7 +805,7 @@
       {"songId":"pjsk-57","no":20,"encore":true},
       {"songId":"pjsk-489","no":21,"encore":true}
     ]},
-    {"id":"symphony-20251130-day","edition":"2025","name":"Sekai Symphony","city":"osaka","date":"2025-11-30","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2025-2","series":"symphony", "entries": [
+    {"id":"symphony-20251130-day","edition":"2025","name":"Sekai Symphony","city":"osaka","date":"2025-11-30","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2025-2","series":"symphony","poster":"assets/shows/symphony-2025.webp", "entries": [
       {"songId":"pjsk-489","no":1,"encore":false},
       {"songId":"pjsk-132","no":2,"encore":false},
       {"songId":"pjsk-524","no":3,"encore":false},
@@ -762,7 +828,7 @@
       {"songId":"pjsk-57","no":20,"encore":true},
       {"songId":"pjsk-585","no":21,"encore":true}
     ]},
-    {"id":"symphony-20251130-night","edition":"2025","name":"Sekai Symphony","city":"osaka","date":"2025-11-30","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2025-2","series":"symphony", "entries": [
+    {"id":"symphony-20251130-night","edition":"2025","name":"Sekai Symphony","city":"osaka","date":"2025-11-30","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2025-2","series":"symphony","poster":"assets/shows/symphony-2025.webp", "entries": [
       {"songId":"pjsk-489","no":1,"encore":false},
       {"songId":"pjsk-132","no":2,"encore":false},
       {"songId":"pjsk-524","no":3,"encore":false},
@@ -785,7 +851,7 @@
       {"songId":"pjsk-57","no":20,"encore":true},
       {"songId":"pjsk-585","no":21,"encore":true}
     ]},
-    {"id":"symphony-20260607-day","edition":"2026","name":"Sekai Symphony","city":"osaka","date":"2026-06-07","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2026-1","series":"symphony", "entries": [
+    {"id":"symphony-20260607-day","edition":"2026","name":"Sekai Symphony","city":"osaka","date":"2026-06-07","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2026-1","series":"symphony","poster":"assets/shows/symphony-2026.webp", "entries": [
       {"songId":"pjsk-578","no":1,"encore":false},
       {"songId":"pjsk-173","no":2,"encore":false},
       {"songId":"pjsk-546","no":3,"encore":false},
@@ -806,7 +872,7 @@
       {"songId":"pjsk-579","no":18,"encore":true},
       {"songId":"pjsk-585","no":19,"encore":true}
     ]},
-    {"id":"symphony-20260607-night","edition":"2026","name":"Sekai Symphony","city":"osaka","date":"2026-06-07","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2026-1","series":"symphony", "entries": [
+    {"id":"symphony-20260607-night","edition":"2026","name":"Sekai Symphony","city":"osaka","date":"2026-06-07","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2026-1","series":"symphony","poster":"assets/shows/symphony-2026.webp", "entries": [
       {"songId":"pjsk-578","no":1,"encore":false},
       {"songId":"pjsk-173","no":2,"encore":false},
       {"songId":"pjsk-546","no":3,"encore":false},
@@ -827,7 +893,7 @@
       {"songId":"pjsk-579","no":18,"encore":true},
       {"songId":"pjsk-585","no":19,"encore":true}
     ]},
-    {"id":"symphony-20260613-day","edition":"2026","name":"Sekai Symphony","city":"yokohama","date":"2026-06-13","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2026-2","series":"symphony", "entries": [
+    {"id":"symphony-20260613-day","edition":"2026","name":"Sekai Symphony","city":"yokohama","date":"2026-06-13","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2026-2","series":"symphony","poster":"assets/shows/symphony-2026.webp", "entries": [
       {"songId":"pjsk-585","no":1,"encore":false},
       {"songId":"pjsk-605","no":2,"encore":false},
       {"songId":"pjsk-546","no":3,"encore":false},
@@ -848,7 +914,7 @@
       {"songId":"pjsk-578","no":18,"encore":true},
       {"songId":"pjsk-579","no":19,"encore":true}
     ]},
-    {"id":"symphony-20260613-night","edition":"2026","name":"Sekai Symphony","city":"yokohama","date":"2026-06-13","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2026-2","series":"symphony", "entries": [
+    {"id":"symphony-20260613-night","edition":"2026","name":"Sekai Symphony","city":"yokohama","date":"2026-06-13","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2026-2","series":"symphony","poster":"assets/shows/symphony-2026.webp", "entries": [
       {"songId":"pjsk-585","no":1,"encore":false},
       {"songId":"pjsk-605","no":2,"encore":false},
       {"songId":"pjsk-546","no":3,"encore":false},
@@ -869,7 +935,7 @@
       {"songId":"pjsk-578","no":18,"encore":true},
       {"songId":"pjsk-579","no":19,"encore":true}
     ]},
-    {"id":"symphony-20260811-day","edition":"2026","name":"Instrumental Harmony","city":"tokyo","date":"2026-08-11","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2026-3","series":"symphony", "entries": [
+    {"id":"symphony-20260811-day","edition":"2026","name":"Instrumental Harmony","city":"tokyo","date":"2026-08-11","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/symphony2026-3","series":"symphony","poster":"assets/shows/symphony-2026-harmony.webp", "entries": [
       {"songId":"pjsk-585","no":1,"encore":false},
       {"songId":"pjsk-646","no":2,"encore":false},
       {"songId":"pjsk-295","no":3,"encore":false},
@@ -888,7 +954,7 @@
       {"songId":"pjsk-336","no":16,"encore":true},
       {"songId":"pjsk-76","no":17,"encore":true}
     ]},
-    {"id":"symphony-20260811-night","edition":"2026","name":"Instrumental Harmony","city":"tokyo","date":"2026-08-11","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2026-4","series":"symphony", "entries": [
+    {"id":"symphony-20260811-night","edition":"2026","name":"Instrumental Harmony","city":"tokyo","date":"2026-08-11","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/symphony2026-4","series":"symphony","poster":"assets/shows/symphony-2026-harmony.webp", "entries": [
       {"songId":"pjsk-585","no":1,"encore":false},
       {"songId":"pjsk-646","no":2,"encore":false},
       {"songId":"pjsk-295","no":3,"encore":false},
@@ -907,7 +973,7 @@
       {"songId":"pjsk-336","no":16,"encore":true},
       {"songId":"pjsk-76","no":17,"encore":true}
     ]},
-    {"id":"thanks-20220923-day","edition":2,"name":"Anniversary · DAY 1","city":"tachikawa","date":"2022-09-23","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-2nd-1","series":"thanks", "entries": [
+    {"id":"thanks-20220923-day","edition":2,"name":"Anniversary · DAY 1","city":"tachikawa","date":"2022-09-23","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-2nd-1","series":"thanks","poster":"assets/shows/thanks-2.webp", "entries": [
       {"songId":"pjsk-61","no":1,"encore":false},
       {"songId":"pjsk-187","no":2,"encore":false},
       {"songId":"pjsk-182","no":3,"encore":false},
@@ -920,7 +986,7 @@
       {"songId":"pjsk-141","no":10,"encore":true},
       {"songId":"pjsk-235","no":11,"encore":true}
     ]},
-    {"id":"thanks-20220924-day","edition":2,"name":"Anniversary · DAY 2","city":"tachikawa","date":"2022-09-24","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-2nd-2","series":"thanks", "entries": [
+    {"id":"thanks-20220924-day","edition":2,"name":"Anniversary · DAY 2","city":"tachikawa","date":"2022-09-24","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-2nd-2","series":"thanks","poster":"assets/shows/thanks-2.webp", "entries": [
       {"songId":"pjsk-57","no":1,"encore":false},
       {"songId":"pjsk-144","no":2,"encore":false},
       {"songId":"pjsk-101","no":3,"encore":false},
@@ -933,7 +999,7 @@
       {"songId":"pjsk-77","no":10,"encore":true},
       {"songId":"pjsk-235","no":11,"encore":true}
     ]},
-    {"id":"thanks-20220924-night","edition":2,"name":"Anniversary · DAY 2","city":"tachikawa","date":"2022-09-24","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-2nd-3","series":"thanks", "entries": [
+    {"id":"thanks-20220924-night","edition":2,"name":"Anniversary · DAY 2","city":"tachikawa","date":"2022-09-24","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-2nd-3","series":"thanks","poster":"assets/shows/thanks-2.webp", "entries": [
       {"songId":"pjsk-173","no":1,"encore":false},
       {"songId":"pjsk-207","no":2,"encore":false},
       {"songId":"pjsk-166","no":3,"encore":false},
@@ -946,7 +1012,7 @@
       {"songId":"pjsk-76","no":10,"encore":true},
       {"songId":"pjsk-235","no":11,"encore":true}
     ]},
-    {"id":"thanks-20230916-day","edition":3,"name":"Anniversary · DAY 1","city":"tokyo","date":"2023-09-16","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-3rd-1","series":"thanks", "entries": [
+    {"id":"thanks-20230916-day","edition":3,"name":"Anniversary · DAY 1","city":"tokyo","date":"2023-09-16","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-3rd-1","series":"thanks","poster":"assets/shows/thanks-3.webp", "entries": [
       {"songId":"pjsk-99","no":1,"encore":false},
       {"songId":"pjsk-89","no":2,"encore":false},
       {"songId":"pjsk-156","no":3,"encore":false},
@@ -958,7 +1024,7 @@
       {"songId":"pjsk-235","no":9,"encore":true},
       {"songId":"pjsk-366","no":10,"encore":true}
     ]},
-    {"id":"thanks-20230916-night","edition":3,"name":"Anniversary · DAY 1","city":"tokyo","date":"2023-09-16","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-3rd-2","series":"thanks", "entries": [
+    {"id":"thanks-20230916-night","edition":3,"name":"Anniversary · DAY 1","city":"tokyo","date":"2023-09-16","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-3rd-2","series":"thanks","poster":"assets/shows/thanks-3.webp", "entries": [
       {"songId":"pjsk-156","no":1,"encore":false},
       {"songId":"pjsk-239","no":2,"encore":false},
       {"songId":"pjsk-99","no":3,"encore":false},
@@ -970,7 +1036,7 @@
       {"songId":"pjsk-76","no":9,"encore":true},
       {"songId":"pjsk-366","no":10,"encore":true}
     ]},
-    {"id":"thanks-20230917-day","edition":3,"name":"Anniversary · DAY 2","city":"tokyo","date":"2023-09-17","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-3rd-3","series":"thanks", "entries": [
+    {"id":"thanks-20230917-day","edition":3,"name":"Anniversary · DAY 2","city":"tokyo","date":"2023-09-17","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-3rd-3","series":"thanks","poster":"assets/shows/thanks-3.webp", "entries": [
       {"songId":"pjsk-160","no":1,"encore":false},
       {"songId":"pjsk-224","no":2,"encore":false},
       {"songId":"pjsk-62","no":3,"encore":false},
@@ -982,7 +1048,7 @@
       {"songId":"pjsk-141","no":9,"encore":true},
       {"songId":"pjsk-366","no":10,"encore":true}
     ]},
-    {"id":"thanks-20230917-night","edition":3,"name":"Anniversary · DAY 2","city":"tokyo","date":"2023-09-17","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-3rd-4","series":"thanks", "entries": [
+    {"id":"thanks-20230917-night","edition":3,"name":"Anniversary · DAY 2","city":"tokyo","date":"2023-09-17","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-3rd-4","series":"thanks","poster":"assets/shows/thanks-3.webp", "entries": [
       {"songId":"pjsk-304","no":1,"encore":false},
       {"songId":"pjsk-353","no":2,"encore":false},
       {"songId":"pjsk-105","no":3,"encore":false},
@@ -994,12 +1060,12 @@
       {"songId":"pjsk-77","no":9,"encore":true},
       {"songId":"pjsk-366","no":10,"encore":true}
     ]},
-    {"id":"thanks-20240927-eve","edition":4,"name":"Anniversary","city":"yokohama","date":"2024-09-27","slot":"eve","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-4th-0","series":"thanks", "entries": [
+    {"id":"thanks-20240927-eve","edition":4,"name":"Anniversary","city":"yokohama","date":"2024-09-27","slot":"eve","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-4th-0","series":"thanks","poster":"assets/shows/thanks-4.webp", "entries": [
       {"songId":"pjsk-141","no":1,"encore":false},
       {"songId":"pjsk-235","no":2,"encore":false},
       {"songId":"pjsk-366","no":3,"encore":false}
     ]},
-    {"id":"thanks-20240928-day","edition":4,"name":"Anniversary","city":"yokohama","date":"2024-09-28","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-4th-1","series":"thanks", "entries": [
+    {"id":"thanks-20240928-day","edition":4,"name":"Anniversary","city":"yokohama","date":"2024-09-28","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-4th-1","series":"thanks","poster":"assets/shows/thanks-4.webp", "entries": [
       {"songId":"pjsk-276","no":1,"encore":false},
       {"songId":"pjsk-402","no":2,"encore":false},
       {"songId":"pjsk-369","no":3,"encore":false},
@@ -1015,7 +1081,7 @@
       {"songId":"pjsk-237","no":13,"encore":true},
       {"songId":"pjsk-489","no":14,"encore":true}
     ]},
-    {"id":"thanks-20240928-night","edition":4,"name":"Anniversary","city":"yokohama","date":"2024-09-28","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-4th-2","series":"thanks", "entries": [
+    {"id":"thanks-20240928-night","edition":4,"name":"Anniversary","city":"yokohama","date":"2024-09-28","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-4th-2","series":"thanks","poster":"assets/shows/thanks-4.webp", "entries": [
       {"songId":"pjsk-493","no":1,"encore":false},
       {"songId":"pjsk-355","no":2,"encore":false},
       {"songId":"pjsk-352","no":3,"encore":false},
@@ -1031,7 +1097,7 @@
       {"songId":"pjsk-239","no":13,"encore":true},
       {"songId":"pjsk-489","no":14,"encore":true}
     ]},
-    {"id":"thanks-20251018-live","edition":5,"name":"Anniversary · DAY 1","city":"tokyo","date":"2025-10-18","slot":"specialLive","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-1","series":"thanks", "entries": [
+    {"id":"thanks-20251018-live","edition":5,"name":"Anniversary · DAY 1","city":"tokyo","date":"2025-10-18","slot":"specialLive","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-1","series":"thanks","poster":"assets/shows/thanks-5.webp", "entries": [
       {"songId":"pjsk-289","no":1,"encore":false},
       {"songId":"pjsk-172","no":2,"encore":false},
       {"songId":"pjsk-510","no":3,"encore":false},
@@ -1057,7 +1123,7 @@
       {"songId":"pjsk-585","no":23,"encore":true},
       {"songId":"pjsk-579","no":24,"encore":true}
     ]},
-    {"id":"thanks-20251019-live","edition":5,"name":"Anniversary · DAY 2","city":"tokyo","date":"2025-10-19","slot":"specialLive","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-2","series":"thanks", "entries": [
+    {"id":"thanks-20251019-live","edition":5,"name":"Anniversary · DAY 2","city":"tokyo","date":"2025-10-19","slot":"specialLive","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-2","series":"thanks","poster":"assets/shows/thanks-5.webp", "entries": [
       {"songId":"pjsk-499","no":1,"encore":false},
       {"songId":"pjsk-299","no":2,"encore":false},
       {"songId":"pjsk-255","no":3,"encore":false},
@@ -1083,7 +1149,7 @@
       {"songId":"pjsk-585","no":23,"encore":true},
       {"songId":"pjsk-579","no":24,"encore":true}
     ]},
-    {"id":"thanks-20261003-live","edition":6,"name":"Anniversary · DAY 1","city":"tokyo","date":"2026-10-03","slot":"specialLive","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-6th-1","series":"thanks", "entries": [
+    {"id":"thanks-20261003-live","edition":6,"name":"Anniversary · DAY 1","city":"tokyo","date":"2026-10-03","slot":"specialLive","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-6th-1","series":"thanks","poster":"assets/shows/thanks-6.webp", "entries": [
       {"songId":"pjsk-551","no":1,"encore":false},
       {"songId":"pjsk-477","no":2,"encore":false},
       {"songId":"pjsk-670","no":3,"encore":false},
@@ -1117,7 +1183,7 @@
       {"songId":"pjsk-743","no":31,"encore":true},
       {"songId":"pjsk-730","no":32,"encore":true}
     ]},
-    {"id":"thanks-20261004-live","edition":6,"name":"Anniversary · DAY 2","city":"tokyo","date":"2026-10-04","slot":"specialLive","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-6th-2","series":"thanks", "entries": [
+    {"id":"thanks-20261004-live","edition":6,"name":"Anniversary · DAY 2","city":"tokyo","date":"2026-10-04","slot":"specialLive","source":"https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-6th-2","series":"thanks","poster":"assets/shows/thanks-6.webp", "entries": [
       {"songId":"pjsk-601","no":1,"encore":false},
       {"songId":"pjsk-723","no":2,"encore":false},
       {"songId":"pjsk-665","no":3,"encore":false},
@@ -1153,55 +1219,419 @@
       {"songId":"pjsk-788","no":33,"encore":true},
       {"songId":"pjsk-730","no":34,"encore":true}
     ]},
-    {"id":"fanmeeting-20260412-day","edition":"2026","name":"MORE MORE JUMP！","city":"natori","date":"2026-04-12","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_mmj_1","series":"fanmeeting","unit":"mmj", "entries": [
+    {"id":"fanmeeting-20260412-day","edition":"2026","name":"MORE MORE JUMP！","city":"natori","date":"2026-04-12","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_mmj_1","series":"fanmeeting","unit":"mmj","poster":"assets/shows/fanmeeting-2026-mmj.webp", "entries": [
       {"songId":"pjsk-582","no":1,"encore":false},
       {"songId":"pjsk-429","no":2,"encore":false},
       {"songId":"pjsk-112","no":3,"encore":false}
     ]},
-    {"id":"fanmeeting-20260412-night","edition":"2026","name":"MORE MORE JUMP！","city":"natori","date":"2026-04-12","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_mmj_2","series":"fanmeeting","unit":"mmj", "entries": [
+    {"id":"fanmeeting-20260412-night","edition":"2026","name":"MORE MORE JUMP！","city":"natori","date":"2026-04-12","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_mmj_2","series":"fanmeeting","unit":"mmj","poster":"assets/shows/fanmeeting-2026-mmj.webp", "entries": [
       {"songId":"pjsk-99","no":1,"encore":false},
       {"songId":"pjsk-582","no":2,"encore":false},
       {"songId":"pjsk-112","no":3,"encore":false}
     ]},
-    {"id":"fanmeeting-20260516-day","edition":"2026","name":"Vivid BAD SQUAD","city":"kobe","date":"2026-05-16","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_vbs_1","series":"fanmeeting","unit":"vbs", "entries": [
+    {"id":"fanmeeting-20260516-day","edition":"2026","name":"Vivid BAD SQUAD","city":"kobe","date":"2026-05-16","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_vbs_1","series":"fanmeeting","unit":"vbs","poster":"assets/shows/fanmeeting-2026-vbs.webp", "entries": [
       {"songId":"pjsk-280","no":1,"encore":false},
       {"songId":"pjsk-497","no":2,"encore":false},
       {"songId":"pjsk-478","no":3,"encore":false}
     ]},
-    {"id":"fanmeeting-20260516-night","edition":"2026","name":"Vivid BAD SQUAD","city":"kobe","date":"2026-05-16","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_vbs_2","series":"fanmeeting","unit":"vbs", "entries": [
+    {"id":"fanmeeting-20260516-night","edition":"2026","name":"Vivid BAD SQUAD","city":"kobe","date":"2026-05-16","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_vbs_2","series":"fanmeeting","unit":"vbs","poster":"assets/shows/fanmeeting-2026-vbs.webp", "entries": [
       {"songId":"pjsk-497","no":1,"encore":false},
       {"songId":"pjsk-478","no":2,"encore":false},
       {"songId":"pjsk-471","no":3,"encore":false}
     ]},
-    {"id":"fanmeeting-20260808-day","edition":"2026","name":"Leo/need","city":"tokyo","date":"2026-08-08","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_ln_1","series":"fanmeeting","unit":"ln", "entries": [
+    {"id":"fanmeeting-20260808-day","edition":"2026","name":"Leo/need","city":"tokyo","date":"2026-08-08","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_ln_1","series":"fanmeeting","unit":"ln","poster":"assets/shows/fanmeeting-2026-ln.webp", "entries": [
       {"songId":"pjsk-257","no":1,"encore":false},
       {"songId":"pjsk-173","no":2,"encore":false},
       {"songId":"pjsk-207","no":3,"encore":false}
     ]},
-    {"id":"fanmeeting-20260808-night","edition":"2026","name":"Leo/need","city":"tokyo","date":"2026-08-08","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_ln_1","series":"fanmeeting","unit":"ln", "entries": [
+    {"id":"fanmeeting-20260808-night","edition":"2026","name":"Leo/need","city":"tokyo","date":"2026-08-08","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_ln_1","series":"fanmeeting","unit":"ln","poster":"assets/shows/fanmeeting-2026-ln.webp", "entries": [
       {"songId":"pjsk-257","no":1,"encore":false},
       {"songId":"pjsk-173","no":2,"encore":false},
       {"songId":"pjsk-207","no":3,"encore":false}
     ]},
-    {"id":"fanmeeting-20260816-day","edition":"2026","name":"ワンダーランズ×ショウタイム","city":"konan","date":"2026-08-16","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_ws","series":"fanmeeting","unit":"wxs", "entries": [
+    {"id":"fanmeeting-20260816-day","edition":"2026","name":"ワンダーランズ×ショウタイム","city":"konan","date":"2026-08-16","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_ws","series":"fanmeeting","unit":"wxs","poster":"assets/shows/fanmeeting-2026-wxs.webp", "entries": [
       {"songId":"pjsk-333","no":1,"encore":false},
       {"songId":"pjsk-160","no":2,"encore":false},
       {"songId":"pjsk-166","no":3,"encore":false}
     ]},
-    {"id":"fanmeeting-20260816-night","edition":"2026","name":"ワンダーランズ×ショウタイム","city":"konan","date":"2026-08-16","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_ws","series":"fanmeeting","unit":"wxs", "entries": [
+    {"id":"fanmeeting-20260816-night","edition":"2026","name":"ワンダーランズ×ショウタイム","city":"konan","date":"2026-08-16","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_ws","series":"fanmeeting","unit":"wxs","poster":"assets/shows/fanmeeting-2026-wxs.webp", "entries": [
       {"songId":"pjsk-333","no":1,"encore":false},
       {"songId":"pjsk-160","no":2,"encore":false},
       {"songId":"pjsk-166","no":3,"encore":false}
     ]},
-    {"id":"fanmeeting-20260905-day","edition":"2026","name":"25時、ナイトコードで。","city":"oita","date":"2026-09-05","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_25","series":"fanmeeting","unit":"n25", "entries": [
+    {"id":"fanmeeting-20260905-day","edition":"2026","name":"25時、ナイトコードで。","city":"oita","date":"2026-09-05","slot":"day","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_25","series":"fanmeeting","unit":"n25","poster":"assets/shows/fanmeeting-2026-n25.webp", "entries": [
       {"songId":"pjsk-500","no":1,"encore":false},
       {"songId":"pjsk-248","no":2,"encore":false},
       {"songId":"pjsk-353","no":3,"encore":false}
     ]},
-    {"id":"fanmeeting-20260905-night","edition":"2026","name":"25時、ナイトコードで。","city":"oita","date":"2026-09-05","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_25","series":"fanmeeting","unit":"n25", "entries": [
+    {"id":"fanmeeting-20260905-night","edition":"2026","name":"25時、ナイトコードで。","city":"oita","date":"2026-09-05","slot":"night","source":"https://prsk3usi9s.vercel.app/lives/1st_fan_meeting_25","series":"fanmeeting","unit":"n25","poster":"assets/shows/fanmeeting-2026-n25.webp", "entries": [
       {"songId":"pjsk-500","no":1,"encore":false},
       {"songId":"pjsk-248","no":2,"encore":false},
       {"songId":"pjsk-353","no":3,"encore":false}
+    ]},
+    {"id":"connect-20220611","edition":"2022","name":"Vivid BAD SQUAD 1st · CRASH","city":"inGame","date":"2022-06-11","slot":"mainShow","times":["14:00","17:30","21:00"],"source":"https://prsk3usi9s.vercel.app/lives/vbs-crash","series":"connect","poster":"assets/shows/connect-vbs-crash.webp", "entries": [
+      {"songId":"pjsk-55","no":1,"encore":false},
+      {"songId":"pjsk-156","no":2,"encore":false},
+      {"songId":"pjsk-101","no":3,"encore":false},
+      {"songId":"pjsk-126","no":4,"encore":false},
+      {"songId":"pjsk-27","no":5,"encore":true},
+      {"songId":"pjsk-95","no":6,"encore":true},
+      {"songId":"pjsk-54","no":7,"encore":true}
+    ]},
+    {"id":"connect-20221009","edition":"2022","name":"2nd ANNIVERSARY SPECIAL STAGE","city":"inGame","date":"2022-10-09","slot":"mainShow","times":["14:00","20:00"],"source":"https://prsk3usi9s.vercel.app/lives/all-2ndanv","series":"connect","poster":"assets/shows/connect-all-2ndanv.webp", "entries": [
+      {"songId":"pjsk-141","no":1,"encore":false},
+      {"songId":"pjsk-110","no":2,"encore":false},
+      {"songId":"pjsk-110","no":3,"encore":false},
+      {"songId":"pjsk-89","no":4,"encore":false},
+      {"songId":"pjsk-193","no":5,"encore":false},
+      {"songId":"pjsk-132","no":6,"encore":false},
+      {"songId":"pjsk-64","no":7,"encore":false},
+      {"songId":"pjsk-239","no":8,"encore":false},
+      {"songId":"pjsk-217","no":9,"encore":false},
+      {"songId":"pjsk-62","no":10,"encore":false},
+      {"songId":"pjsk-187","no":11,"encore":false},
+      {"songId":"pjsk-105","no":12,"encore":false},
+      {"songId":"pjsk-127","no":13,"encore":false},
+      {"songId":"pjsk-76","no":14,"encore":false},
+      {"songId":"pjsk-77","no":15,"encore":false},
+      {"songId":"pjsk-50","no":16,"encore":true},
+      {"songId":"pjsk-235","no":17,"encore":true}
+    ]},
+    {"id":"connect-20230319","edition":"2023","name":"MORE MORE JUMP！ 1st · JUMPIN！","city":"inGame","date":"2023-03-19","slot":"mainShow","times":["14:00","17:00","20:00"],"source":"https://prsk3usi9s.vercel.app/lives/mmj-jumpin","series":"connect","poster":"assets/shows/connect-mmj-jumpin.webp", "entries": [
+      {"songId":"pjsk-140","no":1,"encore":false},
+      {"songId":"pjsk-144","no":2,"encore":false},
+      {"songId":"pjsk-209","no":3,"encore":false},
+      {"songId":"pjsk-112","no":4,"encore":false},
+      {"songId":"pjsk-121","no":5,"encore":true},
+      {"songId":"pjsk-168","no":6,"encore":true},
+      {"songId":"pjsk-57","no":7,"encore":true}
+    ]},
+    {"id":"connect-20230521","edition":"2023","name":"Leo/need 1st · SPARKLE","city":"inGame","date":"2023-05-21","slot":"mainShow","times":["14:00","17:00","20:00"],"source":"https://prsk3usi9s.vercel.app/lives/ln-sparkle","series":"connect","poster":"assets/shows/connect-ln-sparkle.webp", "entries": [
+      {"songId":"pjsk-207","no":1,"encore":false},
+      {"songId":"pjsk-97","no":2,"encore":false},
+      {"songId":"pjsk-196","no":3,"encore":false},
+      {"songId":"pjsk-257","no":4,"encore":false},
+      {"songId":"pjsk-289","no":5,"encore":true},
+      {"songId":"pjsk-323","no":6,"encore":true},
+      {"songId":"pjsk-63","no":7,"encore":true}
+    ]},
+    {"id":"connect-20230709","edition":"2023","name":"25時、ナイトコードで。 1st · moment","city":"inGame","date":"2023-07-09","slot":"mainShow","times":["14:00","17:00","20:00"],"source":"https://prsk3usi9s.vercel.app/lives/25-moment","series":"connect","poster":"assets/shows/connect-25-moment.webp", "entries": [
+      {"songId":"pjsk-203","no":1,"encore":false},
+      {"songId":"pjsk-90","no":2,"encore":false},
+      {"songId":"pjsk-116","no":3,"encore":false},
+      {"songId":"pjsk-248","no":4,"encore":false},
+      {"songId":"pjsk-194","no":5,"encore":true},
+      {"songId":"pjsk-170","no":6,"encore":true},
+      {"songId":"pjsk-60","no":7,"encore":true}
+    ]},
+    {"id":"connect-20230806","edition":"2023","name":"ワンダーランズ×ショウタイム 1st · STORIES","city":"inGame","date":"2023-08-06","slot":"mainShow","times":["14:00","17:00","20:00"],"source":"https://prsk3usi9s.vercel.app/lives/ws-stories","series":"connect","poster":"assets/shows/connect-ws-stories.webp", "entries": [
+      {"songId":"pjsk-160","no":1,"encore":false},
+      {"songId":"pjsk-178","no":2,"encore":false},
+      {"songId":"pjsk-166","no":3,"encore":false},
+      {"songId":"pjsk-224","no":4,"encore":false},
+      {"songId":"pjsk-138","no":5,"encore":true},
+      {"songId":"pjsk-122","no":6,"encore":true},
+      {"songId":"pjsk-51","no":7,"encore":true}
+    ]},
+    {"id":"connect-20231008","edition":"2023","name":"3rd ANNIVERSARY Memorial Stage","city":"inGame","date":"2023-10-08","slot":"mainShow","times":["14:00","19:00"],"source":"https://prsk3usi9s.vercel.app/lives/all-memorial-stage","series":"connect","poster":"assets/shows/connect-all-memorial-stage.webp", "entries": [
+      {"songId":"pjsk-235","no":1,"encore":false},
+      {"songId":"pjsk-119","no":2,"encore":false},
+      {"songId":"pjsk-63","no":3,"encore":false},
+      {"songId":"pjsk-64","no":4,"encore":false},
+      {"songId":"pjsk-132","no":5,"encore":false},
+      {"songId":"pjsk-259","no":6,"encore":false},
+      {"songId":"pjsk-310","no":7,"encore":false},
+      {"songId":"pjsk-375","no":8,"encore":false},
+      {"songId":"pjsk-54","no":9,"encore":false},
+      {"songId":"pjsk-101","no":10,"encore":false},
+      {"songId":"pjsk-182","no":11,"encore":false},
+      {"songId":"pjsk-267","no":12,"encore":false},
+      {"songId":"pjsk-373","no":13,"encore":false},
+      {"songId":"pjsk-356","no":14,"encore":false},
+      {"songId":"pjsk-86","no":15,"encore":false},
+      {"songId":"pjsk-60","no":16,"encore":false},
+      {"songId":"pjsk-187","no":17,"encore":false},
+      {"songId":"pjsk-189","no":18,"encore":false},
+      {"songId":"pjsk-248","no":19,"encore":false},
+      {"songId":"pjsk-300","no":20,"encore":false},
+      {"songId":"pjsk-345","no":21,"encore":false},
+      {"songId":"pjsk-146","no":22,"encore":false},
+      {"songId":"pjsk-51","no":23,"encore":false},
+      {"songId":"pjsk-52","no":24,"encore":false},
+      {"songId":"pjsk-178","no":25,"encore":false},
+      {"songId":"pjsk-333","no":26,"encore":false},
+      {"songId":"pjsk-324","no":27,"encore":false},
+      {"songId":"pjsk-386","no":28,"encore":false},
+      {"songId":"pjsk-57","no":29,"encore":false},
+      {"songId":"pjsk-99","no":30,"encore":false},
+      {"songId":"pjsk-193","no":31,"encore":false},
+      {"songId":"pjsk-295","no":32,"encore":false},
+      {"songId":"pjsk-287","no":33,"encore":false},
+      {"songId":"pjsk-374","no":34,"encore":false},
+      {"songId":"pjsk-368","no":35,"encore":true},
+      {"songId":"pjsk-366","no":36,"encore":true}
+    ]},
+    {"id":"connect-20240615","edition":"2024","name":"RESONANCE BEATS!!","city":"inGame","date":"2024-06-15","slot":"mainShow","times":["14:00","18:00"],"source":"https://prsk3usi9s.vercel.app/lives/ln_vbs-resonance-beats","series":"connect","poster":"assets/shows/connect-ln-vbs-resonance-beats.webp", "entries": [
+      {"songId":"pjsk-236","no":1,"encore":false},
+      {"songId":"pjsk-257","no":2,"encore":false},
+      {"songId":"pjsk-280","no":3,"encore":false},
+      {"songId":"pjsk-244","no":4,"encore":false},
+      {"songId":"pjsk-173","no":5,"encore":false},
+      {"songId":"pjsk-423","no":6,"encore":false},
+      {"songId":"pjsk-182","no":7,"encore":false},
+      {"songId":"pjsk-421","no":8,"encore":false},
+      {"songId":"pjsk-6","no":9,"encore":false},
+      {"songId":"pjsk-253","no":10,"encore":false},
+      {"songId":"pjsk-366","no":11,"encore":true}
+    ]},
+    {"id":"connect-20241006","edition":"2024","name":"4th ANNIVERSARY Brilliant Stage","city":"inGame","date":"2024-10-06","slot":"mainShow","times":["14:00","18:00"],"source":"https://prsk3usi9s.vercel.app/lives/all-brilliant-stage","series":"connect","poster":"assets/shows/connect-all-brilliant-stage.webp", "entries": [
+      {"songId":"pjsk-235","no":1,"encore":false},
+      {"songId":"pjsk-366","no":2,"encore":false},
+      {"songId":"pjsk-411","no":3,"encore":false},
+      {"songId":"pjsk-452","no":4,"encore":false},
+      {"songId":"pjsk-397","no":5,"encore":false},
+      {"songId":"pjsk-166","no":6,"encore":false},
+      {"songId":"pjsk-282","no":7,"encore":false},
+      {"songId":"pjsk-472","no":8,"encore":false},
+      {"songId":"pjsk-424","no":9,"encore":false},
+      {"songId":"pjsk-173","no":10,"encore":false},
+      {"songId":"pjsk-383","no":11,"encore":false},
+      {"songId":"pjsk-351","no":12,"encore":false},
+      {"songId":"pjsk-159","no":13,"encore":false},
+      {"songId":"pjsk-524","no":14,"encore":false},
+      {"songId":"pjsk-405","no":15,"encore":false},
+      {"songId":"pjsk-112","no":16,"encore":false},
+      {"songId":"pjsk-457","no":17,"encore":false},
+      {"songId":"pjsk-429","no":18,"encore":false},
+      {"songId":"pjsk-264","no":19,"encore":false},
+      {"songId":"pjsk-422","no":20,"encore":false},
+      {"songId":"pjsk-384","no":21,"encore":false},
+      {"songId":"pjsk-149","no":22,"encore":false},
+      {"songId":"pjsk-142","no":23,"encore":false},
+      {"songId":"pjsk-304","no":24,"encore":false},
+      {"songId":"pjsk-353","no":25,"encore":false},
+      {"songId":"pjsk-492","no":26,"encore":false},
+      {"songId":"pjsk-398","no":27,"encore":false},
+      {"songId":"pjsk-316","no":28,"encore":false},
+      {"songId":"pjsk-280","no":29,"encore":false},
+      {"songId":"pjsk-126","no":30,"encore":false},
+      {"songId":"pjsk-497","no":31,"encore":false},
+      {"songId":"pjsk-471","no":32,"encore":false},
+      {"songId":"pjsk-403","no":33,"encore":true},
+      {"songId":"pjsk-256","no":34,"encore":true},
+      {"songId":"pjsk-84","no":35,"encore":true},
+      {"songId":"pjsk-335","no":36,"encore":true},
+      {"songId":"pjsk-47","no":37,"encore":true},
+      {"songId":"pjsk-489","no":38,"encore":true}
+    ]},
+    {"id":"connect-20250222","edition":"2025","name":"Ensemble in SEKAI","city":"inGame","date":"2025-02-22","slot":"day1","times":["13:30","17:30"],"source":"https://prsk3usi9s.vercel.app/lives/other-ensemble-in-sekai-1","series":"connect","poster":"assets/shows/connect-other-ensemble-in-sekai.webp", "entries": [
+      {"songId":"pjsk-138","no":1,"encore":false},
+      {"songId":"pjsk-180","no":2,"encore":false},
+      {"songId":"pjsk-410","no":3,"encore":false},
+      {"title":"トゥインクル空中戦","no":4,"encore":false},
+      {"title":"Melody in the Dark","no":5,"encore":false},
+      {"songId":"pjsk-171","no":6,"encore":false},
+      {"songId":"pjsk-375","no":7,"encore":false},
+      {"songId":"pjsk-402","no":8,"encore":false},
+      {"songId":"pjsk-248","no":9,"encore":false},
+      {"title":"百花繚乱、紅月夜(2025 ver.)","no":10,"encore":false},
+      {"title":"FALLIN' LOVE=IT'S WONDERLAND","no":11,"encore":false},
+      {"songId":"pjsk-361","no":12,"encore":false},
+      {"songId":"pjsk-374","no":13,"encore":false},
+      {"songId":"pjsk-360","no":14,"encore":false},
+      {"songId":"pjsk-386","no":15,"encore":false},
+      {"title":"Honeycomb Summer","no":16,"encore":false},
+      {"title":"祝福のLibrary","no":17,"encore":false},
+      {"title":"THE GENESIS","no":18,"encore":false},
+      {"title":"Ringing evil phone","no":19,"encore":false},
+      {"title":"FIST OF SOUL","no":20,"encore":false},
+      {"title":"Have you been naughty or nice?","no":21,"encore":false},
+      {"songId":"pjsk-50","no":22,"encore":false},
+      {"songId":"pjsk-536","no":23,"encore":true},
+      {"songId":"pjsk-555","no":24,"encore":true}
+    ]},
+    {"id":"connect-20250223","edition":"2025","name":"Ensemble in SEKAI","city":"inGame","date":"2025-02-23","slot":"day2","times":["13:30","17:30"],"source":"https://prsk3usi9s.vercel.app/lives/other-ensemble-in-sekai-2","series":"connect","poster":"assets/shows/connect-other-ensemble-in-sekai.webp", "entries": [
+      {"songId":"pjsk-69","no":1,"encore":false},
+      {"songId":"pjsk-397","no":2,"encore":false},
+      {"songId":"pjsk-360","no":3,"encore":false},
+      {"title":"The Tempest Night","no":4,"encore":false},
+      {"title":"熱血☆流星忍法帖","no":5,"encore":false},
+      {"title":"愉快痛快 That's alright!","no":6,"encore":false},
+      {"songId":"pjsk-345","no":7,"encore":false},
+      {"songId":"pjsk-402","no":8,"encore":false},
+      {"songId":"pjsk-159","no":9,"encore":false},
+      {"songId":"pjsk-171","no":10,"encore":false},
+      {"title":"Black Out See Saw","no":11,"encore":false},
+      {"title":"Fight for Judge","no":12,"encore":false},
+      {"songId":"pjsk-193","no":13,"encore":false},
+      {"songId":"pjsk-361","no":14,"encore":false},
+      {"songId":"pjsk-410","no":15,"encore":false},
+      {"songId":"pjsk-471","no":16,"encore":false},
+      {"title":"Brilliant Smile","no":17,"encore":false},
+      {"title":"Welcome to the Trickstar Night☆","no":18,"encore":false},
+      {"title":"Midnight Butlers","no":19,"encore":false},
+      {"title":"デートプランA to Z","no":20,"encore":false},
+      {"title":"ムーンライトディスコ","no":21,"encore":false},
+      {"songId":"pjsk-368","no":22,"encore":false},
+      {"songId":"pjsk-536","no":23,"encore":true},
+      {"songId":"pjsk-555","no":24,"encore":true}
+    ]},
+    {"id":"connect-20250727","edition":"2025","name":"Dreamscape","city":"inGame","date":"2025-07-27","slot":"mainShow","times":["14:00","18:00"],"source":"https://prsk3usi9s.vercel.app/lives/25_vs-dreamscape","series":"connect","poster":"assets/shows/connect-25-vs-dreamscape.webp", "entries": [
+      {"songId":"pjsk-507","no":1,"encore":false},
+      {"songId":"pjsk-462","no":2,"encore":false},
+      {"songId":"pjsk-216","no":3,"encore":false},
+      {"songId":"pjsk-149","no":4,"encore":false},
+      {"songId":"pjsk-549","no":5,"encore":false},
+      {"songId":"pjsk-338","no":6,"encore":false},
+      {"songId":"pjsk-271","no":7,"encore":false},
+      {"songId":"pjsk-370","no":8,"encore":false},
+      {"songId":"pjsk-500","no":9,"encore":false},
+      {"songId":"pjsk-50","no":10,"encore":false},
+      {"songId":"pjsk-470","no":11,"encore":true},
+      {"songId":"pjsk-141","no":12,"encore":true}
+    ]},
+    {"id":"connect-20251102","edition":"2025","name":"わん！もあ！HAPPY TIME","city":"inGame","date":"2025-11-02","slot":"mainShow","times":["14:30","18:30"],"source":"https://prsk3usi9s.vercel.app/lives/mmj_ws_one-more-happy-time","series":"connect","poster":"assets/shows/connect-mmj-ws-one-more-happy-time.webp", "entries": [
+      {"songId":"pjsk-320","no":1,"encore":false},
+      {"songId":"pjsk-475","no":2,"encore":false},
+      {"songId":"pjsk-377","no":3,"encore":false},
+      {"songId":"pjsk-436","no":4,"encore":false},
+      {"songId":"pjsk-346","no":5,"encore":false},
+      {"songId":"pjsk-530","no":6,"encore":false},
+      {"songId":"pjsk-89","no":7,"encore":false},
+      {"songId":"pjsk-635","no":8,"encore":false},
+      {"songId":"pjsk-582","no":9,"encore":false},
+      {"songId":"pjsk-539","no":10,"encore":false},
+      {"songId":"pjsk-575","no":11,"encore":false},
+      {"songId":"pjsk-538","no":12,"encore":false},
+      {"songId":"pjsk-212","no":13,"encore":false},
+      {"songId":"pjsk-649","no":14,"encore":false},
+      {"songId":"pjsk-560","no":15,"encore":false},
+      {"songId":"pjsk-577","no":16,"encore":false},
+      {"songId":"pjsk-369","no":17,"encore":false},
+      {"songId":"pjsk-480","no":18,"encore":false},
+      {"songId":"pjsk-235","no":19,"encore":false}
+    ]},
+    {"id":"connect-20260510","edition":"2026","name":"Parallel Paaaarty!!!!","city":"inGame","date":"2026-05-10","slot":"mainShow","times":["14:00","18:00"],"source":"https://prsk3usi9s.vercel.app/lives/all-parallel-paaaarty","series":"connect","poster":"assets/shows/connect-all-parallel-paaaarty.webp", "entries": [
+      {"songId":"pjsk-329","no":1,"encore":false},
+      {"songId":"pjsk-571","no":2,"encore":false},
+      {"songId":"pjsk-242","no":3,"encore":false},
+      {"songId":"pjsk-491","no":4,"encore":false},
+      {"songId":"pjsk-19","no":5,"encore":false},
+      {"songId":"pjsk-229","no":6,"encore":false},
+      {"songId":"pjsk-667","no":7,"encore":false},
+      {"songId":"pjsk-208","no":8,"encore":false},
+      {"songId":"pjsk-458","no":9,"encore":false},
+      {"songId":"pjsk-154","no":10,"encore":false},
+      {"songId":"pjsk-201","no":11,"encore":false},
+      {"songId":"pjsk-198","no":12,"encore":false},
+      {"songId":"pjsk-408","no":13,"encore":false},
+      {"songId":"pjsk-331","no":14,"encore":true}
+    ]},
+    {"id":"connect-20261024","edition":"2026","name":"GO Hoppin' Parade","city":"inGame","date":"2026-10-24","slot":"day1","times":["13:00","18:00"],"source":"https://prsk3usi9s.vercel.app/lives/all-go-hoppin-parade-1","series":"connect","poster":"assets/shows/connect-all-go-hoppin-parade.webp", "entries": [
+      {"songId":"pjsk-165","no":1,"encore":false},
+      {"songId":"pjsk-145","no":2,"encore":false},
+      {"songId":"pjsk-705","no":3,"encore":false},
+      {"songId":"pjsk-15","no":4,"encore":false},
+      {"songId":"pjsk-264","no":5,"encore":false},
+      {"songId":"pjsk-546","no":6,"encore":false},
+      {"songId":"pjsk-397","no":7,"encore":false},
+      {"songId":"pjsk-381","no":8,"encore":false},
+      {"songId":"pjsk-353","no":9,"encore":false},
+      {"songId":"pjsk-182","no":10,"encore":false},
+      {"songId":"pjsk-252","no":11,"encore":false},
+      {"songId":"pjsk-660","no":12,"encore":false},
+      {"songId":"pjsk-124","no":13,"encore":false},
+      {"songId":"pjsk-521","no":14,"encore":false},
+      {"songId":"pjsk-360","no":15,"encore":false},
+      {"songId":"pjsk-336","no":16,"encore":false}
+    ]},
+    {"id":"connect-20261025","edition":"2026","name":"GO Hoppin' Parade","city":"inGame","date":"2026-10-25","slot":"day2","times":["13:00","18:00"],"source":"https://prsk3usi9s.vercel.app/lives/all-go-hoppin-parade-2","series":"connect","poster":"assets/shows/connect-all-go-hoppin-parade.webp", "entries": [
+      {"songId":"pjsk-128","no":1,"encore":false},
+      {"songId":"pjsk-559","no":2,"encore":false},
+      {"songId":"pjsk-410","no":3,"encore":false},
+      {"songId":"pjsk-723","no":4,"encore":false},
+      {"songId":"pjsk-264","no":5,"encore":false},
+      {"songId":"pjsk-546","no":6,"encore":false},
+      {"songId":"pjsk-397","no":7,"encore":false},
+      {"songId":"pjsk-381","no":8,"encore":false},
+      {"songId":"pjsk-353","no":9,"encore":false},
+      {"songId":"pjsk-182","no":10,"encore":false},
+      {"songId":"pjsk-252","no":11,"encore":false},
+      {"songId":"pjsk-660","no":12,"encore":false},
+      {"songId":"pjsk-124","no":13,"encore":false},
+      {"songId":"pjsk-494","no":14,"encore":false},
+      {"songId":"pjsk-493","no":15,"encore":false},
+      {"songId":"pjsk-336","no":16,"encore":false}
+    ]},
+    {"id":"connect-20261128","edition":"2026","name":"AWAKE Real Pulse","city":"inGame","date":"2026-11-28","slot":"day1","times":["13:00","18:00"],"source":"https://prsk3usi9s.vercel.app/lives/all-awake-real-pulse-1","series":"connect","poster":"assets/shows/connect-all-awake-real-pulse.webp", "entries": [
+      {"songId":"pjsk-207","no":1,"encore":false},
+      {"songId":"pjsk-373","no":2,"encore":false},
+      {"songId":"pjsk-478","no":3,"encore":false},
+      {"songId":"pjsk-177","no":4,"encore":false},
+      {"songId":"pjsk-492","no":5,"encore":false},
+      {"songId":"pjsk-457","no":6,"encore":false},
+      {"songId":"pjsk-590","no":7,"encore":false},
+      {"songId":"pjsk-160","no":8,"encore":false},
+      {"songId":"pjsk-277","no":9,"encore":false},
+      {"songId":"pjsk-601","no":10,"encore":false},
+      {"songId":"pjsk-291","no":11,"encore":false},
+      {"songId":"pjsk-183","no":12,"encore":false},
+      {"songId":"pjsk-751","no":13,"encore":false},
+      {"songId":"pjsk-167","no":14,"encore":false},
+      {"songId":"pjsk-175","no":15,"encore":false}
+    ]},
+    {"id":"connect-20261129","edition":"2026","name":"AWAKE Real Pulse","city":"inGame","date":"2026-11-29","slot":"day2","times":["13:00","18:00"],"source":"https://prsk3usi9s.vercel.app/lives/all-awake-real-pulse-2","series":"connect","poster":"assets/shows/connect-all-awake-real-pulse.webp", "entries": [
+      {"songId":"pjsk-207","no":1,"encore":false},
+      {"songId":"pjsk-373","no":2,"encore":false},
+      {"songId":"pjsk-478","no":3,"encore":false},
+      {"songId":"pjsk-177","no":4,"encore":false},
+      {"songId":"pjsk-492","no":5,"encore":false},
+      {"songId":"pjsk-457","no":6,"encore":false},
+      {"songId":"pjsk-590","no":7,"encore":false},
+      {"songId":"pjsk-160","no":8,"encore":false},
+      {"songId":"pjsk-281","no":9,"encore":false},
+      {"songId":"pjsk-519","no":10,"encore":false},
+      {"songId":"pjsk-88","no":11,"encore":false},
+      {"songId":"pjsk-606","no":12,"encore":false},
+      {"songId":"pjsk-289","no":13,"encore":false},
+      {"songId":"pjsk-586","no":14,"encore":false},
+      {"songId":"pjsk-175","no":15,"encore":false}
+    ]},
+    {"id":"connect-20261219","edition":"2026","name":"FEEL Pure Harmony","city":"inGame","date":"2026-12-19","slot":"day1","times":["13:00","18:00"],"source":"https://prsk3usi9s.vercel.app/lives/all-feel-pure-harmony-1","series":"connect","poster":"assets/shows/connect-all-feel-pure-harmony.webp", "entries": [
+      {"songId":"pjsk-258","no":1,"encore":false},
+      {"songId":"pjsk-490","no":2,"encore":false},
+      {"songId":"pjsk-296","no":3,"encore":false},
+      {"songId":"pjsk-306","no":4,"encore":false},
+      {"songId":"pjsk-556","no":5,"encore":false},
+      {"songId":"pjsk-286","no":6,"encore":false},
+      {"songId":"pjsk-716","no":7,"encore":false},
+      {"songId":"pjsk-630","no":8,"encore":false},
+      {"songId":"pjsk-663","no":9,"encore":false},
+      {"songId":"pjsk-548","no":10,"encore":false},
+      {"songId":"pjsk-142","no":11,"encore":false},
+      {"songId":"pjsk-659","no":12,"encore":false},
+      {"songId":"pjsk-310","no":13,"encore":false},
+      {"songId":"pjsk-466","no":14,"encore":false},
+      {"songId":"pjsk-259","no":15,"encore":false},
+      {"songId":"pjsk-579","no":16,"encore":false}
+    ]},
+    {"id":"connect-20261220","edition":"2026","name":"FEEL Pure Harmony","city":"inGame","date":"2026-12-20","slot":"day2","times":["13:00","18:00"],"source":"https://prsk3usi9s.vercel.app/lives/all-feel-pure-harmony-2","series":"connect","poster":"assets/shows/connect-all-feel-pure-harmony.webp", "entries": [
+      {"songId":"pjsk-169","no":1,"encore":false},
+      {"songId":"pjsk-643","no":2,"encore":false},
+      {"songId":"pjsk-104","no":3,"encore":false},
+      {"songId":"pjsk-358","no":4,"encore":false},
+      {"songId":"pjsk-753","no":5,"encore":false},
+      {"songId":"pjsk-484","no":6,"encore":false},
+      {"songId":"pjsk-716","no":7,"encore":false},
+      {"songId":"pjsk-630","no":8,"encore":false},
+      {"songId":"pjsk-663","no":9,"encore":false},
+      {"songId":"pjsk-548","no":10,"encore":false},
+      {"songId":"pjsk-142","no":11,"encore":false},
+      {"songId":"pjsk-659","no":12,"encore":false},
+      {"songId":"pjsk-310","no":13,"encore":false},
+      {"songId":"pjsk-466","no":14,"encore":false},
+      {"songId":"pjsk-259","no":15,"encore":false},
+      {"songId":"pjsk-579","no":16,"encore":false}
     ]}
   ]
 }
