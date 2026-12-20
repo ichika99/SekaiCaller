@@ -126,6 +126,7 @@ onBeforeUnmount(() => {
         </select>
         <button
           id="keepPlaying"
+          class="compactSwitch"
           role="switch"
           :aria-checked="keepPlaying"
           :aria-label="L.keepPlayingHint"

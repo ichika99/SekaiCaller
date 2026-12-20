@@ -6,12 +6,22 @@
 
 ## 开发与构建
 
-推荐使用 Node.js 24，首次安装依赖运行 `npm ci`。用 `npm run dev` 或 `npm start` 启动 Vite 开发服务，默认端口 4174。修改 `source/` 或 `assets/` 后，开发服务会重新生成内容并刷新页面。
+推荐使用 Node.js 24，首次安装依赖运行 `npm ci`。用 `npm run dev` 或 `npm start` 启动 Vite 开发服务，默认端口 4174。开发时公开 JSON 保存在内存中，已登记的素材按请求从 `assets/` 读取，音频支持分段请求。开发服务不读写 `.generated/`。
+
+修改 `source/` 或 `assets/` 后，开发服务合并 200 毫秒内的变动，更新曲库并刷新页面。单曲目录变动只重编对应谱面。默认语言的 `calls` 参与谱面校验，修改它会重编全部谱面。编译失败时保留上次成功的数据，修正并保存后一起重试。开发时只检查随站录音的文件大小，完整的 SHA-256 和时长校验在正式构建时执行。
 
 - [src/views/](../src/views/) 维护四个页面，[src/components/](../src/components/) 维护共享组件。路由和弹窗在 [App.vue](../src/App.vue)，样式在 [site.css](../src/site.css)。
 - [player.ts](../src/player.ts) 管理播放和时间同步，[useCueSfx.ts](../src/useCueSfx.ts) 根据媒体时间调度动作音效。
 - `npm run build` 先用 `vue-tsc` 检查类型，再由 Vite 打包。内容编译器把公开 JSON 和素材放进 `.generated/`，Vite 将它们与页面、脚本和样式一起输出到 `dist/`。
 - `npm test` 包含上述构建和发布内容校验。需要预览产物时运行 `npm run preview`，默认端口 4184。
+
+## 歌词注音
+
+Call 本歌词栏的「罗马音」默认关闭，开关状态保存在本机的 `pjsk.romaji`。打开后，注音跟随原词换行。跟唱匹配、跳转和播放时间仍使用原始歌词及其时间标签。
+
+[构建脚本](../tools/romaji.mjs)用 kuromoji 分词，按读音用 wanakana 转写。词典只在构建和开发服务中加载。单曲 JSON 的 `lines[].romaji` 存放 `[起点, 终点, 读音]`，范围对应原文 `text.slice(起点, 终点)`。纯英文和 ♪ 等无注音行省略该字段。
+
+遇到人名、特殊唱法或未识别的汉字，先对照录音，再在[读音表](../source/romaji.json)中填写原词和片假名，如 `"愛莉": "アイリ"`。全站共用此表，按完整分词边界优先匹配最长词组。多音词应连同能区分读音的上下文填写，保留 `lyrics.lrc` 原文。运行 `npm test` 检查范围和漏标，抽查长句换行、跟唱下划线和开关前后的定位。
 
 ## 应援设置
 

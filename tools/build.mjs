@@ -1,5 +1,6 @@
 import {assetStem} from './asset-name.mjs'
 import {compileTrack} from './sheets.mjs'
+import {romajiFor} from './romaji.mjs'
 import fs from 'node:fs'
 import {createHash} from 'node:crypto'
 import assert from 'node:assert/strict'
@@ -27,7 +28,7 @@ function movieDuration(audio){
   const ticks=mvhd[0]?Number(mvhd.readBigUInt64BE(24)):mvhd.readUInt32BE(16)
   return ticks/mvhd.readUInt32BE(mvhd[0]?20:12)
 }
-export function buildContent(){
+export function compileContent({dev=false,previous,dirty=new Set()}={}){
   const {tracks,mediaBaseUrl,...site} = json('site')
   const catalog = json('catalog')
   const media = (process.env.MEDIA_BASE_URL?.trim() || mediaBaseUrl.trim()).replace(/\/+$/,'')
@@ -57,51 +58,62 @@ export function buildContent(){
   for(const [oldId,id] of Object.entries(site.legacySongIds||{})){
     assert(stems.has(id)&&!stems.has(oldId)&&!catalog.shows.some(s=>s.id===oldId),oldId+' 旧链接映射无效')
   }
-  const compiled=new Map()
+  const calls=dictionaries[site.defaultLocale].calls
+  const callsKey=JSON.stringify(calls)
+  const data=new Map()
+  const assets=new Set(['assets/mark.svg','assets/sfx/hai.wav','assets/sfx/wu.wav'])
+  for(const song of catalog.songs)assets.add(song.cover)
+  for(const {poster} of catalog.shows){
+    assert(/^assets\/shows\/[a-z0-9-]+\.webp$/.test(poster),'演出封面路径无效 '+poster)
+    assets.add(poster)
+  }
   for(const t of tracks){
     const stem=stems.get(t.id)
     assert(stem,'曲库缺少 '+t.id)
     assert.equal(t.file,stem+'.m4a',t.id+' 全曲名称不匹配')
     assert(/^[a-f0-9]{64}$/.test(t.sha256)&&t.bytes>0&&Number.isFinite(t.duration)&&t.duration>0)
     const path=file('assets/'+t.file)
-    if(fs.existsSync(path)){
+    if(dev){
+      if(bundleAudio)assert.equal(fs.statSync(path).size,t.bytes,t.id+' 音频大小有误')
+    }else if(fs.existsSync(path)){
       const audio=fs.readFileSync(path)
       assert.equal(audio.length,t.bytes,t.id+' 音频大小有误')
       assert.equal(sha(audio),t.sha256,t.id+' 音频校验失败')
       assert.equal(Math.round(movieDuration(audio)*1000)/1000,t.duration,t.id+' 音轨时长不符')
     }else if(bundleAudio)throw Error('缺少发布所需的全曲 assets/'+t.file)
-    compiled.set(t.id,compileTrack(t,stem,dictionaries[site.defaultLocale].calls))
+    const source=bundleAudio?'assets/'+t.file:media+'/'+t.file
+    if(bundleAudio)assets.add(source)
+    const cached=dev && previous?.callsKey===callsKey && !dirty.has(stem) && previous.data.get(t.id)
+    const sheet=cached && cached.duration===t.duration && cached.source===source
+      ? cached : {...compileTrack(t,stem,calls),source}
+    if(sheet!==cached)for(const line of sheet.lines){
+      const romaji=romajiFor(line.text)
+      if(romaji.length)line.romaji=romaji
+    }
+    data.set(t.id,sheet)
   }
   const groups=Object.keys(site.callGroups)
   for(const song of catalog.songs){
-    const track=compiled.get(song.id)
+    const track=data.get(song.id)
     const cues=track?.reviewed?.cues ?? track?.draft.cues ?? []
     const kinds=new Set(cues.map(c=>c.kind))
     song.callGroups=groups.filter(key=>site.callGroups[key].some(kind=>kinds.has(kind)))
   }
+  data.set('catalog',{...catalog,site,dictionaries,available:tracks.map(t=>t.id),hitTimeline:json('hit-timeline'),cueSfx:json('cue-sfx')})
+  return {data,assets,callsKey}
+}
+
+export function buildContent(){
+  const {data,assets}=compileContent()
   const out=file('.generated/')
   if(fs.existsSync(out)){
     assert(!fs.lstatSync(file('.generated')).isSymbolicLink()&&fs.existsSync(new URL('data/catalog.json',out)), '未知的 .generated 目录')
     fs.rmSync(out,{recursive:true})
   }
-  const write=(name,value)=>fs.writeFileSync(new URL('data/'+name+'.json',out),JSON.stringify(value))
   fs.mkdirSync(new URL('data/',out),{recursive:true})
-  write('catalog',{...catalog,site,dictionaries,available:tracks.map(t=>t.id),hitTimeline:json('hit-timeline'),cueSfx:json('cue-sfx')})
-  fs.mkdirSync(new URL('assets/covers/',out),{recursive:true})
-  const copy=f=>fs.copyFileSync(file(f),new URL(f,out))
-  copy('assets/mark.svg')
-  fs.mkdirSync(new URL('assets/sfx/',out),{recursive:true})
-  for(const name of ['hai','wu'])copy('assets/sfx/'+name+'.wav')
-  for(const s of catalog.songs)copy(s.cover)
-  fs.mkdirSync(new URL('assets/shows/',out),{recursive:true})
-  for(const poster of new Set(catalog.shows.map(s=>s.poster))){
-    assert(/^assets\/shows\/[a-z0-9-]+\.webp$/.test(poster),'演出封面路径无效 '+poster)
-    copy(poster)
-  }
-  for(const t of tracks){
-    const source=bundleAudio?'assets/'+t.file:media+'/'+t.file
-    if(bundleAudio)copy(source)
-    write(t.id,{...compiled.get(t.id),source})
-  }
-  console.log('已生成',tracks.length,'份谱，'+site.locales.join(' / '))
+  for(const [name,value] of data)fs.writeFileSync(new URL('data/'+name+'.json',out),JSON.stringify(value))
+  for(const dir of ['covers','sfx','shows'])fs.mkdirSync(new URL('assets/'+dir+'/',out),{recursive:true})
+  for(const asset of assets)fs.copyFileSync(file(asset),new URL(asset,out))
+  const {available,site}=data.get('catalog')
+  console.log('已生成',available.length,'份谱，'+site.locales.join(' / '))
 }

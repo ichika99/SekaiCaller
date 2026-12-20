@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { computed, onMounted, onBeforeUnmount, ref, watch } from 'vue'
-import { calls, format, fmtShow, L, showInfo, teams, time } from '../catalog'
+import { computed, nextTick, onMounted, onBeforeUnmount, ref, watch } from 'vue'
+import { calls, format, fmtShow, L, loadPref, pref, showInfo, teams, time } from '../catalog'
 import { current, failed, gotoSection, playing, position, section, seek, seekRevision, song } from '../player'
 import { regularKinds, usesHands, vocalKinds } from '../editor/sheet-rules.mjs'
 import { cueRanges, cueRuns } from '../cueRuns.mjs'
-import type { Cue, Sheet, Show, Track } from '../types'
+import type { Cue, Line, Sheet, Show, Track } from '../types'
 import Icon from '../components/Icon.vue'
 import IconButton from '../components/IconButton.vue'
 import CueButton from '../components/CueButton.vue'
@@ -12,6 +12,7 @@ import '../editor/special-note.css'
 
 const { track, sheet, origin, no } = defineProps<{ track: Track; sheet: Sheet; origin?: Show; no: number }>()
 const noteOpen = ref(!matchMedia('(max-height: 525px)').matches)
+const showRomaji = ref(loadPref('romaji', '0') === '1')
 defineEmits<{ details: []; sections: [] }>()
 const lyrics = ref<HTMLElement>(),
   nav = ref<HTMLElement>(),
@@ -25,16 +26,26 @@ function cueName(c: Cue) {
   const times = counted(c) && c.label.match(/ ×\d+$/)
   return calls[c.kind][0] + (times ? times[0] : '')
 }
-function highlight(text: string, sing?: Cue) {
+function highlight({ text, romaji }: Line, sing?: Cue) {
   const part = sing?.label.replace(/[!！]$/, '').replace(/ ×\d+$/, '')
   const p = part ? text.indexOf(part) : -1
-  const end = p + (part?.length ?? 0) * (sing?.label.includes('×') ? (sing.hits?.length ?? 1) : 1)
-  return (p < 0 ? [text] : [text.slice(0, p), text.slice(p, end), text.slice(end)]).flatMap((s, i) =>
-    s
-      .split(/(Ω)/)
-      .filter(Boolean)
-      .map((value) => ({ value, sung: i === 1 })),
-  )
+  const end = p < 0 ? -1 : p + (part?.length ?? 0) * (sing?.label.includes('×') ? (sing.hits?.length ?? 1) : 1)
+  // Only the original text participates in matching and underlining sing-along cues.
+  const words = []
+  let offset = 0
+  for (const [start, stop, reading] of (showRomaji.value && romaji) || []) {
+    if (offset < start) words.push({ start: offset, stop: start })
+    words.push({ start, stop, reading })
+    offset = stop
+  }
+  if (offset < text.length) words.push({ start: offset, stop: text.length })
+  return words.map(({ start, stop, reading }) => {
+    const edges = [start, ...[p, end].filter(n => n > start && n < stop), stop]
+    const parts = edges.slice(0, -1).flatMap((n, i) =>
+      text.slice(n, edges[i + 1]).split(/(Ω)/).filter(Boolean).map(value => ({ value, sung: n >= p && n < end })),
+    )
+    return { parts, reading }
+  })
 }
 interface Rail {
   kind: string
@@ -79,7 +90,7 @@ const rows = computed(() => {
       rails: rails[i],
       movement,
       showMovement: movement && movement.cue.line === l.at && ranges[movement.index].showLabel,
-      parts: highlight(l.text, cues.find(m => m.cue.kind === 'sing')?.cue),
+      words: highlight(l, cues.find(m => m.cue.kind === 'sing')?.cue),
       cues,
     }
   })
@@ -101,6 +112,18 @@ function behavior(instant: boolean): ScrollBehavior {
 function resumeFollow() {
   follow.value = true
   center()
+}
+async function toggleRomaji() {
+  const box = lyrics.value
+  const anchor = box && !follow.value
+    ? Array.from(box.querySelectorAll<HTMLElement>('.lyric')).find(el => el.offsetTop + el.offsetHeight > box.scrollTop)
+    : undefined
+  const top = box && anchor ? anchor.offsetTop - box.scrollTop : 0
+  showRomaji.value = !showRomaji.value
+  pref('romaji', Number(showRomaji.value))
+  await nextTick()
+  if (box && anchor) box.scrollTop = anchor.offsetTop - top
+  else center(true)
 }
 function center(instant = false) {
   const box = lyrics.value,
@@ -208,6 +231,9 @@ onBeforeUnmount(() => window.removeEventListener('resize', align))
             <b v-if="count">{{ count }}</b></template
           >
         </div>
+        <button class="compactSwitch" role="switch" :aria-checked="showRomaji" aria-controls="lyrics" @click="toggleRomaji">
+          {{ L.romaji }}<i></i>
+        </button>
       </div>
       <aside v-if="track.specialNoteHtml" class="song-note" :aria-label="L.specialNote">
         <button :aria-expanded="noteOpen" aria-controls="song-note-body" @click="noteOpen = !noteOpen">
@@ -259,18 +285,17 @@ onBeforeUnmount(() => window.removeEventListener('resize', align))
             <div class="phrase">
               <button
                 class="words"
+                :class="{ annotated: showRomaji && track.lines[i].romaji }"
                 :data-line="i"
                 :title="format('jumpTo', time(row.at))"
                 @click="seek(row.at)"
               >
-                <span lang="ja"
-                  ><template v-for="(p, j) in row.parts" :key="j"
-                    ><span v-if="p.sung || p.value === 'Ω'" :class="{ sung: p.sung, greek: p.value === 'Ω' }">{{
-                      p.value
-                    }}</span
-                    ><template v-else>{{ p.value }}</template></template
-                  ></span
-                >
+                <span lang="ja">
+                  <component v-for="(word, j) in row.words" :key="j" :is="word.reading ? 'ruby' : 'span'">
+                    <span v-for="(p, k) in word.parts" :key="k" :class="{ sung: p.sung, greek: p.value === 'Ω' }">{{ p.value }}</span>
+                    <rt v-if="word.reading" lang="ja-Latn" aria-hidden="true">{{ word.reading }}</rt>
+                  </component>
+                </span>
               </button>
               <div class="marks"><CueButton v-for="cue in row.cues" :key="cue.index" v-bind="cue" /></div>
             </div>

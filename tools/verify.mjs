@@ -83,6 +83,17 @@ for(const id of available){
   const f='data/'+id+'.json'
   files.push(f)
   const {draft,reviewed,lines,duration,source:deployed,specialNoteHtml}=JSON.parse(read('dist/'+f))
+  for(const {text,romaji=[]} of lines){
+    let offset=0
+    const checkGap=end=>assert(!/[\p{sc=Han}\p{sc=Hiragana}\p{sc=Katakana}]/u.test(text.slice(offset,end)),id+' 缺少罗马音 '+text)
+    for(const [start,end,reading] of romaji){
+      assert(Number.isInteger(start)&&Number.isInteger(end)&&offset<=start&&start<end&&end<=text.length,id+' 注音范围错误 '+text)
+      assert(/^[a-z']+$/.test(reading),id+' 注音格式错误 '+reading)
+      checkGap(start)
+      offset=end
+    }
+    checkGap(text.length)
+  }
   const revision=JSON.parse(read('source/tracks/'+encodeURIComponent(assetStem(songsById.get(id)))+'/review.json'))
   assert.equal(Boolean(reviewed),Boolean(revision.sections||revision.changes.length||revision.additions?.length),id+' 修订谱面输出不符')
   assert.equal(specialNoteHtml,renderSpecialNote(revision.specialNote ?? '') || undefined,id+' 特别说明输出不符')
@@ -132,6 +143,8 @@ for(const id of available){
     })
   }
   if(id==='pjsk-368'){
+    assert.equal(lines[0].romaji.map(r=>r[2]).join(' '),'mirai o soujuu dekiru no wa')
+    assert(lines[1].romaji.some(([a,b,r])=>lines[1].text.slice(a,b)==='一人'&&r==='hitori'))
     assert.deepEqual([lines.length,draft.sections.length,draft.cues.length],[84,17,72])
     const refs=shows.flatMap(s=>s.entries.filter(e=>e.songId===id).map(e=>[s.id,e.no]))
     for(const [show,n] of [['cl3-tokyo-day',23],['cl3-tokyo-night',23],['cl4-tokyo-day',1],['cl4-tokyo-night',1]]){

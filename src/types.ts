@@ -43,6 +43,7 @@ export interface Section {
 export interface Line {
   at: number
   text: string
+  romaji?: [start: number, end: number, reading: string][]
 }
 export interface Cue {
   at: number
