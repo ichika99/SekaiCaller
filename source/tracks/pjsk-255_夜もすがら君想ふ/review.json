@@ -1,0 +1,17 @@
+{
+  "draftSha256": "a42cddba4e7e0d142967e21c22bb5b0bce5b9fb13ecf514c1ad2ae46a30ac082",
+  "changes": [
+    {
+      "at": 229.829,
+      "kind": "fast",
+      "basis": "只加密落点，沿用本段的前挥。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      }
+    }
+  ]
+}

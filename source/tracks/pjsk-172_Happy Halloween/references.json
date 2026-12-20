@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-172",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=2122286002",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122286002&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.4gamer.net/games/476/G047609/20251022056/",
+      "note": "核对首日开场组曲中的曲名，标题句按全曲分轮跟唱，保留每次引词。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-172_Happy Halloween.m4a",
+      "note": "铃声缓抬，复核末轮连唱的标题词，最后一句后跟八音盒放下。"
+    },
+    {
+      "id": "cast",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-1",
+      "note": "核对首日曲序和舞台演唱者，练习按全曲版分声。"
+    }
+  ]
+}

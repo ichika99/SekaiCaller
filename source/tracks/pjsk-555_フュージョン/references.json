@@ -1,0 +1,40 @@
+{
+  "songId": "pjsk-555",
+  "date": "2026-12-20",
+  "recording": "https://www.bilibili.com/video/BV16NqWBoEQF/",
+  "lyrics": "https://www.bilibili.com/video/BV16NqWBoEQF/",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.4gamer.net/games/476/G047609/20251022056/",
+      "note": "核对当日曲目，按站内全曲独立分段。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "借民间谱查找拍手与对白后的和声，改用レン与 KAITO 版实际台词。"
+    },
+    {
+      "id": "vs",
+      "url": "https://www.youtube.com/watch?v=Rys-vZSKlsg",
+      "note": "确认双人版阵容，按 MV 对白替换联动组合台词。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-555_フュージョン.m4a",
+      "note": "核对前奏切入、对白与四掌衔接，末轮三个标题只跟最后一次。"
+    },
+    {
+      "id": "base",
+      "url": "https://music.163.com/api/song/lyric?id=2674365912&lv=-1",
+      "note": "用联动版歌词核对共有的唱段，双人版台词和时间以 MV 音轨为准。"
+    },
+    {
+      "id": "cast",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-1",
+      "note": "核对首日曲序和舞台演唱者，练习按全曲版分声。"
+    }
+  ]
+}

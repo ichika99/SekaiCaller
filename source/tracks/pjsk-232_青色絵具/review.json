@@ -1,0 +1,39 @@
+{
+  "draftSha256": "b805f55dc030fc04b9c3760ff2d44f89bfeee3396c0b6809b10c96d64931c828",
+  "changes": [
+    {
+      "at": 30.876,
+      "kind": "raise",
+      "basis": "改随胸の奥的起句抬棒。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "line": 31.064
+      }
+    },
+    {
+      "at": 76.59,
+      "kind": "raise",
+      "set": {
+        "line": 76.827
+      },
+      "basis": "让上一句的手势完整收住，从下一乐句提示换手。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 91.829,
+      "kind": "tap",
+      "set": {
+        "line": 92.004
+      },
+      "basis": "让上一句的手势完整收住，从下一乐句提示换手。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ],
+  "specialNote": "练习使用日野森志歩、日野森雫和初音ミク的 SEKAI 版。感谢祭舞台由虚拟歌手演唱。"
+}

@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-564",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=2669794387",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2669794387&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.4gamer.net/games/476/G047609/20251022056/",
+      "note": "对照电影段曲序，前半 Light 随主声，最后的交织声部留给四人。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/18236939",
+      "note": "核对发行版反复唱出的短句和背景叠唱，按实际录音重分行。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-564_そこに在る、光。.m4a",
+      "note": "核对开头弱声、电子短音与尾句几乎清唱的收势，叠唱时不加新口号。"
+    },
+    {
+      "id": "cast",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-1",
+      "note": "核对首日曲序和舞台演唱者，练习按全曲版分声。"
+    }
+  ]
+}

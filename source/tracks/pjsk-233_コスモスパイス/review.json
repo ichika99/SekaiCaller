@@ -1,0 +1,21 @@
+{
+  "draftSha256": "cde02701d2fc3f713a8c7a5dfd7c548fb13114fbfaff834c3c985665e54f09bc",
+  "changes": [
+    {
+      "at": 86.18,
+      "kind": "reply",
+      "basis": "短答和下一句衔接很快，提前收住。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "at": 85.99,
+        "hits": [
+          85.99
+        ],
+        "end": 86.35
+      }
+    }
+  ],
+  "specialNote": "练习使用天馬咲希、天馬司和初音ミク的 SEKAI 版。感谢祭舞台由虚拟歌手演唱。"
+}

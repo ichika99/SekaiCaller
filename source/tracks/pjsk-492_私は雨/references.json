@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-492",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=2620088968",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2620088968&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.4gamer.net/games/476/G047609/20251022056/",
+      "note": "与首日的组合演唱对应，雨字的分声重叠保留给录音。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-492_私は雨.m4a",
+      "note": "核对钢琴短起、第二次副歌前的停顿及海边尾句，抬棒随末字放下。"
+    },
+    {
+      "id": "cast",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-1",
+      "note": "核对首日曲序和舞台演唱者，练习按全曲版分声。"
+    }
+  ]
+}

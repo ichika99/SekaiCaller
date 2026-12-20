@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-508",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=2737494291",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2737494291&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.4gamer.net/games/476/G047609/20251022056/",
+      "note": "核对当日曲目，按站内全曲独立分段。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "对照民间谱复核三对句末拍手与末段两声部叠唱，换词处保留拍手。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-508_ヘイヴン.m4a",
+      "note": "听前奏杂音后的乐句、末段两轮 Woh 和最后一声 Yeah，双句各拍一次再接棒。"
+    },
+    {
+      "id": "cast",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-1",
+      "note": "核对首日曲序和舞台演唱者，练习按全曲版分声。"
+    }
+  ]
+}

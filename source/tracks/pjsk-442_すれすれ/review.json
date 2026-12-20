@@ -1,0 +1,28 @@
+{
+  "draftSha256": "cf6227cee56cb581fe2d03802df47703977668473e4cdf7bfe4b8135b25151b4",
+  "changes": [
+    {
+      "at": 11.718,
+      "kind": "tap",
+      "basis": "器乐段的织体在这里变化，单列换手点。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "line": 11.718
+      }
+    },
+    {
+      "at": 201.485,
+      "kind": "fast",
+      "basis": "只加密落点，沿用本段的前挥。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      }
+    }
+  ]
+}

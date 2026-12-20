@@ -1,0 +1,39 @@
+{
+  "draftSha256": "406421f1a543581f9c30dbaaef476bacf5ca9a62d038bfa0cf6d773e49c132b2",
+  "changes": [
+    {
+      "at": 8.613,
+      "kind": "tap",
+      "basis": "器乐段的织体在这里变化，单列换手点。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "line": 8.613
+      }
+    },
+    {
+      "at": 142.613,
+      "kind": "raise",
+      "basis": "器乐段的织体在这里变化，单列换手点。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "line": 142.613
+      }
+    },
+    {
+      "at": 200.613,
+      "kind": "sing",
+      "basis": "等ほら、だって之后再跟标题。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "at": 201.113,
+        "end": 202.46
+      }
+    }
+  ]
+}

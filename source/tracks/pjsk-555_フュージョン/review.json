@@ -1,0 +1,63 @@
+{
+  "draftSha256": "3224cc5bc4bb98d8fd427567a7343702af84ac5a7f7b7b6f6ed3b113c4a6d00f",
+  "changes": [
+    {
+      "at": 13.096,
+      "kind": "fast",
+      "basis": "只加密落点，沿用本段的前挥。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      }
+    },
+    {
+      "at": 74.373,
+      "kind": "fast",
+      "basis": "只加密落点，沿用本段的前挥。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      }
+    },
+    {
+      "at": 75.649,
+      "kind": "tap",
+      "basis": "过门加速后在 Hey hey 开始下一轮。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "line": 75.986
+      }
+    },
+    {
+      "at": 62.883,
+      "kind": "fast",
+      "basis": "随标题重起短击。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "line": 63.11
+      }
+    },
+    {
+      "at": 1.766,
+      "kind": "sing",
+      "basis": "首唱最后一音与乐队进入同拍，交给过门。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "end": 2.881
+      }
+    }
+  ],
+  "specialNote": "采用鏡音レン和 KAITO 的双人版，间奏对白与 DI:Verse 版不同。"
+}

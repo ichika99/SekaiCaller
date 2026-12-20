@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-573",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=2667668239",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2667668239&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.4gamer.net/games/476/G047609/20251022056/",
+      "note": "核对电影段开场，初音ミク独唱按长句缓抬，保留数词下的节拍。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-573_はじまりの未来.m4a",
+      "note": "从合成声序唱到第二轮数词，核对弱副歌回拍及尾句收势。"
+    },
+    {
+      "id": "cast",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-1",
+      "note": "核对首日曲序和舞台演唱者，练习按全曲版分声。"
+    }
+  ]
+}

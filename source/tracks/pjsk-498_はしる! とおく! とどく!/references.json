@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-498",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=2743468555",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2743468555&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-2",
+      "note": "核对次日 MMJ 曲序，三次副歌按原声接ワン・モア，过桥换 Wow。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-498_はしる! とおく! とどく!.m4a",
+      "note": "检查开场即唱、末副歌单独一声后重启和尾奏连续鼓花。"
+    }
+  ]
+}

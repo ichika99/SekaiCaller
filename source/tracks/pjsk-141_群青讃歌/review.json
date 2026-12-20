@@ -1,0 +1,17 @@
+{
+  "draftSha256": "e9f17c6134b6391277c7daec35a0a2842c82edb21c1a1ec8717e499958c818ac",
+  "changes": [
+    {
+      "at": 11.809,
+      "kind": "tap",
+      "basis": "器乐段的织体在这里变化，单列换手点。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "line": 11.809
+      }
+    }
+  ],
+  "specialNote": "这里练习五位队长与初音ミク的周年全曲版。《Journey》另有独立的练习谱。"
+}

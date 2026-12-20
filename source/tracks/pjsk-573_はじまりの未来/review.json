@@ -1,0 +1,38 @@
+{
+  "draftSha256": "6b672abfc0fc8fcde0da09537904950f2a1ca36906e3324649584cbf5fd51478",
+  "changes": [
+    {
+      "at": 129.611,
+      "kind": "tap",
+      "basis": "器乐段的织体在这里变化，单列换手点。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "line": 129.611
+      }
+    },
+    {
+      "at": 24.995,
+      "kind": "raise",
+      "basis": "缓抬跟随君が的起句。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "line": 25.326
+      }
+    },
+    {
+      "at": 135.765,
+      "kind": "tap",
+      "basis": "第二轮主歌内重新起棒。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "line": 136.054
+      }
+    }
+  ]
+}

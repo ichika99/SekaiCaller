@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-141",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=1914690498",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1914690498&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.4gamer.net/games/476/G047609/20251022056/",
+      "note": "核对当日曲目，按站内全曲独立分段。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "参考民间谱的走れ，核对第二轮换词后只保留首轮与末轮。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-141_群青讃歌.m4a",
+      "note": "吉他引子随乐句缓抬，核对两组呼应和尾奏最后的乐队重音。"
+    },
+    {
+      "id": "cast",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-1",
+      "note": "核对首日曲序和舞台演唱者，练习按全曲版分声。"
+    }
+  ]
+}

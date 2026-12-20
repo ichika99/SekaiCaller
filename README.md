@@ -19,7 +19,7 @@ SekaiCaller 是一个《世界计划》（Project SEKAI）演唱会应援练习�
 
 ## 使用 Call 本
 
-使用「仅可练」筛选已配备全曲的 Call 本，其他歌曲显示「待补」。当前六十七首歌共用同一套页面和播放器。
+使用「仅可练」筛选已配备全曲的 Call 本，其他歌曲显示「待补」。当前九十四首歌共用同一套页面和播放器。
 
 打开歌词栏右侧的「罗马音」，就能在日语歌词上方按词查看读音。点注音或原文都能跳到对应的一句。开关默认关闭，浏览器会记住选择，换歌后仍然生效。读音由词典生成，部分词已人工校正，特殊唱法以录音为准。
 
@@ -94,6 +94,33 @@ SekaiCaller 是一个《世界计划》（Project SEKAI）演唱会应援练习�
 | Glory Steady Go! | ワンダーランズ×ショウタイム × 巡音ルカ | `#song/pjsk-166` |
 | はぐ | MORE MORE JUMP！ × 鏡音レン | `#song/pjsk-429` |
 | てらてら | Leo/need × 初音ミク | `#song/pjsk-257` |
+| 天ノ弱 | Leo/need | `#song/pjsk-289` |
+| Happy Halloween | MORE MORE JUMP！ × 鏡音リン | `#song/pjsk-172` |
+| DAYBREAK FRONTLINE | Vivid BAD SQUAD × 初音ミク | `#song/pjsk-253` |
+| Awake Now | Vivid BAD SQUAD × 初音ミク | `#song/pjsk-244` |
+| ヘイヴン | Vivid BAD SQUAD × 鏡音レン | `#song/pjsk-508` |
+| 私は雨 | 25時、ナイトコードで。 × 鏡音レン | `#song/pjsk-492` |
+| 演劇 | 25時、ナイトコードで。 × 巡音ルカ | `#song/pjsk-345` |
+| すれすれ | Leo/need × MEIKO | `#song/pjsk-442` |
+| 星を繋ぐ | Leo/need × KAITO | `#song/pjsk-375` |
+| イフ | MORE MORE JUMP！ × 初音ミク | `#song/pjsk-211` |
+| はじまりの未来 | 初音ミク | `#song/pjsk-573` |
+| ファイアダンス | Vivid BAD SQUAD | `#song/pjsk-576` |
+| そこに在る、光。 | 25時、ナイトコードで。 | `#song/pjsk-564` |
+| フュージョン | 鏡音レン × KAITO | `#song/pjsk-555` |
+| 群青讃歌 | 星乃一歌、花里みのり、小豆沢こはね、天馬司、宵崎奏、初音ミク | `#song/pjsk-141` |
+| Journey | 星乃一歌、花里みのり、小豆沢こはね、天馬司、宵崎奏、初音ミク | `#song/pjsk-235` |
+| エゴイスト | Vivid BAD SQUAD × MEIKO | `#song/pjsk-299` |
+| 夜もすがら君想ふ | Leo/need × 鏡音リン | `#song/pjsk-255` |
+| Shadow Shadow | 25時、ナイトコードで。 × 鏡音レン | `#song/pjsk-476` |
+| はしる! とおく! とどく! | MORE MORE JUMP！ × 初音ミク | `#song/pjsk-498` |
+| フューエル | Vivid BAD SQUAD × KAITO | `#song/pjsk-478` |
+| purpose | Leo/need × 鏡音リン | `#song/pjsk-383` |
+| スマイル*シンフォニー | ワンダーランズ×ショウタイム | `#song/pjsk-577` |
+| 青色絵具 | 日野森志歩、日野森雫、初音ミク | `#song/pjsk-232` |
+| コスモスパイス | 天馬咲希、天馬司、初音ミク | `#song/pjsk-233` |
+| NEO | 星乃一歌、花里みのり、小豆沢こはね、天馬司、宵崎奏、初音ミク | `#song/pjsk-366` |
+| 熱風 | 星乃一歌、花里みのり、小豆沢こはね、天馬司、宵崎奏、初音ミク | `#song/pjsk-489` |
 
 初次参加演唱会，可以先看[应援教学](https://sekaicaller.ichika.cc/#guide)。页面提供《世界计划》应援入门讲座的 YouTube 官方原片和 B 站转载，介绍 13 类动作与发声，并附 COLORFUL LIVE 历届观演须知。本站的练习拍型供演前参考，现场以当场公告和台上引导为准。
 
@@ -116,6 +143,12 @@ SekaiCaller 是一个《世界计划》（Project SEKAI）演唱会应援练习�
 练《オーバーライド》时，前奏和第一次间奏各跟台上喊四声「ハイ」，每声上击一次。练《Glory Steady Go!》时，第一轮答「歌いたい」，第二轮答「踊りたい」，末轮等主唱拖腔结束，听到「もっと？」再接。
 
 练《JUMPIN’ OVER !》时，副歌三组双掌按「慢、快、慢」练，第二组间距只有前一组的一半。练《Be The MUSIC!》时，听「Brand new song!」下面的四声「ハイ」，每声上击一次，第二轮接「WAO!」。这些手势是本站练习编排。
+
+### 世界计划感谢祭 5th · Anniversary · DAY 1 / DAY 2
+
+2025 年 10 月 18 日、19 日各 24 首，各有 23 首可练。每天的 4 首安可均已收录，串烧按单曲全长分别练习。DAY 1 第 3 首《失敗作少女》和 DAY 2 第 5 首《東京サマーセッション》待补，详见[练习版本与发行计划](docs/03-assets.md#世界计划感谢祭-5th)。
+
+练《Journey》时，两轮预副歌各拍六掌，唱到「だって叶えたいもん」时已经换回前挥。练《はしる! とおく! とどく!》时，前两轮各接三次「ワン・モア！」，末副歌先接一次，等下一段唱完再接三次。这些是按完整录音编排的练习建议。
 
 ### 世界计划感谢祭 6th · Anniversary · DAY 2
 

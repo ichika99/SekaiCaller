@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-577",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=2669744837",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2669744837&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-2",
+      "note": "核对当日曲目，按站内全曲独立分段。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "核对民间谱的数拍、合声和短答，第二次呼吸后加一轮跳跃与唇颤音的领词。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-577_スマイル＊シンフォニー.m4a",
+      "note": "开头拖声接齐喊，末段全停后跟僕は重新起棒，收在六声やっほー后的和弦。"
+    },
+    {
+      "id": "intro",
+      "url": "https://lrclib.net/api/get/29579666",
+      "note": "核对开头齐喊后拟声旋律的轮次。"
+    }
+  ]
+}

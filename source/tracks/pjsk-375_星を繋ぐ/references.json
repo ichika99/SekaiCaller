@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-375",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=2163872034",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2163872034&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.4gamer.net/games/476/G047609/20251022056/",
+      "note": "核对当日曲目，按站内全曲独立分段。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "用民间整理定位副歌里的双声和间奏拟声，桥段两遍相隔较短。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-375_星を繋ぐ.m4a",
+      "note": "核对吉他起奏、两连拟声与末次只余人声的落点，最后一声后放下。"
+    },
+    {
+      "id": "cast",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-1",
+      "note": "核对首日曲序和舞台演唱者，练习按全曲版分声。"
+    }
+  ]
+}

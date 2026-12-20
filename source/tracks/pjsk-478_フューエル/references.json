@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-478",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=2737488131",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2737488131&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-2",
+      "note": "核对当日曲目，按站内全曲独立分段。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "参考民间谱，核对心跳短答、Hey 与合唱。第二段多一轮心跳，末副歌先留出延长。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-478_フューエル.m4a",
+      "note": "以开头失真低音、心跳切分及两轮 Hey 校拍，尾声最后一句弱声不加喊。"
+    },
+    {
+      "id": "voices",
+      "url": "https://lrclib.net/api/get/30601390",
+      "note": "核对第二段四次 Hurry up 与副歌 Hey 的叠声。"
+    }
+  ]
+}

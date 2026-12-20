@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-366",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=3322772348",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3322772348&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-2",
+      "note": "按次日安可第一曲核对歌曲身份，使用周年合唱全曲，跟标题尾词。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-366_NEO.m4a",
+      "note": "等片头后起棒，核对第二轮只留一声 NEO 和尾句后吉他短收。"
+    }
+  ]
+}

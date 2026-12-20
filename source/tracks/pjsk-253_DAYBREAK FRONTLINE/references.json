@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-253",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=2122283406",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122283406&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.4gamer.net/games/476/G047609/20251022056/",
+      "note": "对照首日的舞台挥拳描述，电子过门按录音前挥，未附加齐喊。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-253_DAYBREAK FRONTLINE.m4a",
+      "note": "核对钢琴进入鼓组的强拍、两次最前線的弱起以及尾奏减层。"
+    },
+    {
+      "id": "cast",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-1",
+      "note": "核对首日曲序和舞台演唱者，练习按全曲版分声。"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "draftSha256": "2069d227cb0059b85a37fe644c91feaf37fd03cec822dba5e0cc6d0d6ee45603",
+  "changes": [
+    {
+      "at": 147.014,
+      "kind": "fast",
+      "basis": "只加密落点，沿用本段的前挥。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      }
+    },
+    {
+      "at": 106.794,
+      "kind": "raise",
+      "set": {
+        "kind": "tap",
+        "label": "前挥",
+        "end": 107.1
+      },
+      "basis": "跟随同一句的收音落一次，留空等下一轮。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

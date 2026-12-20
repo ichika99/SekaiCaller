@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-476",
+  "date": "2026-12-20",
+  "recording": "https://music.163.com/song?id=2702706958",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2702706958&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-5th-2",
+      "note": "按次日第四首的组合版定位，开头掌声当录音效果，末句留给独唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-476_Shadow Shadow.m4a",
+      "note": "跳过录入的掌声，核对第一记低鼓、间奏回唱和最后无鼓的标题句。"
+    }
+  ]
+}
