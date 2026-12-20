@@ -1,4 +1,55 @@
 {
   "draftSha256": "41ce14bd2be5a51ad4a6d640fe2a143c8ba68a8b0e40239d29852b21a2403f0d",
-  "changes": []
+  "changes": [
+    {
+      "at": 54.652,
+      "kind": "raise",
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      },
+      "basis": "延续本段挥法，在原抬棒起音处轻击，长音间留空。",
+      "refs": []
+    },
+    {
+      "at": 89.097,
+      "kind": "fast",
+      "set": {
+        "kind": "tap",
+        "label": "前挥 ×4"
+      },
+      "basis": "本段统一挥法，密集处仍跟原来的加密落点。",
+      "refs": []
+    },
+    {
+      "at": 152.43,
+      "kind": "raise",
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      },
+      "basis": "延续本段挥法，在原抬棒起音处轻击，长音间留空。",
+      "refs": []
+    },
+    {
+      "at": 186.875,
+      "kind": "fast",
+      "set": {
+        "kind": "tap",
+        "label": "前挥 ×4"
+      },
+      "basis": "本段统一挥法，密集处仍跟原来的加密落点。",
+      "refs": []
+    },
+    {
+      "at": 240.208,
+      "kind": "fast",
+      "set": {
+        "kind": "tap",
+        "label": "前挥 ×4"
+      },
+      "basis": "本段统一挥法，密集处仍跟原来的加密落点。",
+      "refs": []
+    }
+  ]
 }

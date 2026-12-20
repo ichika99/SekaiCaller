@@ -105,8 +105,16 @@ body[data-page=song]{overflow:hidden}
 .lyric:hover{background:var(--soft)}
 .lyric.current{background:var(--active)}
 .lyric.current:before{content:"";background:var(--mint);width:4px;border-radius:2px;height:60%;position:absolute;left:0}
-.words{display:flex;align-items:baseline;gap:clamp(16px,2.2vw,40px);font-size:19px;line-height:1.48;text-align:left;flex:1;padding:8px 0;font-weight:500;overflow-wrap:anywhere;min-width:0}
-.words time{color:var(--muted);font-size:12px;font-weight:400;min-width:37px}
+.timing{flex:0 0 66px;display:grid;justify-items:center;align-content:center;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+.timing button{width:100%}
+.timing .cue,.timing .continuation{display:flex;align-items:center;justify-content:center;gap:2px;min-height:19px;padding:0;font-size:11.5px;line-height:1.2;font-weight:500;max-width:100%;color:var(--blue);background:none}
+.timing .cue svg{width:13px;height:13px}
+.timing .cue:is([data-state=on],[data-state=beat]){color:var(--blue);background:none;transform:none;font-weight:700}
+.timing .cue[data-state=beat] svg{transform:scale(1.2)}
+.timing .continuation:has(svg:only-child){opacity:.48}
+.current .timing .continuation:has(svg:only-child){opacity:1}
+.phrase{flex:1;min-width:0;display:flex;gap:12px;align-items:center}
+.words{font-size:19px;line-height:1.48;text-align:left;flex:1;padding:8px 0;font-weight:500;overflow-wrap:anywhere;min-width:0}
 .current .words,.current time{color:var(--teal);font-weight:700}
 .sung{text-decoration:underline;text-decoration-color:#ef77a988;text-decoration-thickness:2px;text-underline-offset:4px}
 .marks{display:flex;align-items:center;gap:5px;flex-wrap:wrap;justify-content:end;max-width:40%}
@@ -252,8 +260,6 @@ html{scrollbar-gutter:stable}
 .divider .bridge{top:-19px;bottom:-8px;right:-3px;pointer-events:none}
 .divider:has(.bridge){padding-right:26px}
 .current .rail:before{opacity:.82}
-.rail+.rail{right:26px}
-.lyric:has(.rail+.rail){padding-right:59px}
 /* Playback volume */
 .volumeBox{position:relative}
 #volumeButton{display:none}
@@ -340,7 +346,7 @@ html{scrollbar-gutter:stable}
  .c-unit .unit span,.programTeam .unit span{display:none}
  .filters{gap:10px}.filters #unit{width:150px}.filters #live{width:155px}
  #lyrics{padding-inline:10px}.lyric{padding-inline:10px;gap:7px}
- .marks{max-width:35%}.words{gap:12px}
+ .marks{max-width:35%}.phrase{gap:7px}
  .player{gap:10px}.transport{margin-right:0}
 
  .programRow{grid-template-columns:26px minmax(0,1fr) 90px 65px;padding-inline:14px}
@@ -405,10 +411,12 @@ html{scrollbar-gutter:stable}
  .divider{margin:12px 6px 4px;width:calc(100% - 12px);font-size:12px}
  .divider:first-child{margin-top:6px}
  .divider .bridge{top:-12px;bottom:-4px;right:-5px}
- .lyric{min-height:39px;padding:5px 8px;gap:2px 5px;flex-wrap:wrap}
- .words{font-size:17px;padding:3px 0;line-height:1.42;gap:8px;flex:1 1 auto;max-width:100%}
- .words time{font-size:10.5px;min-width:30px}
- .marks{max-width:calc(100% - 38px);margin-left:auto;gap:4px}
+ .lyric{min-height:39px;padding:4px 8px;gap:6px}
+ .timing{flex-basis:57px;font-size:10.5px}
+ .timing .cue,.timing .continuation{font-size:10.5px;gap:1px}
+ .phrase{gap:2px 5px;flex-wrap:wrap}
+ .words{font-size:17px;padding:3px 0;line-height:1.42;flex:1 1 auto;max-width:100%}
+ .marks{max-width:100%;margin-left:auto;gap:4px}
  .cue{font-size:12px;gap:4px;min-height:23px;padding:3px 6px}
  .cue strong{font-size:13px}
  .cue svg{width:14px;height:14px}
@@ -504,8 +512,7 @@ html{scrollbar-gutter:stable}
  nav{gap:clamp(10px,3.4vw,19px)}
  nav a{font-size:13px}
  .lyric.hasSpan{padding-right:27px}
- .rail{right:1px}.rail+.rail{right:18px}
- .lyric:has(.rail+.rail){padding-right:44px}
+ .rail{right:1px}
  .albumGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:15px 10px}
  .jacket img{border-radius:6px}
  .tile strong{font-size:13px;margin:6px 0 1px}

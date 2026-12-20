@@ -76,15 +76,15 @@ export function compileTrack(track, stem, calls, root) {
   const { id, duration } = track
   const { draft, review, lines, refs } = readTrackSheet(track, stem, root)
   const { rows } = resolveReview(draft, review, refs)
-  const sheet = ({ sections, cues }) => {
-    const first = sheetIssues({ sections, cues }, lines, duration, calls)[0]
+  const sheet = ({ sections, cues }, historical = false) => {
+    const first = sheetIssues({ sections, cues }, lines, duration, calls, { historical })[0]
     assert(!first, first && id + ' ' + (cues[first.index]?.at ?? '') + '：' + first.message)
     return { sections: sections.map(({ at, name }) => ({ at, name })), cues: cues.map(publicCue) }
   }
   const hasReview = review.sections != null || review.changes.length > 0 || (review.additions?.length ?? 0) > 0
   const specialNoteHtml = renderSpecialNote(review.specialNote ?? '')
   return {
-    duration, lines, draft: sheet(draft),
+    duration, lines, draft: sheet(draft, hasReview),
     reviewed: hasReview ? sheet({ sections: review.sections ?? draft.sections, cues: rows.map(r => r.cue) }) : undefined,
     ...(specialNoteHtml ? { specialNoteHtml } : {}),
   }

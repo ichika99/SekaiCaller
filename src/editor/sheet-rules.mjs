@@ -1,13 +1,17 @@
 export const vocalKinds = ['sing', 'reply', 'alert']
+export const regularKinds = ['tap', 'fast', 'hit', 'jump', 'raise']
+export const usesHands = kind => kind !== 'sing' && kind !== 'reply'
 export const alertLabel = 'Hai Se-no Hai-Hai-HaiHaiHaiHai'
 const timestamp = n => Number.isFinite(n) && n === Math.round(n * 1000) / 1000
 
-export function sheetIssues({ sections, cues }, lines, duration, calls) {
+export function sheetIssues({ sections, cues }, lines, duration, calls, { historical = false } = {}) {
   const anchors = new Map(lines.map(l => [l.at, l.text]))
   const issues = []
   if (!sections.length || !sections.every((s, i, a) => s.name?.trim() && anchors.has(s.at) && (!i || a[i - 1].at < s.at))) issues.push({ message: '段落的歌词锚点或顺序无效' })
   if (!cues.length) issues.push({ message: '至少保留一个 Call' })
   const ends = { hand: 0, voice: 0 }
+  const handLines = new Map()
+  let lastHandLine = -Infinity
   for (const [index, c] of cues.entries()) {
     const fail = message => issues.push({ index, message })
     const label = typeof c.label === 'string' ? c.label : ''
@@ -15,9 +19,22 @@ export function sheetIssues({ sections, cues }, lines, duration, calls) {
     if (!timestamp(c.at) || !timestamp(c.end) || c.at < 0 || c.at >= c.end || c.end > duration) fail('起止时间超出歌曲范围，或结束不晚于开始')
     if (!Object.hasOwn(calls, c.kind) || !label.trim()) fail('请选择动作，并填写标记或喊词')
     const voice = vocalKinds.includes(c.kind)
-    const lane = voice ? 'voice' : 'hand'
-    if (ends[lane] > c.at) fail('和前一个同轨 Call 重叠')
-    if (Number.isFinite(c.end)) ends[lane] = Math.max(ends[lane], c.end)
+    // 警报在声轨编辑，同时占用双手。冻结初稿沿用原双轨规则。
+    const hand = historical ? !voice : usesHands(c.kind)
+    if ((voice && ends.voice > c.at) || (hand && ends.hand > c.at))
+      fail('和前一个同轨 Call 重叠（警报同时占用手部和声部）')
+    if (Number.isFinite(c.end)) {
+      if (voice) ends.voice = Math.max(ends.voice, c.end)
+      if (hand) ends.hand = Math.max(ends.hand, c.end)
+    }
+    if (hand && !historical) {
+      if (c.line < lastHandLine) fail('手势的歌词锚点早于上一个手势，请按换手顺序分行定位')
+      lastHandLine = c.line
+      const previous = handLines.get(c.line)
+      if (previous && previous !== c.kind && (regularKinds.includes(previous) || regularKinds.includes(c.kind)))
+        fail(`同一句不能同时标「${calls[previous]?.[0] ?? previous}」和「${calls[c.kind]?.[0] ?? c.kind}」，请统一挥法或分开歌词锚点`)
+      handLines.set(c.line, c.kind)
+    }
     const hits = c.hits ?? []
     if (!Array.isArray(hits) || !hits.every((t, i) => timestamp(t) && t >= c.at && t < c.end && (!i || hits[i - 1] < t))) {
       fail('落点必须按顺序排列，并且位于起点和收尾之间')

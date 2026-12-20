@@ -6,7 +6,7 @@ import Glyph from './Glyph.vue'
 import Waveform from './Waveform.vue'
 import TrackRecords from './TrackRecords.vue'
 import type { References, Review } from './records'
-import { alertLabel, sheetIssues, vocalKinds } from './sheet-rules.mjs'
+import { alertLabel, sheetIssues, usesHands, vocalKinds } from './sheet-rules.mjs'
 import { clamp, clock, roundTime, useAudio, type Loop } from './useAudio'
 
 type Row = { id: string; cue: Cue }
@@ -267,7 +267,7 @@ function setKind(kind: string) {
 function addCue(voice: boolean) {
   if (!sheet.value || saving.value) return
   const at = roundTime(clamp(position.value, 0, duration.value - 0.001))
-  const next = ordered.value.find(({ cue: c }) => c.at > at && voices.has(c.kind) === voice)
+  const next = ordered.value.find(({ cue: c }) => c.at > at && (voice ? voices.has(c.kind) : usesHands(c.kind)))
   const end = roundTime(Math.min(at + 0.4, next?.cue.at ?? duration.value, duration.value))
   const line = sheet.value.lines.findLast(l => l.at <= at) ?? sheet.value.lines[0]
   const kind = voice ? 'reply' : 'tap'

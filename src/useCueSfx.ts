@@ -134,18 +134,24 @@ function chant(c: AudioContext, word: Chant, t: number, span: number) {
   const gain = c.createGain()
   source.buffer = sample
   const held = word === 'wu'
-  // Follow the actual PPPH round length. Keep short calls at their original
-  // pitch unless the next accent would cut off the end of the syllable.
-  source.playbackRate.value = held ? sample.duration / span
-    : clamp(sample.duration / span, 1, 1.48)
-  const level = vol.value * (held ? 0.24 : 0.73)
-  gain.gain.setValueAtTime(level, t)
-  gain.gain.setValueAtTime(level, t + Math.max(0, span - 0.055))
-  gain.gain.linearRampToValueAtTime(0, t + span)
-  source.connect(gain).connect(out)
+  // Keep the recorded pitch near its natural range, even at practice speeds.
+  // Fade out before the next accent instead of squeezing the whole sample in.
+  const speed = held ? clamp(sample.duration / span, 0.94, 1.03) : 0.96
+  source.playbackRate.value = speed
+  const length = Math.min(span, sample.duration / speed)
+  const level = vol.value * (held ? 0.105 : 0.34)
+  const filter = c.createBiquadFilter()
+  filter.type = 'lowpass'
+  filter.frequency.value = held ? 1150 : 1900
+  filter.Q.value = -3
+  gain.gain.setValueAtTime(0, t)
+  gain.gain.linearRampToValueAtTime(level, t + Math.min(length * 0.35, held ? 0.24 : 0.014))
+  gain.gain.setValueAtTime(level, t + length * (held ? 0.55 : 0.68))
+  gain.gain.linearRampToValueAtTime(0, t + length)
+  source.connect(filter).connect(gain).connect(out)
   trackNode(source)
   source.start(t)
-  source.stop(t + span)
+  source.stop(t + length)
 }
 
 function play(k: string, index: number, when: number, span: number) {
@@ -157,8 +163,7 @@ function play(k: string, index: number, when: number, span: number) {
     if (index % 4 === 3) chant(c, 'hai', baseT, span)
     return
   }
-  if (k === 'jump' || k === 'alert')
-    return chant(c, k === 'alert' && index === 1 ? 'seno' : 'hai', baseT, span)
+  if (k === 'jump') return chant(c, 'hai', baseT, span)
   for (const l of cfg.voices[k === 'fast' ? 'tap' : k] ?? []) {
     const t = baseT + (l.delay || 0), g = vol.value * l.gain
     if (l.type === 'noise') hitNoise(c, t, l.freq ?? 1600, l.q ?? 1, l.dur, g)
@@ -174,11 +179,10 @@ export async function testSfx(kind: string) {
   const c = ensure()
   if (!c) return
   stop()
-  if (['ppph', 'jump', 'alert'].includes(kind)) await loadChants()
+  if (['ppph', 'jump'].includes(kind)) await loadChants()
   if (!fullPlayer.value || !audible(kind)) return
   const start = c.currentTime + 0.025
   const demo: Record<string, number[]> = {
-    alert: [0, 1.2, 1.8, 2.4, 3, 3.3, 3.6, 3.9],
     ppph: [0, 0.8, 1, 1.2],
     clap: [0, 0.14, 0.56],
     wave: [0, 0.44],

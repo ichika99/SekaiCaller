@@ -1,5 +1,5 @@
-export type Chant = 'hai' | 'seno' | 'wu'
-const words: Chant[] = ['hai', 'seno', 'wu']
+export type Chant = 'hai' | 'wu'
+const words: Chant[] = ['hai', 'wu']
 const buffers = new Map<Chant, AudioBuffer>()
 let loading: Promise<void> | undefined
 

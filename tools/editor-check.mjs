@@ -8,8 +8,8 @@ import { join } from 'node:path'
 import { test } from 'node:test'
 import { pathToFileURL } from 'node:url'
 import { editorApi } from './editor.mjs'
-import { sheetIssues, alertLabel } from '../src/editor/sheet-rules.mjs'
-import { cueRuns } from '../src/cueRuns.mjs'
+import { sheetIssues, alertLabel, regularKinds } from '../src/editor/sheet-rules.mjs'
+import { cueRanges, cueRuns } from '../src/cueRuns.mjs'
 import { compileTrack } from './sheets.mjs'
 import { renderSpecialNote } from '../src/editor/special-note.mjs'
 
@@ -132,14 +132,73 @@ test('完整警报含起喊、Se-no 和两长四短，逐声标八个落点', ()
     sections: [{ at: 0, name: 'B' }],
     cues: [{ at: 0, end: 5, line: 0, kind: 'alert', label, hits }],
   }, [{ at: 0, text: '♪' }], 5, { alert: ['警报', '领喊'] })
-  const points = [0, 1.2, 1.8, 2.4, 3, 3.3, 3.6, 3.9]
+  const points = [0, 0.6, 1.2, 1.8, 2.4, 2.7, 3, 3.3]
   assert.deepEqual(issues(alertLabel, points), [])
   assert(issues('せーの', points).length)
   assert(issues(alertLabel, points.slice(0, 7)).length)
   assert(issues(alertLabel, [0.1, ...points.slice(1)]).length)
 })
 
-test('连续同型动作只标一次，跨过回应，停拍或换势后重标，原始落点不变', () => {
+test('同句常规动作互斥，警报同时占用手声两轨，跟唱和回应可以配手势', () => {
+  const { calls } = JSON.parse(readFileSync(new URL('../source/locales/zh-CN.json', import.meta.url)))
+  const lines = [{ at: 0, text: '歌' }, { at: 1, text: '♪' }]
+  const issues = (...cues) => sheetIssues({ sections: [{ at: 0, name: 'A' }], cues }, lines, 8, calls)
+  const alert = { kind: 'alert', line: 0, at: 1, end: 6, label: alertLabel, hits: [1, 1.5, 2, 3, 4, 4.5, 5, 5.5] }
+  for (const kind of regularKinds) {
+    const move = { kind, line: 0, at: 0, end: 1, label: calls[kind][0], hits: [0] }
+    for (const other of [...regularKinds, 'ppph', 'wave', 'clap', 'choreo', 'special', 'alert']) {
+      if (other === kind) continue
+      const next = other === 'alert' ? alert : { kind: other, line: 0, at: 1, end: 6,
+        label: calls[other][0] + ' ×1', hits: other === 'ppph' ? [1, 3, 3.5, 4] : [1] }
+      assert.match(issues(move, next)[0].message, /同一句/)
+      assert.deepEqual(issues(move, { ...next, line: 1 }), [])
+    }
+    assert.match(issues({ ...move, end: 2 }, { ...alert, line: 1 })[0].message, /重叠/)
+    assert.match(issues(alert, { ...move, line: 1, at: 2, end: 3, hits: [2] })[0].message, /重叠/)
+    for (const voice of ['sing', 'reply']) {
+      const call = { kind: voice, line: 0, at: 0, end: 2, label: '歌' }
+      assert.deepEqual(issues(move, call), [])
+      assert.match(issues(call, alert)[0].message, /重叠/)
+    }
+  }
+})
+
+test('同句变速只标一次，换手截断延续线，跟唱和回应的高亮止于下一行', () => {
+  const lines = [0, 2, 4, 6].map(at => ({ at, text: '歌' }))
+  const cues = [
+    { kind: 'tap', line: 0, at: 0, end: 1, hits: [0, 0.5], label: '前挥' },
+    { kind: 'sing', line: 0, at: 0.5, end: 2.5, label: '歌' },
+    { kind: 'tap', line: 0, at: 1.4, end: 4.5, hits: [1.4, 2.8, 4.2], label: '前挥' },
+    { kind: 'reply', line: 2, at: 3, end: 5, label: 'A B', hits: [3, 4.2] },
+    { kind: 'clap', line: 4, at: 4.6, end: 7, hits: [4.6, 6.2], label: '拍手 ×2' },
+  ]
+  const runs = cueRuns(cues)
+  assert.deepEqual(cueRanges(runs, lines, [{ at: 0 }]), [
+    { first: 0, last: 1, until: 4.5, showLabel: true }, { first: 0, last: 0, until: 2, showLabel: true },
+    { first: 1, last: 1, until: 4, showLabel: true }, { first: 2, last: 3, until: 7, showLabel: true },
+  ])
+  assert.deepEqual(runs[0].hits, [0, 0.5, 1.4, 2.8, 4.2])
+  assert.equal(cues[3].end, 5)
+})
+
+test('同段常规动作变速、停拍和穿插声部不重标，换手或进入新段后再提示', () => {
+  const lines = Array.from({ length: 10 }, (_, at) => ({ at, text: '♪' }))
+  const sections = [0, 6, 8].map(at => ({ at, name: String(at) }))
+  for (const kind of regularKinds) {
+    const move = (at, step) => ({ kind, at, line: at, hits: [at, at + step], end: at + step + 0.1, label: kind })
+    const runs = cueRuns([
+      move(0, 0.828), { kind: 'reply', at: 1, line: 1, end: 1.5, label: '声' },
+      move(2, 0.414), { ...move(3, 0.5), kind: 'clap' },
+      move(4, 0.5), move(6, 0.75), move(7, 1.2), move(9, 0.3),
+    ])
+    const ranges = cueRanges(runs, lines, sections)
+    assert.deepEqual(ranges.map(r => r.showLabel), [true, true, false, true, true, true, false, false])
+    assert.equal(ranges[0].last, 0)
+    assert.equal(ranges[6].last, 8)
+  }
+})
+
+test('连续同型动作跨过回应合并，停拍或换势保留独立时间区间，原始落点不变', () => {
   const move = (at, kind = 'tap') => ({ kind, line: at, at, end: at + 1.2, label: '动作 ×2', hits: [at, at + 1] })
   const reply = { kind: 'reply', at: 1, line: 0, end: 2, label: '応援' }
   const original = [move(0), reply, move(2), move(6), move(8, 'hit'), move(10, 'raise'), move(11.2, 'raise')]

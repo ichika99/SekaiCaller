@@ -9,7 +9,13 @@ const {defaultTrack,tracks}=require('../source/site.json')
 const defaultAudio=tracks.find(t=>t.id===defaultTrack)
 const defaultLink='[href="#song/'+defaultTrack+'"]'
 const errors=[]
-const {cueRuns}=require('../src/cueRuns.mjs')
+const {cueRuns,cueRanges}=require('../src/cueRuns.mjs')
+function visibleMarkers(track) {
+  const sheet=track.reviewed||track.draft
+  const runs=cueRuns(sheet.cues.filter(c=>catalog.cueSfx.defaults.cues[c.kind].visible))
+  const ranges=cueRanges(runs,track.lines,sheet.sections)
+  return runs.map((cue,index)=>({cue,index})).filter(({index})=>ranges[index].showLabel)
+}
 ;(async()=>{
   const b=await chromium.launch({headless:true,executablePath:process.env.BROWSER_PATH||undefined,args:['--disable-background-networking','--disable-extensions','--no-first-run']})
   try{
@@ -42,12 +48,12 @@ const {cueRuns}=require('../src/cueRuns.mjs')
     await snap('desk')
     const data=await p.evaluate(()=>({
       lyrics:document.querySelectorAll('.lyric').length,markers:document.querySelectorAll('[data-cue]').length,
-      rails:document.querySelectorAll('.rail.start').length,other:document.querySelectorAll('.rail:not(.start)').length,
+      rails:document.querySelectorAll('.rail.start').length,other:document.querySelectorAll('.rail:not(.start),.continuation').length,
       ends:document.querySelectorAll('.rail.stop').length,duration:document.querySelector('audio').duration
     }))
     console.log(data)
     const first=require('../dist/data/'+defaultTrack+'.json')
-    assert.equal(data.lyrics,first.lines.length);assert.equal(data.markers,cueRuns((first.reviewed||first.draft).cues.filter(c=>catalog.cueSfx.defaults.cues[c.kind].visible)).length)
+    assert.equal(data.lyrics,first.lines.length);assert.equal(data.markers,visibleMarkers(first).length)
     assert.equal(data.rails,data.ends);assert(data.other>32)
     assert.equal(await p.locator('.sheetbar button').count(),1)
     assert.equal(await p.locator('#find,#switchCalls,#loop,[data-do=settings],#sheetPick,#localFile').count(),0)
@@ -176,10 +182,10 @@ const {cueRuns}=require('../src/cueRuns.mjs')
     assert.equal(await p.locator('.cueOption[data-kind]').count(),13)
     const alert = p.locator('[data-kind=alert]')
     assert.equal(await alert.getByRole('switch').first().getAttribute('aria-checked'),'false')
-    assert.equal(await alert.getByRole('switch').last().getAttribute('aria-checked'),'true')
-    assert(await alert.locator('.sfxPreview').isDisabled())
+    assert.equal(await alert.getByRole('switch').count(),1)
+    assert.equal(await p.locator('[data-kind=hit] [role=switch]').last().getAttribute('aria-checked'),'false')
     await alert.getByRole('switch').first().click()
-    assert(await alert.locator('.sfxPreview').isEnabled())
+    assert.equal(await alert.locator('.sfxPreview').count(),0)
     await click('[data-kind=sing] [role=switch]')
     assert.equal(await p.locator('#lyrics .sing,#lyrics .sung').count(),0)
     await click('.sfxHint button')
@@ -191,7 +197,7 @@ const {cueRuns}=require('../src/cueRuns.mjs')
     await click('[data-do=sfxMore]')
     assert.notEqual(await p.innerText('#sfxLeadVal'),lead)
     await click('[data-do=sfxLess]')
-    await click('[data-do=testSfx]')
+    await click('[data-kind=jump] [data-do=testSfx]')
     await click('dialog [data-do=close]')
     await p.goto(url+'#song/im-mine')
     await p.waitForURL(url+'#song/'+defaultTrack)
@@ -204,17 +210,19 @@ const {cueRuns}=require('../src/cueRuns.mjs')
         return track&&audio.getAttribute('src')===track.source&&Math.abs(audio.duration-track.duration)<.02
       },track)
       const sheet=track.reviewed||track.draft
-      sheet.cues=cueRuns(sheet.cues.filter(c=>catalog.cueSfx.defaults.cues[c.kind].visible))
+      const markers=visibleMarkers(track)
       assert.equal(await p.locator('.lyric').count(),track.lines.length)
-      assert.equal(await p.locator('[data-cue]').count(),sheet.cues.length)
+      assert.equal(await p.locator('[data-cue]').count(),markers.length)
       assert.equal(await p.locator('#sections [data-sec]').count(),sheet.sections.length)
       assert.equal(await p.locator('.sung').count(),sheet.cues.filter(c=>c.kind==='sing').length)
       assert.equal(await p.locator('#sfxBtn,#miniTrack,.sheetbar,.player').count(),4)
       assert.equal(await p.locator('#localFile,input[type=file]').count(),0)
-      await click('[data-cue="1"]')
-      await p.waitForFunction(t=>Math.abs(document.querySelector('audio').currentTime-t)<.05,Math.max(0,sheet.cues[1].at-.89))
+      const marker=markers[1]??markers[0]
+      const selector='[data-cue="'+marker.index+'"]'
+      await click(selector)
+      await p.waitForFunction(t=>Math.abs(document.querySelector('audio').currentTime-t)<.05,Math.max(0,marker.cue.at-.89))
       await click('#toggle')
-      await p.waitForSelector('[data-cue="1"]:is([data-state=on],[data-state=beat])')
+      await p.waitForSelector(selector+':is([data-state=on],[data-state=beat])')
       await click('#toggle')
       await click('#sections [data-sec="3"]')
       assert(Math.abs(await position()-sheet.sections[3].at)<.05)

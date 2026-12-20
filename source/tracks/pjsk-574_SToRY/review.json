@@ -1,4 +1,45 @@
 {
   "draftSha256": "617027a0dcff09304856c1a8fcd569ad1149cc111bd74827888aeb0cb3730354",
-  "changes": []
+  "changes": [
+    {
+      "at": 55.81,
+      "kind": "raise",
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      },
+      "basis": "延续本段挥法，在原抬棒起音处轻击，长音间留空。",
+      "refs": []
+    },
+    {
+      "at": 78.31,
+      "kind": "raise",
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      },
+      "basis": "延续本段挥法，在原抬棒起音处轻击，长音间留空。",
+      "refs": []
+    },
+    {
+      "at": 133.31,
+      "kind": "raise",
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      },
+      "basis": "延续本段挥法，在原抬棒起音处轻击，长音间留空。",
+      "refs": []
+    },
+    {
+      "at": 205.81,
+      "kind": "raise",
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      },
+      "basis": "延续本段挥法，在原抬棒起音处轻击，长音间留空。",
+      "refs": []
+    }
+  ]
 }

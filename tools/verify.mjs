@@ -3,6 +3,8 @@ import {readFileSync,existsSync,readdirSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {assetStem} from './asset-name.mjs'
 import {renderSpecialNote} from '../src/editor/special-note.mjs'
+import {regularKinds, usesHands} from '../src/editor/sheet-rules.mjs'
+import {cueRanges, cueRuns} from '../src/cueRuns.mjs'
 const local=f=>new URL('../'+f,import.meta.url)
 const read=f=>readFileSync(local(f),'utf8')
 const config=JSON.parse(read('source/site.json'))
@@ -27,7 +29,7 @@ for(const group of groups) assert.equal(new Set(group.map(hitColor)).size,1)
 assert.equal(new Set(groups.map(([kind])=>hitColor(kind))).size,groups.length)
 for (const [kind, value] of Object.entries(settings)) {
   assert.equal(value.visible, kind !== 'alert')
-  assert.equal(value.sound, ['sing','reply','special','choreo'].includes(kind) ? null : !['tap','fast','raise'].includes(kind))
+  assert.equal(value.sound, ['alert','sing','reply','special','choreo'].includes(kind) ? null : !['tap','fast','raise','hit'].includes(kind))
 }
 for(const d of Object.values(dictionaries)){
   for(const k of Object.keys(base))assert(d[k],k+' 缺少界面词条')
@@ -61,7 +63,7 @@ for(const s of shows){
 const bundles=Array.from(read('dist/index.html').matchAll(/(?:src|href)="\.\/(assets\/[^"]+\.(?:js|css))"/g),m=>m[1])
 for(const ext of ['.js','.css'])assert(bundles.some(f=>f.endsWith(ext)),'缺少前端入口 '+ext)
 const files=[...bundles,'index.html','assets/mark.svg','data/catalog.json',...songs.map(s=>s.cover)]
-for (const word of ['hai','seno','wu']) {
+for (const word of ['hai','wu']) {
   const path = 'assets/sfx/'+word+'.wav'
   const wav = readFileSync(local('dist/'+path))
   assert.equal(wav.toString('ascii',8,12),'WAVE')
@@ -91,7 +93,27 @@ for(const id of available){
       }
     }
   }
-  const cues = (reviewed ?? draft).cues
+  const {cues,sections} = reviewed ?? draft
+  const runs = cueRuns(cues.filter(c => settings[c.kind].visible))
+  const ranges = cueRanges(runs, lines, sections)
+  const boundaries = new Set(sections.map(s => s.at))
+  const gestures = new Map()
+  for (const [index, {kind}] of runs.entries()) {
+    if (!usesHands(kind)) continue
+    const {first,last,showLabel} = ranges[index]
+    for (let i = first; i <= last; i++) {
+      gestures.set(i, {kind, named: i === first ? showLabel : boundaries.has(lines[i].at)})
+    }
+  }
+  let previous
+  for (const [i, {at}] of lines.entries()) {
+    if (boundaries.has(at)) previous = undefined
+    const gesture = gestures.get(i)
+    if (!gesture) continue
+    if (regularKinds.includes(gesture.kind))
+      assert.equal(gesture.named, gesture.kind !== previous, id+' 常规动作名称重复或缺失 '+at)
+    previous = gesture.kind
+  }
   const expectedGroups = Object.keys(site.callGroups).filter(key=>cues.some(c=>site.callGroups[key].includes(c.kind)))
   assert.deepEqual(songsById.get(id).callGroups,expectedGroups,id+' 应援大类与生效谱面不符')
   const builtIn = new Set(cues.flatMap(c => c.kind === 'jump' ? c.hits :

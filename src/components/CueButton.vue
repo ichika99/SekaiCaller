@@ -10,8 +10,9 @@ const {
   index,
   name,
   vocal,
-} = defineProps<{ cue: Cue; index: number; name: string; vocal: boolean }>()
-const active = computed(() => position.value >= c.at && position.value < c.end)
+  until,
+} = defineProps<{ cue: Cue; index: number; name: string; vocal: boolean; until: number }>()
+const active = computed(() => position.value >= c.at && position.value < until)
 const repeated = computed(() => {
   if (c.kind !== 'reply' || !c.hits || c.hits.length <= 6) return
   const words = c.label.split(' ')
@@ -19,6 +20,7 @@ const repeated = computed(() => {
 })
 const state = computed(() => {
   const t = position.value
+  if (t >= until) return ''
   if (!active.value) return t >= c.at - 0.89 && t < c.at ? 'soon' : ''
   return c.hits?.some((h) => h <= t && t < h + 0.12) ? 'beat' : 'on'
 })

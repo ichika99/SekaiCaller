@@ -25,7 +25,7 @@
 
 ## 练习提示人声
 
-[assets/sfx/](../assets/sfx/) 只放用于应援提示的单声道 WAV 成品（24 kHz、16 位）。`hai.wav` 和 `wu.wav` 来自《アイドル新鋭隊》约 30.34 秒的齐喊与 76.55 秒的拖声，用左右声道差分、分频和叠声减轻伴奏。`seno.wav` 取自《その音が鳴るなら》约 120.44 秒的领喊。原曲出处见两曲的 [pjsk-57](../source/tracks/pjsk-57_アイドル新鋭隊/references.json) 和 [pjsk-546](../source/tracks/pjsk-546_その音が鳴るなら/references.json) 来源记录。临时分轨不入库。
+[assets/sfx/](../assets/sfx/) 只放用于应援提示的单声道 WAV 成品（24 kHz、16 位）。`hai.wav` 和 `wu.wav` 来自《アイドル新鋭隊》约 30.34 秒的齐喊与 76.55 秒的拖声，用左右声道差分、分频和叠声减轻伴奏。两段提示人声的录音出处见 [pjsk-57 来源记录](../source/tracks/pjsk-57_アイドル新鋭隊/references.json)。警报只显示喊词，原有的 `seno.wav` 不再加载或发布。临时分轨不入库。
 
 ## 1　按什么顺序找
 

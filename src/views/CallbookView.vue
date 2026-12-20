@@ -2,8 +2,8 @@
 import { computed, onMounted, onBeforeUnmount, ref, watch } from 'vue'
 import { calls, format, fmtShow, L, showInfo, teams, time } from '../catalog'
 import { current, failed, gotoSection, playing, position, section, seek, seekRevision, song } from '../player'
-import { vocalKinds } from '../editor/sheet-rules.mjs'
-import { cueRuns } from '../cueRuns.mjs'
+import { regularKinds, usesHands, vocalKinds } from '../editor/sheet-rules.mjs'
+import { cueRanges, cueRuns } from '../cueRuns.mjs'
 import type { Cue, Sheet, Show, Track } from '../types'
 import Icon from '../components/Icon.vue'
 import IconButton from '../components/IconButton.vue'
@@ -39,7 +39,6 @@ function highlight(text: string, sing?: Cue) {
 interface Rail {
   kind: string
   index: number
-  voice: boolean
   edge: string
   title: string
 }
@@ -47,41 +46,47 @@ const runs = computed(() => cueRuns(sheet.cues))
 const rows = computed(() => {
   const lines = track.lines
   const rails = lines.map(() => [] as Rail[])
+  const ranges = cueRanges(runs.value, lines, sheet.sections)
+  const marks = runs.value.map((cue, index) => ({
+    cue, index, name: cueName(cue), vocal: vocal(cue), until: ranges[index].until,
+  }))
+  const movements = new Map<number, (typeof marks)[number]>()
+  const annotations = lines.map(() => [] as typeof marks)
   runs.value.forEach((c, index) => {
-    const first = lines.findIndex((l) => l.at === c.line)
-    // Ignore a short release into the next line unless a beat lands there.
-    const last = lines.findLastIndex(
-      (l) => l.at < c.end && (c.end - l.at >= 0.32 || c.hits?.some((h) => h >= l.at)),
-    )
+    const { first, last } = ranges[index]
+    if (regularKinds.includes(c.kind)) {
+      for (let i = first; i <= last; i++) movements.set(i, marks[index])
+      return
+    }
+    annotations[first].push(marks[index])
     if (last <= first) return
     const title = format('continuous', cueName(c)) + ' · ' + time(c.at) + ' – ' + time(c.end)
     for (let i = first; i <= last; i++) {
       rails[i].push({
         kind: c.kind,
         index,
-        voice: vocal(c),
         edge: i === first ? 'start' : i === last ? 'stop' : 'mid',
         title,
       })
     }
   })
   return lines.map((l, i) => {
-    const cues = runs.value.filter(c => c.line === l.at).sort((a, b) => Number(vocal(a)) - Number(vocal(b)))
+    const cues = annotations[i].sort((a, b) => Number(a.vocal) - Number(b.vocal))
+    const movement = movements.get(i)
     return {
       at: l.at,
       sec: sheet.sections.findIndex((s) => s.at === l.at),
       rails: rails[i],
-      parts: highlight(
-        l.text,
-        cues.find((c) => c.kind === 'sing'),
-      ),
-      cues: cues.map((c) => ({ cue: c, index: runs.value.indexOf(c), name: cueName(c), vocal: vocal(c) })),
+      movement,
+      showMovement: movement && movement.cue.line === l.at && ranges[movement.index].showLabel,
+      parts: highlight(l.text, cues.find(m => m.cue.kind === 'sing')?.cue),
+      cues,
     }
   })
 })
 const hand = computed(() => {
   const t = position.value
-  if (playing.value || t > 0) return runs.value.find((c) => !vocal(c) && t >= c.at - 0.45 && t < c.end)
+  if (playing.value || t > 0) return sheet.cues.find((c) => usesHands(c.kind) && t >= c.at - 0.45 && t < c.end)
 })
 const count = computed(() => {
   if (!hand.value || !counted(hand.value) || !hand.value.label.match(/ ×\d+$/)) return ''
@@ -226,36 +231,49 @@ onBeforeUnmount(() => window.removeEventListener('resize', align))
             <b>{{ String(row.sec + 1).padStart(2, '0') }}</b
             >{{ label(row.sec) }}<i></i>
             <span v-for="r in row.rails.filter(r => r.edge !== 'start')" :key="r.index"
-              class="rail bridge" :class="[r.kind, { voice: r.voice }]" aria-hidden="true"></span>
+              class="rail bridge" :class="r.kind" aria-hidden="true"></span>
           </button>
           <div class="lyric" :class="{ hasSpan: row.rails.length, current: current === i }">
             <span
               v-for="r in row.rails"
               :key="r.index"
               class="rail"
-              :class="[r.kind, r.edge, { voice: r.voice }]"
+              :class="[r.kind, r.edge]"
               :data-span="r.index"
               role="img"
               :title="r.title"
               :aria-label="r.title"
             ></span>
-            <button
-              class="words"
-              :data-line="i"
-              :title="format('jumpTo', time(row.at))"
-              @click="seek(row.at)"
-            >
-              <time>{{ time(row.at) }}</time
-              ><span lang="ja"
-                ><template v-for="(p, j) in row.parts" :key="j"
-                  ><span v-if="p.sung || p.value === 'Ω'" :class="{ sung: p.sung, greek: p.value === 'Ω' }">{{
-                    p.value
-                  }}</span
-                  ><template v-else>{{ p.value }}</template></template
-                ></span
+            <div class="timing">
+              <button tabindex="-1" :title="format('jumpTo', time(row.at))" @click="seek(row.at)">
+                <time>{{ time(row.at) }}</time>
+              </button>
+              <template v-if="row.movement">
+                <CueButton v-if="row.showMovement" v-bind="row.movement" />
+                <span v-else class="continuation" :title="format('continuous', row.movement.name)">
+                  <Icon :name="row.movement.cue.kind" :size="13" />
+                  <span v-if="row.sec !== -1">{{ row.movement.name }}</span>
+                </span>
+              </template>
+            </div>
+            <div class="phrase">
+              <button
+                class="words"
+                :data-line="i"
+                :title="format('jumpTo', time(row.at))"
+                @click="seek(row.at)"
               >
-            </button>
-            <div class="marks"><CueButton v-for="cue in row.cues" :key="cue.index" v-bind="cue" /></div>
+                <span lang="ja"
+                  ><template v-for="(p, j) in row.parts" :key="j"
+                    ><span v-if="p.sung || p.value === 'Ω'" :class="{ sung: p.sung, greek: p.value === 'Ω' }">{{
+                      p.value
+                    }}</span
+                    ><template v-else>{{ p.value }}</template></template
+                  ></span
+                >
+              </button>
+              <div class="marks"><CueButton v-for="cue in row.cues" :key="cue.index" v-bind="cue" /></div>
+            </div>
           </div>
         </template>
         <div class="endspace"></div>
