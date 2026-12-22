@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-57",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "recording": "https://music.163.com/song?id=1854236014",
   "lyrics": "https://lrclib.net/api/get/24170478",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "fan",
       "url": "https://w.atwiki.jp/purosekalivechant/pages/64.html",
-      "note": "民间谱，核对两轮介绍、六连和末段换词。"
+      "note": "民间谱，核对两轮介绍、六连和末段换词。主歌及预副歌只列四声「ハイ」，三掌的拍位由本站另按录音编排。"
     },
     {
       "id": "third",

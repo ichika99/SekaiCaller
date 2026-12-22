@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-368",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "recording": "https://www.nicovideo.jp/watch/sm42848749",
   "lyrics": "https://lrclib.net/api/get/15159989",
   "draft": [],
@@ -23,7 +23,12 @@
     {
       "id": "signal",
       "url": "assets/pjsk-368_アイムマイン.m4a",
-      "note": "对听两轮主歌、说唱与尾声合唱，主歌各拍八掌，末句改回前挥。单位回应和说唱后半按各自的声部与掌声核拍。"
+      "note": "对听三轮合唱、主歌与说唱，只有尾声能跟到清楚的逐拍掌声，从 217.867 至 222.756 秒共十二掌。单位回应按各自声部核拍。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "核对各轮合唱与接声位置，手势按全曲录音另判。"
     }
   ]
 }

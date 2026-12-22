@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-166",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "recording": "https://music.163.com/song?id=2019337031",
   "lyrics": "https://music.163.com/api/song/lyric?id=2019337031&lv=-1",
   "draft": [
@@ -24,7 +24,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-166_Glory Steady Go!.m4a",
-      "note": "逐轮对照 Wake up、Stand up 后声及桥段四掌。167.51 秒第一掌后间距先宽后窄。末轮独白留空，217.644 秒鼓组退出后随标题句抬棒，末句いぇい前停手。"
+      "note": "逐轮对照 Wake up、Stand up 后声。桥段四掌从 167.494 秒起，间隔约 458、344、343 毫秒。末轮独白留空，217.644 秒鼓组退出后随标题句抬棒，末句いぇい前停手。"
     }
   ]
 }
