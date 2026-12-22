@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-355",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2713559576",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2713559576&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://note.com/eimun/n/nddd62fa9588f",
+      "note": "核对四周年感谢祭夜场的曲序与演出分组，练习按常规 SEKAI 版全曲定时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-355_白い雪のプリンセスは.m4a",
+      "note": "先随清音吉他缓抬，鼓组进入再排十五声里跳。弱副歌到乐队回归前不带喊，尾奏十五声收在鼓花之前，再接终止重音。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-340",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2702706951",
+  "lyrics": "https://lrclib.net/api/get/33144897",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://www.pjsekai-nigo-wiki.jp/articles/events/3rdanniversary-thanks-festival/",
+      "note": "核对次日选曲、台上阵容与剪辑区别，按常规 SEKAI 全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-340_とても素敵な六月でした.m4a",
+      "note": "开场吉他错开重音，等完整鼓组进来再加速。第二次间奏缩短后从踏切一句回到前挥，末句独唱缓抬。尾奏在最后合奏和长尾响之间收手。"
+    }
+  ]
+}

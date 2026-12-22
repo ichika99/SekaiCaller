@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-321",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122286022",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122286022&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://note.com/eimun/n/nddd62fa9588f",
+      "note": "核对四周年感谢祭夜场的曲序与演出分组，练习按常规 SEKAI 版全曲定时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-321_アトラクトライト.m4a",
+      "note": "序唱和桥段独唱用缓抬。三次乐队入口分开数，前奏十四声、过门十五声，最后等钢琴停下，鼓组回归后十五声收在末击。"
+    }
+  ]
+}

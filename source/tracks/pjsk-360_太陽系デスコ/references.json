@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-360",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2707007727",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2707007727&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://www.pjsekai-nigo-wiki.jp/articles/events/3rdanniversary-thanks-festival/",
+      "note": "核对次日选曲、台上阵容与剪辑区别，按常规 SEKAI 全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-360_太陽系デスコ.m4a",
+      "note": "前奏四次齐唱按录音补回。主歌第二轮的 HA 每组四声，末尾拟声段比第一轮多等四拍，收在器乐尾击。"
+    }
+  ]
+}

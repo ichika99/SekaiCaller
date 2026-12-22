@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-207",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=51",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2057797337&lv=-1",
+  "draft": [
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "按民间整理区分 Try it、Peaky 与 Flying、Supernova，使用完整录音的过门和尾声轮次。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-207_Peaky Peaky.m4a",
+      "note": "开头和末段的单声「ハッ」不扩成连续里跳。核对第一轮过门两对、尾声四对，最后由吉他收尾。"
+    }
+  ]
+}

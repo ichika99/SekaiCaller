@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-281",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122286007",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122286007&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://game.watch.impress.co.jp/docs/news/1532174.html",
+      "note": "核对首日昼场演唱分组。练习随常规 SEKAI 全曲，台上换人和剪辑不沿用。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-281_気まぐれメルシィ.m4a",
+      "note": "三轮副歌接词分别定位。前奏 6.930 秒开始十五声里跳，第二轮长音和短答后 138.930 秒起再编七声，首轮同位置仍在延音，改为缓抬。"
+    }
+  ]
+}

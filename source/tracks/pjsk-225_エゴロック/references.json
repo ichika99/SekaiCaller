@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-225",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Qk4y1H7h5/?p=33",
+  "lyrics": "https://lrclib.net/api/get/11170938",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://www.pjsekai-nigo-wiki.jp/articles/events/3rdanniversary-thanks-festival/",
+      "note": "核对次日选曲、台上阵容与剪辑区别，按常规 SEKAI 全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-225_エゴロック.m4a",
+      "note": "按每分钟 112.5 拍听半速，两处「はぁー！」接下一拍副歌。三次短答均随主唱同拍，不叠唱另一层回声，结尾低混音数拍不额外领喊。"
+    }
+  ]
+}

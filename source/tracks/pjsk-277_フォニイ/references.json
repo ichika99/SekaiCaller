@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-277",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1qX4y1t7u2/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2111993055&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://www.pjsekai-nigo-wiki.jp/articles/events/3rdanniversary-thanks-festival/",
+      "note": "核对次日选曲、台上阵容与剪辑区别，按常规 SEKAI 全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-277_フォニイ.m4a",
+      "note": "起唱和收尾各按同版 MV 的留白校时。前奏滚奏后安排十五次里跳，第二段拟声词少了开头一音，逐句跟唱，不复制上一轮。"
+    }
+  ]
+}

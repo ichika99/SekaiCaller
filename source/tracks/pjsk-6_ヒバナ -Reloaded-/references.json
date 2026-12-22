@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-6",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1946818317",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1946818317&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-6_ヒバナ -Reloaded-.m4a",
+      "note": "跟唱只选每轮反复的 nanana，原唱的引号问答和英语段不另设回应。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-6_ヒバナ -Reloaded-.m4a",
+      "note": "核对开头吉他后第一记弱拍，前奏和第一间奏分别编十四击和十一击。末段多唱两句，最后一句起唱时停手。"
+    }
+  ]
+}

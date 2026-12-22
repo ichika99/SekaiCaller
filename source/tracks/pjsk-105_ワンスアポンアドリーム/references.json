@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-105",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1929061701",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1929061701&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://www.pjsekai-nigo-wiki.jp/articles/events/3rdanniversary-thanks-festival/",
+      "note": "核对次日选曲、台上阵容与剪辑区别，按常规 SEKAI 全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-105_ワンスアポンアドリーム.m4a",
+      "note": "首轮和末轮前两句各跟三声「たい」，后半改成两声「ない」和两声「たい」。中间一轮四句都保留三声，木管和鼓组尾句回到正拍。"
+    }
+  ]
+}

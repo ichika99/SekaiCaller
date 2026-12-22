@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-127",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=80",
+  "lyrics": "https://lrclib.net/api/get/33222034",
+  "draft": [
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "依民间笔记取两轮 No、第二轮 OK、两次间奏合唱、倒数与末次「ショウタイム」。角色表演的振付不作为观众教学。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-127_トンデモワンダーズ.m4a",
+      "note": "首段跟钢琴，倒数另按变速段的三个起音逐声接，末段回到原速，最后一次喊词后跟完器乐短句。"
+    }
+  ]
+}

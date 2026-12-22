@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-548",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1vnzzYgEsv/",
+  "lyrics": "https://lrclib.net/api/get/39896237",
+  "draft": [
+    {
+      "id": "concert",
+      "url": "https://www.gamer.ne.jp/news/202610140049",
+      "note": "核对感谢祭第一日曲序与现场演唱者，按站内同曲 SEKAI 全长版重新分段。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-548_ぼくのかみさま.m4a",
+      "note": "按 MV 片头重新对齐唱词。以 140 BPM 核对第二间奏的八组三掌，首组 110.287、110.502、111.144 秒，末掌后留出换手时间。第一间奏和尾奏各排 13 声里跳，末次上击后不追最后的鼓花。"
+    }
+  ]
+}

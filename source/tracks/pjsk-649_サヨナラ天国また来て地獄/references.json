@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-649",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=3374340129",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3374340129&lv=-1&yv=-1",
+  "draft": [
+    {
+      "id": "concert",
+      "url": "https://www.gamer.ne.jp/news/202610140049",
+      "note": "核对感谢祭第一日曲序与现场演唱者，按站内同曲 SEKAI 全长版重新分段。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-649_サヨナラ天国また来て地獄.m4a",
+      "note": "按 113 BPM 核对两次铜管过门。前半弱拍突出的地方用里打，第二轮「離れ離れ」前停一下，后半持续的逐拍低鼓在末轮提前一拍接回。最后铜管短句留给收势。"
+    }
+  ]
+}

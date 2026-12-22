@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-144",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=18",
+  "lyrics": "https://lrclib.net/api/get/22833814",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-144_アイノマテリアル.m4a",
+      "note": "开头两句清唱随呼吸抬棒。四处合唱只跟 I know 与标题动机，把「コレモ」等领句留给原唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-144_アイノマテリアル.m4a",
+      "note": "复核前两次清唱与鼓组进入、间奏前后的重复、末轮收尾。预副歌括号声为角色间的问答。"
+    }
+  ]
+}

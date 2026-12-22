@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-112",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1904256437",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1904256437&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.famitsu.com/article/202410/20273",
+      "note": "核对四周年感谢祭昼场的曲序与演出分组，练习按常规 SEKAI 版全曲定时。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "参照第二轮和末段副歌的短句及尾喊，按录音逐组定时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-112_天使のクローバー.m4a",
+      "note": "开头先等电子音和鼓花，前奏与过门分别排十四、十三声里跳。两轮各三处もっと和一处ぎゅっと跟唱，尾喊收住后留出最后的独唱。"
+    }
+  ]
+}

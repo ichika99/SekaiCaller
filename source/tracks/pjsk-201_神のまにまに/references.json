@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-201",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1FKEBzBEKd/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2111993048&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-201_神のまにまに.m4a",
+      "note": "首段鼓句后跟弱拍，副歌让过「そうさ」跟唱标题。尾声按旋律换气将原词的 la 单列四句。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-201_神のまにまに.m4a",
+      "note": "复核各次标题词起声、弱副歌收棒及最后一段合声，终止短击后不加口号。"
+    }
+  ]
+}

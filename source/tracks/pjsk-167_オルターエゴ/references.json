@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-167",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122283403",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122283403&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-167_オルターエゴ.m4a",
+      "note": "开头电子低鼓由疏到密，第二组安排十五次弱拍上击，鼓花前停止带声。两次预副歌收慢。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-167_オルターエゴ.m4a",
+      "note": "确认第一拍、桥段说唱换人处和结尾的齐唱。最后只跟鼓点挥到终止重音。"
+    }
+  ]
+}

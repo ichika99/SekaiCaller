@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-304",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1yP411T7L9/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2083741894&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://www.pjsekai-nigo-wiki.jp/articles/events/3rdanniversary-thanks-festival/",
+      "note": "核对次日选曲、台上阵容与剪辑区别，按常规 SEKAI 全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-304_Iなんです.m4a",
+      "note": "序唱片尾短响后进第一组里跳，按 185 拍编两组十五声和十三声。第二轮间奏按局部重拍重定位，等弱副歌抽空再抬棒，尾奏断拍收手。"
+    }
+  ]
+}

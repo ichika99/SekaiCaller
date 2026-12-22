@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-129",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1935704600",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1935704600&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-129_ビターチョコデコレーション.m4a",
+      "note": "主歌跟切分后的弱拍，几段引号内的短对白交给原唱，第二轮后低鼓加重才加快。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-129_ビターチョコデコレーション.m4a",
+      "note": "起手跟开场短音，间奏自第一记弱拍编排十四声里跳，收在过门前。最后一句对白停手。"
+    }
+  ]
+}

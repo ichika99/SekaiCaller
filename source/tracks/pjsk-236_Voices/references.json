@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-236",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1uwXrYMEp4/",
+  "lyrics": "https://lrclib.net/api/get/5178463",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://note.com/eimun/n/nddd62fa9588f",
+      "note": "核对四周年感谢祭夜场的曲序与演出分组，练习按常规 SEKAI 版全曲定时。"
+    },
+    {
+      "id": "chant",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/110.html",
+      "note": "对照首轮四句和末轮两句回声的差异。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "参照民间整理定位独奏前的 Let’s go 与副歌回声。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-236_Voices.m4a",
+      "note": "首轮逐句对回声，末轮前两句弱唱不接，恢复乐队后才跟「涙」「痛みも」。独奏前单独接两拍，前奏与间奏各十一声为本站编排。"
+    }
+  ]
+}

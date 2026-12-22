@@ -1,0 +1,318 @@
+{
+  "sections": [
+    {
+      "at": 0,
+      "name": "前奏"
+    },
+    {
+      "at": 20.53,
+      "name": "主歌 A1"
+    },
+    {
+      "at": 33.66,
+      "name": "预副歌 B1"
+    },
+    {
+      "at": 44.52,
+      "name": "副歌 C1"
+    },
+    {
+      "at": 60.987,
+      "name": "过门"
+    },
+    {
+      "at": 68.332,
+      "name": "间奏 1"
+    },
+    {
+      "at": 74.03,
+      "name": "主歌 A2"
+    },
+    {
+      "at": 87.43,
+      "name": "预副歌 B2"
+    },
+    {
+      "at": 99.29,
+      "name": "副歌 C2"
+    },
+    {
+      "at": 114.696,
+      "name": "间奏 2"
+    },
+    {
+      "at": 128.95,
+      "name": "再起"
+    },
+    {
+      "at": 132.78,
+      "name": "末副歌"
+    },
+    {
+      "at": 150.077,
+      "name": "末副歌后半"
+    },
+    {
+      "at": 164.623,
+      "name": "尾声合唱"
+    },
+    {
+      "at": 179.696,
+      "name": "尾奏"
+    }
+  ],
+  "cues": [
+    {
+      "line": 0,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 3.332,
+      "end": 6.968
+    },
+    {
+      "line": 7.877,
+      "kind": "hit",
+      "label": "里打",
+      "at": 7.877,
+      "end": 20.15
+    },
+    {
+      "line": 20.53,
+      "kind": "hit",
+      "label": "里打",
+      "at": 21.514,
+      "end": 33.787
+    },
+    {
+      "line": 33.66,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 34.696,
+      "end": 44.696
+    },
+    {
+      "line": 46.441,
+      "kind": "sing",
+      "label": "Try it Try it",
+      "at": 46.468,
+      "end": 47.605
+    },
+    {
+      "line": 46.441,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 46.514,
+      "end": 60.605
+    },
+    {
+      "line": 48.259,
+      "kind": "sing",
+      "label": "Peaky Peaky",
+      "at": 48.287,
+      "end": 49.423
+    },
+    {
+      "line": 60.987,
+      "kind": "sing",
+      "label": "Try it Try it",
+      "at": 61.014,
+      "end": 62.15
+    },
+    {
+      "line": 60.987,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 61.059,
+      "end": 68.332
+    },
+    {
+      "line": 62.805,
+      "kind": "sing",
+      "label": "Peaky Peaky",
+      "at": 62.832,
+      "end": 63.968
+    },
+    {
+      "line": 64.623,
+      "kind": "sing",
+      "label": "Try it Try it",
+      "at": 64.65,
+      "end": 65.787
+    },
+    {
+      "line": 66.441,
+      "kind": "sing",
+      "label": "Peaky Peaky",
+      "at": 66.468,
+      "end": 67.605
+    },
+    {
+      "line": 68.332,
+      "kind": "hit",
+      "label": "里打",
+      "at": 68.787,
+      "end": 73.787
+    },
+    {
+      "line": 74.03,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 74.696,
+      "end": 87.423
+    },
+    {
+      "line": 87.43,
+      "kind": "hit",
+      "label": "里打",
+      "at": 88.787,
+      "end": 97.423
+    },
+    {
+      "line": 100.077,
+      "kind": "sing",
+      "label": "Flying Flying",
+      "at": 100.105,
+      "end": 101.14
+    },
+    {
+      "line": 100.077,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 100.15,
+      "end": 113.787
+    },
+    {
+      "line": 101.896,
+      "kind": "sing",
+      "label": "Supernova",
+      "at": 101.923,
+      "end": 103.11
+    },
+    {
+      "line": 114.696,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 114.696,
+      "end": 128.787
+    },
+    {
+      "line": 128.95,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 129.241,
+      "end": 134.696
+    },
+    {
+      "line": 135.532,
+      "kind": "sing",
+      "label": "Try it Try it",
+      "at": 135.559,
+      "end": 136.69
+    },
+    {
+      "line": 135.532,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 135.605,
+      "end": 149.241
+    },
+    {
+      "line": 137.35,
+      "kind": "sing",
+      "label": "Peaky Peaky",
+      "at": 137.377,
+      "end": 138.51
+    },
+    {
+      "line": 150.077,
+      "kind": "sing",
+      "label": "Flying Flying",
+      "at": 150.105,
+      "end": 151.18
+    },
+    {
+      "line": 150.077,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 150.15,
+      "end": 164.241
+    },
+    {
+      "line": 151.896,
+      "kind": "sing",
+      "label": "Supernova",
+      "at": 151.923,
+      "end": 153.08
+    },
+    {
+      "line": 164.623,
+      "kind": "sing",
+      "label": "Try it Try it",
+      "at": 164.65,
+      "end": 165.787
+    },
+    {
+      "line": 164.623,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 164.696,
+      "end": 179.241
+    },
+    {
+      "line": 166.441,
+      "kind": "sing",
+      "label": "Peaky Peaky",
+      "at": 166.468,
+      "end": 167.605
+    },
+    {
+      "line": 168.259,
+      "kind": "sing",
+      "label": "Try it Try it",
+      "at": 168.287,
+      "end": 169.423
+    },
+    {
+      "line": 170.077,
+      "kind": "sing",
+      "label": "Peaky Peaky",
+      "at": 170.105,
+      "end": 171.241
+    },
+    {
+      "line": 171.896,
+      "kind": "sing",
+      "label": "Try it Try it",
+      "at": 171.923,
+      "end": 173.059
+    },
+    {
+      "line": 173.714,
+      "kind": "sing",
+      "label": "Peaky Peaky",
+      "at": 173.741,
+      "end": 174.877
+    },
+    {
+      "line": 175.532,
+      "kind": "sing",
+      "label": "Try it Try it",
+      "at": 175.559,
+      "end": 176.696
+    },
+    {
+      "line": 177.35,
+      "kind": "sing",
+      "label": "Peaky Peaky",
+      "at": 177.377,
+      "end": 178.514
+    },
+    {
+      "line": 179.696,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 179.696,
+      "end": 183.332
+    }
+  ]
+}

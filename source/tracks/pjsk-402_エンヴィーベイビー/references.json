@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-402",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2702706955",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2702706955&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.famitsu.com/article/202410/20273",
+      "note": "核对四周年感谢祭昼场的曲序与演出分组，练习按常规 SEKAI 版全曲定时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-402_エンヴィーベイビー.m4a",
+      "note": "英语独白下的短掌每两拍一次，至首句日语前收手。前奏和间奏各排十五声里跳，结尾两次背景叠唱留给录音，随末段重音收棒。"
+    }
+  ]
+}

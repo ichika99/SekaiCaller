@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-123",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1924741069",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1924741069&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-123_どりーみんチュチュ.m4a",
+      "note": "三轮副歌都只跟尾部连续三句「チョコla ta ta ta ta」。末轮提前收棒让出尾奏拍手。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-123_どりーみんチュチュ.m4a",
+      "note": "前奏先等和弦。尾奏首掌与后续短击比较高频起音，按约 0.938 秒间距接十四掌，终止在收尾和弦前。"
+    }
+  ]
+}

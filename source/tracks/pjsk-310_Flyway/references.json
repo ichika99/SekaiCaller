@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-310",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=94",
+  "lyrics": "https://lrclib.net/api/get/9244205",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://note.com/eimun/n/nddd62fa9588f",
+      "note": "核对四周年感谢祭夜场安可的双人阵容，本站按常规 SEKAI 版全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-310_Flyway.m4a",
+      "note": "以首句弱起和两轮「凪いだり」复核视频起点。鼓组在副歌后抽离，两次短尾句都随旋律缓抬，最后一句唱完停手。"
+    }
+  ]
+}

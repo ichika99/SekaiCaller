@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-89",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1904256435",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1904256435&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "对照末副歌跟唱建议，保留独唱入口。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-89_Color of Drops.m4a",
+      "note": "钢琴开头先缓抬，鼓组进来再前挥。末轮只从「何千回」跟到「彩るよ」，留出停顿和最后一句独唱，钢琴尾音自然放下。"
+    }
+  ]
+}

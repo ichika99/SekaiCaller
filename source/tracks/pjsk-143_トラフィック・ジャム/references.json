@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-143",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1952525621",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1952525621&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-143_トラフィック・ジャム.m4a",
+      "note": "两轮副歌各两组三连喊，末轮三组。只接成组的 Deuce，最后一句里的单个词仍由主唱唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-143_トラフィック・ジャム.m4a",
+      "note": "开头从低音渐入开始，核对每组三声的拍距与末轮增加的一组。尾声最后一段改回前挥。"
+    }
+  ]
+}

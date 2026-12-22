@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-264",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2057797341",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2057797341&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://note.com/eimun/n/nddd62fa9588f",
+      "note": "核对四周年感谢祭夜场安可的双人阵容，本站按常规 SEKAI 版全曲编排。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "参考两轮数拍、副歌短答和换手提示，按全曲录音分轮复核。"
+    },
+    {
+      "id": "chant",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/71.html",
+      "note": "交叉核对两次ワン・ツー与三次 motto 的接声位置。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-264_パラソルサイダー.m4a",
+      "note": "核对两次ワン・ツー和三次后答 motto。收词后的短击未听出独立掌声，保留持棒。前奏十五声、短过门十三声、间奏十五声、尾奏十四声按本站节奏练习。"
+    }
+  ]
+}

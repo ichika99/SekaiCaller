@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-477",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2714329477",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2714329477&lv=-1&yv=-1",
+  "draft": [
+    {
+      "id": "concert",
+      "url": "https://www.gamer.ne.jp/news/202610140049",
+      "note": "核对感谢祭第一日曲序与现场演唱者，按站内同曲 SEKAI 全长版重新分段。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-477_モザイクロール (Reloaded).m4a",
+      "note": "以 148 BPM 对齐开头滤波吉他和鼓组。前奏 7.468 秒起排 15 声，间奏 2 和尾奏各 11 声，均在末尾鼓花前收住。弱副歌先缓抬，到第二句组恢复正拍。"
+    }
+  ]
+}

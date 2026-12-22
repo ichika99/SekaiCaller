@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-77",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1914691470",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1914691470&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-77_ワーワーワールド.m4a",
+      "note": "开头独立短掌按四拍一掌编排，歌词中的「せーの」留给原唱。标题三声与尾声前的英文计数分轮标点。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-77_ワーワーワールド.m4a",
+      "note": "比对首掌和序唱其余掌声，八次后留一小节换手。末句从 one 起接八点，最后的回声不再重复。"
+    }
+  ]
+}

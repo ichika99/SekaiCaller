@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-248",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=63",
+  "lyrics": "https://lrclib.net/api/get/5178566",
+  "draft": [
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "参照民间笔记分开首段四次拟声、第二段追加一句和两轮标题词。第二段括号内的「狂」按读音逐声回应。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-248_バグ.m4a",
+      "note": "前奏十四声、间奏十五声、尾奏十四声为练习编排。差分确认两组「狂」各四声，尾奏等低鼓回来再起跳。"
+    },
+    {
+      "id": "text",
+      "url": "https://music.163.com/api/song/lyric?id=2051254513&lv=-1",
+      "note": "交叉核对「ハ ハ 剥グ」分词和「凍え枯れ果て」的送假名。"
+    }
+  ]
+}

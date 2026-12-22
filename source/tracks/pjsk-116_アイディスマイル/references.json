@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-116",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV18W4y1e78U/",
+  "lyrics": "https://lrclib.net/api/get/23202744",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://note.com/eimun/n/nddd62fa9588f",
+      "note": "核对四周年感谢祭夜场的曲序与演出分组，练习按常规 SEKAI 版全曲定时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-116_アイディスマイル.m4a",
+      "note": "对照两轮起唱和最后独唱调整视频偏移。桥段改用较疏的前挥，弱副歌跟旋律抬棒，末句「いたい」停手让出人声。"
+    }
+  ]
+}

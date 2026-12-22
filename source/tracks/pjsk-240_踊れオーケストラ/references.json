@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-240",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1iN411y7as/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2111988584&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://www.pjsekai-nigo-wiki.jp/articles/events/3rdanniversary-thanks-festival/",
+      "note": "核对次日选曲、台上阵容与剪辑区别，按常规 SEKAI 全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-240_踊れオーケストラ.m4a",
+      "note": "两轮四拍数词从「ワン」进，分别复核三次「タッタン」。唱到「パンパン」仍随旋律挥棒，两处都没有额外换掌。吉他独奏后重核末轮起句。"
+    }
+  ]
+}

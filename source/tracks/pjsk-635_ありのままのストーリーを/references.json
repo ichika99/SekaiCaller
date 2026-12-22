@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-635",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1mY89zsEdC/",
+  "lyrics": "https://ameblo.jp/prsk-utwr/entry-12920409071.html",
+  "draft": [
+    {
+      "id": "concert",
+      "url": "https://www.gamer.ne.jp/news/202610140049",
+      "note": "当日由 KAITO 独唱，练习用 MORE MORE JUMP！与 KAITO 的五人版 MV。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "按民间整理复核序唱与第一轮副歌末的「ハイ！」，不向末轮外推。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-635_ありのままのストーリーを.m4a",
+      "note": "两组ハイ的同一声样相隔 80.884 秒。各自结束后留一拍起跳，过门和第一间奏各排 14 声。末轮「紡ぎたい」之后直接续唱，收尾减配时随长句抬棒。"
+    }
+  ]
+}

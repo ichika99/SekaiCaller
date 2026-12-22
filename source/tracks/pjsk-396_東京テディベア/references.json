@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-396",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2714329475",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2714329475&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.famitsu.com/article/202410/20273",
+      "note": "核对四周年感谢祭昼场的曲序与演出分组，练习按常规 SEKAI 版全曲定时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-396_東京テディベア.m4a",
+      "note": "按四拍为一组对照首句弱起和两轮副歌。两处吉他过门各排十四声里跳，第二轮下沉后改缓抬，末段留出结束切断。"
+    },
+    {
+      "id": "text",
+      "url": "https://www.uta-net.com/song/375826/",
+      "note": "对照 Leo/need 版核准「踵潰した」「心貫く」的日文字形。"
+    }
+  ]
+}

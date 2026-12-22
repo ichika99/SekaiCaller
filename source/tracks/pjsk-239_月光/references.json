@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-239",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2051253532",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2051253532&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://utaten.com/karaoke/project-world-thanksgiving-setlist/",
+      "note": "核对首日夜场选曲，按常规 SEKAI 全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-239_月光.m4a",
+      "note": "低鼓轻起后转反拍。两句带引号的质问属于录音内的对唱，中间保留换气。末轮随主唱和钢琴收势，不加应答。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-61",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1864931358",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1864931358&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-61_携帯恋話.m4a",
+      "note": "以拨弦和低音的交替安排前奏，保留两处「チクタク」的原唱，副歌最后一句随旋律抬棒。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-61_携帯恋話.m4a",
+      "note": "复核前奏弱起、末轮「もしもし」的延长和最后一记齐奏，尾音自然放下。"
+    }
+  ]
+}

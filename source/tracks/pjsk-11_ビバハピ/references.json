@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-11",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Ay4y1r7ZH/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1924741051&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://utaten.com/karaoke/project-world-thanksgiving-setlist/",
+      "note": "核对首日夜场选曲，按常规 SEKAI 全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-11_ビバハピ.m4a",
+      "note": "先听开场试麦再从「ミニスカート」进入反拍。十次标题和短答按本版齐唱定位，第二轮改接イェ，末轮断奏后才恢复。最后分出「ビビ」与「ビバ！」。"
+    }
+  ]
+}

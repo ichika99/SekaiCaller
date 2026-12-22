@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-174",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=72",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2111988581&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-174_いーあるふぁんくらぶ.m4a",
+      "note": "前奏跟录音中交替的两组短声，副歌接两声「ハイ」后跟标题。主歌课堂对白留给角色。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12765895824.html",
+      "note": "对照全曲分声，区别角色之间的问答和合唱，按片尾口号补齐收尾。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-174_いーあるふぁんくらぶ.m4a",
+      "note": "从锣声结束后的鼓拍起挥，间奏十四击里跳为练习编排。尾奏后多唱一句，待乐器切断后再接最后一声。"
+    }
+  ]
+}

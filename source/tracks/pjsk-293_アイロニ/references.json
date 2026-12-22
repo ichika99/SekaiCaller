@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-293",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1hy4y1B7S4/?p=41",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2111993058&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://www.pjsekai-nigo-wiki.jp/articles/events/3rdanniversary-thanks-festival/",
+      "note": "核对次日选曲、台上阵容与剪辑区别，按常规 SEKAI 全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-293_アイロニ.m4a",
+      "note": "首句弱起后随吉他缓抬，两轮副歌前鼓组先推高。末段从低声独唱重新积累，最后一句的「バカ！」随主唱保留，不另设喊声。"
+    }
+  ]
+}

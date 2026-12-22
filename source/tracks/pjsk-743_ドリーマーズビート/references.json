@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-743",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1YVVg6HE92/",
+  "lyrics": "https://ameblo.jp/kamitukayoriko/entry-12967794916.html",
+  "draft": [
+    {
+      "id": "concert",
+      "url": "https://www.gamer.ne.jp/news/202610140049",
+      "note": "核对现场阵容与练习版差异，练习含日野森志歩、花里みのり、白石杏、天馬司和鏡音双子。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "核对三轮副歌起句，只跟唱「もう一回」。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-743_ドリーマーズビート.m4a",
+      "note": "134 BPM。三次「もう一回」均在伴奏整拍前弱起，手势在后续强拍开始。钢琴过门之后编排 7 声里跳，第二段不照搬。尾声的 Ah-oh! 留给白石杏。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-765",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1CB316PEBa/",
+  "lyrics": "https://ameblo.jp/kamitukayoriko/entry-12974154781.html",
+  "draft": [
+    {
+      "id": "concert",
+      "url": "https://www.gamer.ne.jp/news/202610140049",
+      "note": "按报道核对感谢祭为四人演唱，练习保留天馬咲希、青柳冬弥、神代類、暁山瑞希与 KAITO 的完整 MV 阵容。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-765_レム.m4a",
+      "note": "以 85 BPM 的半速律动定位，首段「最近ね」让出吸气与弱起，低鼓落下才起挥。「少しでも」的交错来自不同演唱者，不另排回答。最后一组哼唱随声抬棒，钢琴尾音留白。"
+    }
+  ]
+}

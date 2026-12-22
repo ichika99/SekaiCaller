@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-136",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Y5411D7iG/?p=11",
+  "lyrics": "https://lrclib.net/api/get/21005454",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://game.watch.impress.co.jp/docs/news/1532174.html",
+      "note": "核对首日昼场演唱分组。练习随常规 SEKAI 全曲，台上换人和剪辑不沿用。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-136_チルドレンレコード.m4a",
+      "note": "按对应专辑全曲从首段吉他起核词，逐句听写时间。两轮引号内的四拍短答换词，末轮等「合図が終わる」停顿之后重入，尾句跟到人声断点。"
+    }
+  ]
+}

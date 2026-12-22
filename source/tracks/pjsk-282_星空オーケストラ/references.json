@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-282",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2086366047",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2086366047&lv=-1&yv=-1",
+  "draft": [
+    {
+      "id": "concert",
+      "url": "https://www.gamer.ne.jp/news/202610140049",
+      "note": "感谢祭安可由初音ミク演唱，本站用ワンダーランズ×ショウタイム与巡音ルカ的单曲全长。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "从民间谱提示的开场拍手找第一掌，按立体声录音细分掌数。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-282_星空オーケストラ.m4a",
+      "note": "左右声道差分中，主歌开头每隔 0.600 秒一掌，0.809 至 18.209 秒共 30 掌。末轮减配时同一掌声回来，144.811 至 150.211 秒排 10 掌。间奏前半编排 16 声里跳，结尾把「歩き出そう」留给独唱。"
+    }
+  ]
+}

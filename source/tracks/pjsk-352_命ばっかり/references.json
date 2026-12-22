@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-352",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1uk4y1D7Ap/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2111993059&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://note.com/eimun/n/nddd62fa9588f",
+      "note": "核对四周年感谢祭夜场的曲序与演出分组，练习按常规 SEKAI 版全曲定时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-352_命ばっかり.m4a",
+      "note": "用两轮吉他切分对照歌头和尾奏，每小节按四拍数。第二轮「貴方の横顔」处鼓组退下，先缓抬再接回快挥，「ぼくだ」的留白不加口号。"
+    }
+  ]
+}

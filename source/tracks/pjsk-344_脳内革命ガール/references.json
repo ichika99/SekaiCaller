@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-344",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2720977460",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2720977460&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://game.watch.impress.co.jp/docs/news/1532174.html",
+      "note": "核对首日昼场演唱分组。练习随常规 SEKAI 全曲，台上换人和剪辑不沿用。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-344_脳内革命ガール.m4a",
+      "note": "开头滤波过后才随完整鼓组快挥。首轮答词拖长时先抬棒，后半分开两段器乐和降配器的桥段。「はぁ？」保留角色短答，末句随断奏收手。"
+    }
+  ]
+}

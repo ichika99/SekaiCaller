@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-101",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1894065143",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1894065143&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-101_RAD DOGS.m4a",
+      "note": "弦乐引子先缓抬，电子鼓进入改为前挥。两组说唱由角色轮流接词，不另加现场口号。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-101_RAD DOGS.m4a",
+      "note": "复核起奏渐入、第二次说唱前的钢琴留白及尾奏密集鼓点。最后琶音与混响不追挥。"
+    }
+  ]
+}

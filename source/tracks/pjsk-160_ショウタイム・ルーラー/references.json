@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-160",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2038892592",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2038892592&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "参照民间整理的三处拍掌、短答及尾奏喊词，按本版混音逐次校对。"
+    },
+    {
+      "id": "author",
+      "url": "https://corocoro-news.jp/news/368931/",
+      "note": "词曲作者提及拍手互动，具体掌数不据此推断。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-160_ショウタイム・ルーラー.m4a",
+      "note": "对照烏屋茶房访谈中提到的拍手设计与混音重音，开头和首轮预副歌各编三掌，准确拍位属本站判断。两轮英语短答随主唱交叠进声，尾奏最后一声之后专听吉他。"
+    }
+  ]
+}

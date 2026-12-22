@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-276",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122283410",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122283410&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.famitsu.com/article/202410/20273",
+      "note": "核对四周年感谢祭昼场的曲序与演出分组，练习按常规 SEKAI 版全曲定时。"
+    },
+    {
+      "id": "repeat",
+      "url": "https://lyricsweb.com/song/vivid-bad-squad/vivid-bad-squad-shanti",
+      "note": "对照两轮各四次的短句，补回同步词跳过的反复。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-276_シャンティ.m4a",
+      "note": "对照开头铃声、两轮低音落下与尾声独白。两组密集的 Hey 各三声，重复句之间的单喊依实际采样取舍，最后两句对白停棒。"
+    }
+  ]
+}

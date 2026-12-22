@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-51",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Qk4y1H7h5/?p=3",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1861350794&lv=-1&yv=-1",
+  "draft": [
+    {
+      "id": "concert",
+      "url": "https://www.gamer.ne.jp/news/202610140049",
+      "note": "核对感谢祭第一日曲序与现场演唱者，按站内同曲 SEKAI 全长版重新分段。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "按民间整理定位两段主歌的复述、各轮 Hey 与「まだ」。原表简写的开场接声按实际轮次展开。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-51_セカイはまだ始まってすらいない.m4a",
+      "note": "左右声道差分核对序唱及尾声，两处均为两轮各三对 Hey。首对落在 9.603、10.038 秒，尾声第一对在长音下从 192.212 秒进入。末副歌只跟五次 Hey，末句保留「まだ」。尾声跟原声接词，器乐恢复前挥，等最后的齐喊。"
+    }
+  ]
+}

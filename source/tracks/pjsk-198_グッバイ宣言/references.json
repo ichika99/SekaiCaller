@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-198",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=93",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2111988583&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://www.famitsu.com/article/202410/20273",
+      "note": "核对四周年感谢祭昼场的曲序与演出分组，练习按常规 SEKAI 版全曲定时。"
+    },
+    {
+      "id": "words",
+      "url": "https://www.uta-net.com/song/299949/",
+      "note": "核对「折の中で」表记和最后一轮接词变化。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-198_グッバイ宣言.m4a",
+      "note": "视频开头数拍后接前奏，前奏与第一次间奏各十五声里跳。第一轮 wowow 三句、末轮两句，恥を捨てられる处不再接声。独奏中段改用快挥。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-52",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1fr4y1d7wM/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1861350795&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-52_potatoになっていく.m4a",
+      "note": "前奏从滤波短音过渡到铜管弱拍，副歌末只跟两声 KUSHA。第二轮先唱「憂さ晴らし」再进标题句。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-52_potatoになっていく.m4a",
+      "note": "核对开头变拍感、两次 KUSHA 的位置和尾奏最后的齐奏，停顿处不续动作。"
+    }
+  ]
+}

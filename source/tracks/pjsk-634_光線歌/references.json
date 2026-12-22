@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-634",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=3360432537",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3360432537&lv=-1&yv=-1",
+  "draft": [
+    {
+      "id": "concert",
+      "url": "https://www.gamer.ne.jp/news/202610140049",
+      "note": "核对感谢祭第一日曲序与现场演唱者，按站内同曲 SEKAI 全长版重新分段。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "对照末副歌 Woh oh 和尾声 la 的范围。用最终全曲补回逐行歌词未列的短答和合唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-634_光線歌.m4a",
+      "note": "按 138 BPM 复查末副歌的两声短答，间奏仅在主旋律第一轮的弱拍排 15 声里跳，两处都避开填鼓。尾声先听完两轮器乐再跟唱四句，最后合奏齐停后不再接声。"
+    }
+  ]
+}

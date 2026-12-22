@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-182",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2030454453",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2030454453&lv=-1",
+  "draft": [
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "依民间笔记区分 Wow、副歌标题词与末段倒数，按原曲补足重复轮次。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-182_Flyer!.m4a",
+      "note": "开头第一组中间留给钢琴。差分核对桥段的背景合唱，末段倒数从 168.404 秒进入。吉他间奏十二击为本站练习编排。"
+    }
+  ]
+}

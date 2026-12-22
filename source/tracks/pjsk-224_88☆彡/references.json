@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-224",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Qk4y1H7h5/?p=25",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2051254511&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://www.pjsekai-nigo-wiki.jp/articles/events/3rdanniversary-thanks-festival/",
+      "note": "核对次日选曲、台上阵容与剪辑区别，按常规 SEKAI 全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "release",
+      "url": "https://s.awa.fm/album/fd13264394886a632868",
+      "note": "发行单曲标为 2 分 06 秒，核对本版时长及钢琴尾奏是否完整。"
+    },
+    {
+      "id": "audio",
+      "url": "assets/pjsk-224_88☆彡.m4a",
+      "note": "按每分钟 175 拍核对跳音，主歌两处轮唱末词不同。「朝になって」前留出停顿，末段多出四拍后重新起挥，尾奏随钢琴收束。"
+    }
+  ]
+}

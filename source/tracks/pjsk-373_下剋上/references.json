@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-373",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=107",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2091876015&lv=-1",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://game.watch.impress.co.jp/docs/news/1532174.html",
+      "note": "核对首日昼场演唱分组。练习随常规 SEKAI 全曲，台上换人和剪辑不沿用。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-373_下剋上.m4a",
+      "note": "两轮均让出弱起的「あたし」，按重拍跟短句。吉他独奏延续正拍，尾段四句再转快挥，收在录音末击。"
+    }
+  ]
+}

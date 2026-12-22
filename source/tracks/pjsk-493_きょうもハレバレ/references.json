@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-493",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2707007731",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2707007731&lv=-1",
+  "draft": [
+    {
+      "id": "show",
+      "url": "https://note.com/eimun/n/nddd62fa9588f",
+      "note": "核对四周年感谢祭夜场的曲序与演出分组，练习按常规 SEKAI 版全曲定时。"
+    },
+    {
+      "id": "chant",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/49.html",
+      "note": "核对前后齐喊、短过门与桥段中的附加声部。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-493_きょうもハレバレ.m4a",
+      "note": "按开头五声、过门三声与尾声五声分别量取。桥段还有紧接的拟声句，短答落在声轨，手上维持前挥，最后一声拉长收束。"
+    }
+  ]
+}

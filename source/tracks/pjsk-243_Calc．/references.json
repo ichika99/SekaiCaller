@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-243",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122283433",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122283433&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-243_Calc．.m4a",
+      "note": "吉他单独进入时只前挥，鼓组落稳才编里跳，首轮间奏可接，较长的独奏保留前挥。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-243_Calc．.m4a",
+      "note": "前奏在短暂停顿前后分为七击和十二击，第一间奏十四击，最后一问唱完再接二十八击。尾部切分前停喊。"
+    }
+  ]
+}

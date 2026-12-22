@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-133",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=70",
+  "lyrics": "https://lrclib.net/api/get/11613314",
+  "draft": [
+    {
+      "id": "source",
+      "url": "https://utaten.com/karaoke/project-world-thanksgiving-setlist/",
+      "note": "核对首日夜场选曲，按常规 SEKAI 全曲编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-133_悪魔の踊り方.m4a",
+      "note": "先听完开头的电子音效，从 11.56 秒附近的第一记合奏进入。两轮「いっせーの」均在唱句内，不另喊。尾奏等最后一句落下后再跟反拍。"
+    }
+  ]
+}
