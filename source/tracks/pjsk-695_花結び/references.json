@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-695",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=3431591970",
   "lyrics": "https://music.163.com/api/song/lyric?id=3431591970&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-695_花結び.m4a",
-      "note": "检查段首、吉他前景下的加密与末段复现后的抬棒回落。"
+      "note": "两轮変わらない先让出人声弱起，再接持续鼓组。73.744 秒开始的独奏以吉他旋律为主，按半速前挥。核对开头钢琴与结尾最初から的回落。"
     }
   ]
 }

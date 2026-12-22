@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-457",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2688768768",
   "lyrics": "https://music.163.com/api/song/lyric?id=2688768768&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-457_Supernova.m4a",
-      "note": "检查英文开场、间奏加密与结尾回落，长音按乐句抬棒。"
+      "note": "对照序唱、两轮副歌及间奏。21.149 秒低音收窄，随人声旋律抬落。副歌和 79.435 秒器乐段同有逐拍舞曲低鼓，尾奏回到短促的键盘和弦。"
     }
   ]
 }

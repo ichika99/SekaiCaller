@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-756",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=3416750167",
   "lyrics": "https://music.163.com/api/song/lyric?id=3416750167&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-756_Gimme more!.m4a",
-      "note": "核对六组双掌的半拍间距和两轮 MORE、JUMP 的短答，拍掌前后预留收棒时间。"
+      "note": "逐组对照六处双掌及两轮 MORE、JUMP。双掌间隔半拍，保留前后换手。两轮短答随连续低鼓快挥，121.997 秒桥段低鼓退去后随旋律抬棒。"
     }
   ]
 }

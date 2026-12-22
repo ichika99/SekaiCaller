@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-156",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://www.bilibili.com/video/BV15v411n7Zh/",
   "lyrics": "https://music.163.com/api/song/lyric?id=2003647670&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-156_Beat Eater.m4a",
-      "note": "核对间奏后的短答入口和最后一组 WOH，主唱与伴唱重叠处手轨保持半速。"
+      "note": "前奏反拍与主歌的半速律动分开。两轮副歌在 79.380、196.753 秒均抽掉低鼓，只剩短促的器乐回答，等人声和节拍重入再挥。WOH 段让出接声。"
     }
   ]
 }

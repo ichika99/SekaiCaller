@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-555",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://www.bilibili.com/video/BV16NqWBoEQF/",
   "lyrics": "https://www.bilibili.com/video/BV16NqWBoEQF/",
   "draft": [
@@ -24,7 +24,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-555_フュージョン.m4a",
-      "note": "核对前奏切入、对白与四掌衔接，末轮三个标题只跟最后一次。"
+      "note": "两轮合成器过门分别排十六声、十三声，第二轮转为短促切分便收。对照对白、两段预副歌和末尾标题，六处手记词位被尾字或鼓花占住，放弃单掌。"
     },
     {
       "id": "base",

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-366",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=3322772348",
   "lyrics": "https://music.163.com/api/song/lyric?id=3322772348&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-366_NEO.m4a",
-      "note": "等片头后起棒，核对第二轮只留一声 NEO 和尾句后吉他短收。"
+      "note": "复听两次间奏与末尾吉他短句。第一轮是轻快切分，后两轮有短促的连续高音，低鼓仍然疏落，保留半速前挥，弱副歌抽空时再随长音抬棒。"
     }
   ]
 }

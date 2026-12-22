@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-209",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2043151927",
   "lyrics": "https://music.163.com/api/song/lyric?id=2043151927&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-209_メタモリボン.m4a",
-      "note": "复听 bon 的后置重音和变身句的读音，尾声最后一组接完再回到前挥。"
+      "note": "主歌跟低鼓之间的短促重音里打。复听 bon 的后置重音，两处间奏都能按低鼓连续逐拍挥。152.850 秒的メイキャップ下低鼓暂歇，跟齐唱抬落。最后一组 bon 后让出尾音。"
     }
   ]
 }

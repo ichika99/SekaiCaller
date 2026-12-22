@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-345",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2156223367",
   "lyrics": "https://music.163.com/api/song/lyric?id=2156223367&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-345_演劇.m4a",
-      "note": "起句缓抬，两段角色对白后核对停拍，终场随乐队齐奏收在尾响前。"
+      "note": "按半速脉冲复听两轮预副歌、第二段钢琴间奏和末尾齐奏。预副歌的密集唱字之下仍可隔拍挥，第二段间奏只余钢琴和换气，保留停棒到桥段。"
     },
     {
       "id": "cast",

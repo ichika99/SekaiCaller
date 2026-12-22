@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-255",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2122286021",
   "lyrics": "https://music.163.com/api/song/lyric?id=2122286021&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-255_夜もすがら君想ふ.m4a",
-      "note": "检查鼓花后首击、换词的第二轮与第三轮提前回拍，尾奏随吉他收。"
+      "note": "核对前奏、间奏和尾奏的电吉他主题及三轮 I love you。器乐主题按二四拍编排里跳，间奏先让出「Yeah」，尾奏让出最后的断拍。副歌跟唱时随整拍鼓组快挥。"
     }
   ]
 }

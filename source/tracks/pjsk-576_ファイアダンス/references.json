@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-576",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2669765618",
   "lyrics": "https://music.163.com/api/song/lyric?id=2669765618&lv=-1",
   "draft": [
@@ -24,7 +24,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-576_ファイアダンス.m4a",
-      "note": "两次开头按切分拍手，中段低鼓由每分钟 140 拍转 170 拍再返回，末句耳语停棒。"
+      "note": "对照两轮 Da-na-na 的短连掌与末段点名的两掌。每次收掌后先接第一句 Wake up，第二句再挥。变速后按 170 BPM 核两轮间奏，回到 140 BPM 再拍掌。"
     },
     {
       "id": "cast",

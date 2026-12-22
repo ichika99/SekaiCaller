@@ -4,12 +4,14 @@
     {
       "at": 8.613,
       "kind": "tap",
-      "basis": "器乐段的织体在这里变化，单列换手点。",
+      "basis": "开头音效后仍是零落的钢琴声，低鼓连续进入时才开始前挥。",
       "refs": [
         "audio"
       ],
       "set": {
-        "line": 8.613
+        "line": 8.613,
+        "at": 12.613,
+        "hits": null
       }
     },
     {
@@ -33,6 +35,71 @@
       "set": {
         "at": 201.113,
         "end": 202.46
+      }
+    },
+    {
+      "at": 84.613,
+      "kind": "tap",
+      "basis": "齐唱下低鼓和短促和弦每拍都能带动起落，末轮重复尾句继续保持。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 100.613,
+      "kind": "tap",
+      "basis": "齐唱下低鼓和短促和弦每拍都能带动起落，末轮重复尾句继续保持。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 200.613,
+      "kind": "tap",
+      "basis": "齐唱下低鼓和短促和弦每拍都能带动起落，末轮重复尾句继续保持。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 216.613,
+      "kind": "tap",
+      "basis": "齐唱下低鼓和短促和弦每拍都能带动起落，末轮重复尾句继续保持。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 228.613,
+      "kind": "tap",
+      "basis": "齐唱下低鼓和短促和弦每拍都能带动起落，末轮重复尾句继续保持。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
       }
     }
   ]

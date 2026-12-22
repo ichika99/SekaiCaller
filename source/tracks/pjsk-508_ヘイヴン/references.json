@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-508",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2737494291",
   "lyrics": "https://music.163.com/api/song/lyric?id=2737494291&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-508_ヘイヴン.m4a",
-      "note": "听前奏杂音后的乐句、末段两轮 Woh 和最后一声 Yeah，双句各拍一次再接棒。"
+      "note": "核对前奏的长音、三组双句收尾的短掌与末段两轮 Woh。对照六处同音色短击，均在尾音再过半拍，留出拿棒时间。"
     },
     {
       "id": "cast",

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-804",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=3435676471",
   "lyrics": "https://music.163.com/api/song/lyric?id=3435676471&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-804_正解.m4a",
-      "note": "核对合成人声接句、正解后的电子间奏及回归。只跟每组第二句 So Buddy=Heart，弱副歌前两组抬棒，末次标题留给原唱。"
+      "note": "保留手调的四次 Woh oh 回应。标题后首轮低鼓编排 16.194 至 26.259 秒十四声里跳，后两段电子器乐为切分和半速律动，分别保留前挥。"
     }
   ]
 }

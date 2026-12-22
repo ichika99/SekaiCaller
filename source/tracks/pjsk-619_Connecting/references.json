@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-619",
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=29827551",
   "lyrics": "https://lrclib.net/api/get/1405547",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-619_Connecting.m4a",
-      "note": "六人版按 91 BPM 复核，序唱和清唱用抬棒，标题词的起声与乐队正拍分开。桥段末四句与弱副歌分别用两小节和一小节起势。"
+      "note": "按 91 BPM 核对三轮标题词先起唱、前挥随后接正拍。第二段间奏的吉他断句保留前挥，弱副歌与尾声合唱改随人声抬棒。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-300",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://www.bilibili.com/video/BV1Kb421J7Nz/",
   "lyrics": "https://music.163.com/api/song/lyric?id=2094460632&lv=-1",
   "draft": [
@@ -24,7 +24,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-300_ザムザ.m4a",
-      "note": "MV 有片头，全曲按拨弦和首次起唱重新对齐。桥段手拍从 136.457 秒进入，尾段另有一轮标题句。"
+      "note": "第二次副歌后的掌声从 136.457 秒跟到「そうだ」的 158.275 秒，共 23 掌。下一拍组只剩吉他过渡。两轮主歌轻起，副歌跟鼓组加密，尾声标题句恢复前挥。"
     }
   ]
 }

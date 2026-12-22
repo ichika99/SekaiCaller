@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-308",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://www.bilibili.com/video/BV1LVrSYkEgo/",
   "lyrics": "https://music.163.com/api/song/lyric?id=2098462204&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-308_ももいろの鍵.m4a",
-      "note": "核对 MV 前置空白、间奏快挥和尾句落静，按旋律编排抬棒。"
+      "note": "第一轮预副歌抽掉低鼓，随长句抬棒。首间奏按钢琴下的鼓组反拍编排 78.960–89.869 秒十六声里跳。第二间奏改成逐拍推进，至弱副歌收棒。174.596 秒乐队重入恢复前挥。"
     }
   ]
 }

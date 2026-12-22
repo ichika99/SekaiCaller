@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-287",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://www.bilibili.com/video/BV1rM411d7tw/",
   "lyrics": "https://lrclib.net/api/get/31753350",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-287_私は、私達は.m4a",
-      "note": "首段与尾段的 Hey 各以三声、两声结束。对照尾声人声起拍，保留せーの之后的空当。"
+      "note": "首副歌低鼓退去，保留抬棒。第二轮从 133.671 秒就有鼓底。两轮 Hey 末组分三声和两声，第一轮后只剩钢琴的间隙停手，尾声给せーの让位。"
     }
   ]
 }

@@ -34,17 +34,11 @@
     {
       "at": 79.38,
       "kind": "raise",
-      "set": {
-        "kind": "tap",
-        "label": "前挥",
-        "hits": [
-          79.38,
-          80.256,
-          81.132
-        ]
-      },
-      "basis": "延续本段挥法，按相邻拍距补齐长句，保留原来的起音与收势。",
-      "refs": []
+      "remove": true,
+      "basis": "两轮相同的器乐短答下低鼓骤停，随人声收手，等完整节拍回来再接。",
+      "refs": [
+        "audio"
+      ]
     },
     {
       "at": 103.906,
@@ -114,17 +108,89 @@
     {
       "at": 196.753,
       "kind": "raise",
+      "remove": true,
+      "basis": "两轮相同的器乐短答下低鼓骤停，随人声收手，等完整节拍回来再接。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 58.358,
+      "kind": "tap",
       "set": {
-        "kind": "tap",
-        "label": "前挥",
-        "hits": [
-          196.753,
-          197.629,
-          198.504
-        ]
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
       },
-      "basis": "延续本段挥法，按相邻拍距补齐长句，保留原来的起音与收势。",
-      "refs": []
+      "basis": "darling 起低鼓每拍都给重音，细碎的切分旋律下仍可持续跟拍，答唱与桥段另收回半速。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 72.373,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "darling 起低鼓每拍都给重音，细碎的切分旋律下仍可持续跟拍，答唱与桥段另收回半速。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 138.942,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "darling 起低鼓每拍都给重音，细碎的切分旋律下仍可持续跟拍，答唱与桥段另收回半速。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 152.957,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "darling 起低鼓每拍都给重音，细碎的切分旋律下仍可持续跟拍，答唱与桥段另收回半速。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 175.731,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "darling 起低鼓每拍都给重音，细碎的切分旋律下仍可持续跟拍，答唱与桥段另收回半速。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 189.745,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "darling 起低鼓每拍都给重音，细碎的切分旋律下仍可持续跟拍，答唱与桥段另收回半速。",
+      "refs": [
+        "audio"
+      ]
     }
   ]
 }

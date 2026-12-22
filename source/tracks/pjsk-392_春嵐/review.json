@@ -22,56 +22,159 @@
     {
       "at": 50.277,
       "kind": "raise",
+      "basis": "副歌从起句就有连续四拍低鼓，「揺れる炭酸」下仍维持同一速度，连着快挥。",
+      "refs": [
+        "audio"
+      ],
       "set": {
-        "kind": "tap",
-        "label": "前挥"
-      },
-      "basis": "延续本段挥法，在原抬棒起音处轻击，长音间留空。",
-      "refs": []
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
     },
     {
       "at": 94.849,
       "kind": "raise",
+      "basis": "副歌从起句就有连续四拍低鼓，「揺れる炭酸」下仍维持同一速度，连着快挥。",
+      "refs": [
+        "audio"
+      ],
       "set": {
-        "kind": "tap",
-        "label": "前挥"
-      },
-      "basis": "延续本段挥法，在原抬棒起音处轻击，长音间留空。",
-      "refs": []
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
     },
     {
       "at": 111.992,
       "kind": "tap",
+      "basis": "两小节鼓花不再喊，跟逐拍重音接入末副歌。",
+      "refs": [
+        "audio"
+      ],
       "set": {
-        "line": 111.992
-      },
-      "basis": "把换手前后的动作分行定位，保留实际起拍。",
-      "refs": []
+        "line": 111.992,
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
     },
     {
       "at": 129.134,
       "kind": "raise",
+      "basis": "副歌从起句就有连续四拍低鼓，「揺れる炭酸」下仍维持同一速度，连着快挥。",
+      "refs": [
+        "audio"
+      ],
       "set": {
-        "kind": "tap",
-        "label": "前挥",
-        "hits": [
-          129.134,
-          129.991,
-          130.849
-        ]
-      },
-      "basis": "延续本段挥法，按相邻拍距补齐长句，保留原来的起音与收势。",
-      "refs": []
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
     },
     {
       "at": 146.277,
       "kind": "raise",
+      "basis": "副歌从起句就有连续四拍低鼓，「揺れる炭酸」下仍维持同一速度，连着快挥。",
+      "refs": [
+        "audio"
+      ],
       "set": {
-        "kind": "tap",
-        "label": "前挥"
-      },
-      "basis": "延续本段挥法，在原抬棒起音处轻击，长音间留空。",
-      "refs": []
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 29.706,
+      "kind": "tap",
+      "basis": "两轮预副歌低鼓逐拍推到停顿，随伴奏收小幅度。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 74.277,
+      "kind": "tap",
+      "basis": "两轮预副歌低鼓逐拍推到停顿，随伴奏收小幅度。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 36.563,
+      "kind": "tap",
+      "basis": "副歌从起句就有连续四拍低鼓，「揺れる炭酸」下仍维持同一速度，连着快挥。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 81.134,
+      "kind": "tap",
+      "basis": "副歌从起句就有连续四拍低鼓，「揺れる炭酸」下仍维持同一速度，连着快挥。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 115.42,
+      "kind": "tap",
+      "basis": "副歌从起句就有连续四拍低鼓，「揺れる炭酸」下仍维持同一速度，连着快挥。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 132.563,
+      "kind": "tap",
+      "basis": "副歌从起句就有连续四拍低鼓，「揺れる炭酸」下仍维持同一速度，连着快挥。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 98.706,
+      "kind": "clap",
+      "basis": "手记没指定这段拍手，混音里也没有可独立跟拍的掌型。第二间奏按每小节第 2、4 拍编排里跳 15 次，最后的鼓花收声。",
+      "refs": [
+        "audio",
+        "live"
+      ],
+      "set": {
+        "kind": "jump",
+        "label": "里跳"
+      }
     }
   ]
 }

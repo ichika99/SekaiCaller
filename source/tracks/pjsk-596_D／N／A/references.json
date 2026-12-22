@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-596",
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2695910914",
   "lyrics": "https://lrclib.net/api/get/24835648",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-596_D／N／A.m4a",
-      "note": "分别检查两轮切分重音、短句抽鼓与末段断奏。手势在半速、逐拍和切分间切换，保留纯手轨。"
+      "note": "按两轮副歌切分、主歌与尾声断奏分辨逐拍低鼓。第一轮「影踏み」才转快挥，第二轮问句抽鼓时抬棒。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-577",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2669744837",
   "lyrics": "https://music.163.com/api/song/lyric?id=2669744837&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-577_スマイル＊シンフォニー.m4a",
-      "note": "开头拖声接齐喊，末段全停后跟僕は重新起棒，收在六声やっほー后的和弦。"
+      "note": "核对两轮数拍和末段六声「やっほー」。短答下的鼓点仍留有空拍，随原有步幅前挥，「君は全然」处配器抽空，抬棒后留出停顿再接尾声。"
     },
     {
       "id": "intro",

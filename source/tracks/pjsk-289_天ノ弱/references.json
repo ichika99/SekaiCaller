@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-289",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2122283434",
   "lyrics": "https://music.163.com/api/song/lyric?id=2122283434&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-289_天ノ弱.m4a",
-      "note": "以开头吉他、两次加速的副歌和尾奏鼓花定位，最后一串短音后停棒。"
+      "note": "核对前奏骤起的鼓组、两轮副歌变速和「もういいかい」的延音。前尾奏分别量取二四拍编排里跳，尾奏比前奏稍快，末次齐击前收住。"
     },
     {
       "id": "cast",

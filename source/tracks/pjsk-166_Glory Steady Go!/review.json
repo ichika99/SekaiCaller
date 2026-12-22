@@ -230,21 +230,49 @@
       "at": 217.644,
       "kind": "raise",
       "set": {
-        "kind": "tap",
-        "label": "前挥"
+        "hits": null
       },
-      "basis": "短句沿用邻段挥法，仅在原起音处落棒，长音留空。",
-      "refs": []
+      "basis": "标题齐唱至 I wanna be! 底鼓暂歇，按两句拖腔抬落。乐队重入再前挥。",
+      "refs": [
+        "audio"
+      ]
     },
     {
       "at": 221.308,
       "kind": "raise",
       "set": {
-        "kind": "tap",
-        "label": "前挥"
+        "hits": null
       },
-      "basis": "短句沿用邻段挥法，仅在原起音处落棒，长音留空。",
-      "refs": []
+      "basis": "标题齐唱至 I wanna be! 底鼓暂歇，按两句拖腔抬落。乐队重入再前挥。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 40.85,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "两轮预副歌的四拍低鼓持续推进，到下一句伴奏收轻，再恢复隔拍。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 125.125,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "两轮预副歌的四拍低鼓持续推进，到下一句伴奏收轻，再恢复隔拍。",
+      "refs": [
+        "audio"
+      ]
     }
   ]
 }

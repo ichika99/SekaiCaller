@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-478",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2737488131",
   "lyrics": "https://music.163.com/api/song/lyric?id=2737488131&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-478_フューエル.m4a",
-      "note": "以开头失真低音、心跳切分及两轮 Hey 校拍，尾声最后一句弱声不加喊。"
+      "note": "核对两轮失真吉他主题、预副歌短答和末段合唱的入口。两次主题末尾都转入急鼓，跟喊只到转折前，副歌的 Down 应答仍配合隔拍挥棒。"
     },
     {
       "id": "voices",

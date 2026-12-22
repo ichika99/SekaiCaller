@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-471",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2677083641",
   "lyrics": "https://music.163.com/api/song/lyric?id=2677083641&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-471_ULTRA C.m4a",
-      "note": "三个 Burn out 都在领句后进入。末轮 What I want 段先拍手再回到前挥，后两组齐声与前景长音分开定时。"
+      "note": "两轮副歌低鼓逐拍推进。末轮「What I want」只拍 160.769 至 163.581 秒四下，在括号齐声前停掌，等「Go all out」再挥。三次 Burn out 各跟本轮起声。"
     }
   ]
 }

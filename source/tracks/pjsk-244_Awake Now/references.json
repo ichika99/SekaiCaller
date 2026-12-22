@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-244",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://www.bilibili.com/video/BV1LY4y1V73R/",
   "lyrics": "https://music.163.com/api/song/lyric?id=2003647671&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-244_Awake Now.m4a",
-      "note": "核对 MV 的低鼓首拍、第一次标题的短收声和尾句的渐慢。"
+      "note": "对照前奏主旋律、两轮副歌与器乐间奏。前奏和间奏的二四拍有清楚的高频短击，改里打，副歌鼓与贝斯逐拍连续，桥段抽空时仍抬棒。"
     },
     {
       "id": "cast",

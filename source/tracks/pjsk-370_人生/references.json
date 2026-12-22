@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-370",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=1981773212",
   "lyrics": "https://music.163.com/api/song/lyric?id=1981773212&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-370_人生.m4a",
-      "note": "开场、童声和说唱、快段各取拍点，慢段逐句抬棒，多声部同时唱时保持半速。"
+      "note": "童声段从 15.560 秒换成约 142 BPM 的弹跳节奏，说唱仍沿用当地拍速。44.615 秒起回到约 185 BPM，慢板桥段随人声抬放。尾奏跟密集乐队齐奏，143.455 秒末击后收。"
     },
     {
       "id": "english",

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-235",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=3322773174",
   "lyrics": "https://music.163.com/api/song/lyric?id=3322773174&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-235_Journey.m4a",
-      "note": "从开头齐唱起拍，核对两轮拍掌与殴っちゃって的声部交接，最后齐奏收手。"
+      "note": "核对两轮预副歌六个短句和尾声的接词，句末听到的是唱字、吉他和鼓组切分，维持前挥。两轮副歌逐拍推进，短间奏跟着同一律动。"
     },
     {
       "id": "cast",

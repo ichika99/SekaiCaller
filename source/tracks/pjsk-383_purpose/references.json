@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-383",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2163871170",
   "lyrics": "https://music.163.com/api/song/lyric?id=2163871170&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-383_purpose.m4a",
-      "note": "核对起句、桥后全乐队回归和约定后的最后一次鼓点。"
+      "note": "复听序唱后的吉他与间奏的同一旋律。两处唱尾都会跨入器乐行，等吉他和低鼓汇合才前挥，间奏末尾的长和弦让给下一句轻唱。"
     }
   ]
 }

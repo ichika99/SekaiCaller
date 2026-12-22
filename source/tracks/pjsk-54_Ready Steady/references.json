@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-54",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://www.bilibili.com/video/BV1bV411W7B7/",
   "lyrics": "https://music.163.com/api/song/lyric?id=1856968527&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-54_Ready Steady.m4a",
-      "note": "核对短答与主声错开的距离、末副歌前两次拖声和尾句停手。"
+      "note": "按前奏合成器旋律的复现补足 Ha 前的挥棒。三轮副歌四拍低鼓在短答间持续，Woh 前后留给拖声，尾句放回隔拍。"
     }
   ]
 }

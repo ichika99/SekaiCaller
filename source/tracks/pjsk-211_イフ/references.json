@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-211",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2057797340",
   "lyrics": "https://music.163.com/api/song/lyric?id=2057797340&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-211_イフ.m4a",
-      "note": "核对序唱入点、五处换手和尾奏钢琴，拍手后的下一拍恢复前挥。"
+      "note": "复听序唱、间奏吉他与五次副歌句尾，问句和愿望后的短声与邻句鼓型一致，去掉单掌。两次「僕の人生」都先留出清唱的两个拍子，等乐队同时进入再前挥。"
     },
     {
       "id": "cast",

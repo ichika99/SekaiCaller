@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-605",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2737488134",
   "lyrics": "https://music.163.com/api/song/lyric?id=2737488134&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-605_Sympathy.m4a",
-      "note": "按 184 BPM 找鼓组正拍和半速脉冲，応えて延音结束后再上击。首末副歌唱こだまして，中间一次多いく。"
+      "note": "184 BPM 的前奏 14 声、第二次「応えて」后 8 声，均避开起唱。弱副歌「こだましていく」起低鼓抽走，抬棒跨过「延長戦」至鼓组回归前。"
     }
   ]
 }

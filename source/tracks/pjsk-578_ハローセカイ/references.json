@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-578",
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2671547197",
   "lyrics": "https://lrclib.net/api/get/22526576",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-578_ハローセカイ.m4a",
-      "note": "开头随独唱起势，鼓段按 148、150、152 BPM 分段校时。两次只跟 wow，飛び处按本次指定单次起跳，场地受限时原地抬棒。"
+      "note": "对照两次 Say wow、标题段与两轮三连词。标题起逐拍快挥，词头的抢拍归跟唱，保留「飛び」处单次起跳与前后空隙。"
     }
   ]
 }

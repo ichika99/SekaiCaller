@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-575",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2669751780",
   "lyrics": "https://lrclib.net/api/get/21487314",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-575_FUN!!.m4a",
-      "note": "FUN 三声比伴奏强拍早半拍，四声じゃん只在录音有短答处接。Say 后跟背景的 Yeah，尾段两次拖声接三喊，持棒不拍掌。"
+      "note": "前奏 12.233 至 21.910 秒十六声、间奏 92.234 至 95.460 秒六声为本站里跳编排。核对四声じゃん、四次 Yeah 和尾段两次「うー」后的三声短答，未重复叠加 Hai。"
     }
   ]
 }

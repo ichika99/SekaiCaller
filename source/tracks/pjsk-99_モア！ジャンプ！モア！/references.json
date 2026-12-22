@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-99",
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "recording": "https://www.bilibili.com/video/BV1NMUZYeEyM/",
   "lyrics": "https://lrclib.net/api/get/10949263",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-99_モア！ジャンプ！モア！.m4a",
-      "note": "国服 MV 中逐轮核对短答、领起及末句，第二轮唱今でも。前奏里跳和弱副歌两组快挥为练习编排。"
+      "note": "复听两轮「もっと」短答、弱副歌抽鼓和首尾器乐。前奏保留十五声里跳，尾奏按同相位编排 170.557 至 177.686 秒十三声，断奏留白。"
     }
   ]
 }

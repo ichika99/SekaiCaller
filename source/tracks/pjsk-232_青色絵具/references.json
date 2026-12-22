@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-232",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2688710018",
   "lyrics": "https://music.163.com/api/song/lyric?id=2688710018&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-232_青色絵具.m4a",
-      "note": "开头人声随长句抬棒，中间乐器独奏前挥，低鼓消失后随采样缓抬。"
+      "note": "对照三轮副歌和三段同型吉他旋律。低鼓在齐奏时逐拍持续，前奏、间奏和尾奏前半随鼓快挥，尾奏后半只剩轻薄的余音，转为缓抬。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-560",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=3374340128",
   "lyrics": "https://lrclib.net/api/get/36743706",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-560_アイリッド.m4a",
-      "note": "序唱与回归主旋律前各有双音短答，开头三声 Yeah，最后一组多出第四声，手部先收。"
+      "note": "开头三声、尾奏四声 Yeah 分开接。吉他独奏结束后「痛みだけが」转回隔拍，到第二次 Great job 前收棒。两次预副歌听到的鼓组仍在，保留前挥。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-187",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://www.bilibili.com/video/BV1qL4y1q7ky/",
   "lyrics": "https://music.163.com/api/song/lyric?id=2034870175&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-187_ロウワー.m4a",
-      "note": "检查序唱铺底、两处间奏强弱拍和末句延长，最后留出混响。"
+      "note": "序唱保留缓抬。过门、首间奏和尾奏听同一电子动机下连续的低鼓，第二间奏的底鼓则交替留空。核对 126.898 秒预副歌和 177.807 秒撤鼓的桥段。"
     }
   ]
 }

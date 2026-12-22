@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-442",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2672797379",
   "lyrics": "https://music.163.com/api/song/lyric?id=2672797379&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-442_すれすれ.m4a",
-      "note": "检查开头敲击、桥段减层再入鼓和尾奏短促收拍。"
+      "note": "对照两个间奏与尾奏的延音。两处副歌尾字都占住器乐标记后的前两小节，末轮收得更早，等乐队真正回到半速律动才前挥。"
     },
     {
       "id": "cast",

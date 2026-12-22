@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-574",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2667733225",
   "lyrics": "https://music.163.com/api/song/lyric?id=2667733225&lv=-1",
   "draft": [
@@ -14,7 +14,17 @@
     {
       "id": "audio",
       "url": "assets/pjsk-574_SToRY.m4a",
-      "note": "两轮副歌前给弱起留空。第二轮后贝斯上方有六组双音，按实际人声跟唱，桥段渐强后放慢抬棒，最后延音只起一次。"
+      "note": "比对两轮主歌和 B1 的原混音与侧声道，B1 仅 35.821 至 44.883 秒拍三十掌。前奏在 1.122 至 4.247、6.122 至 15.497 秒编排六声和十六声，间奏 83.622 至 90.497 秒十二声。另核六组 Na Na。"
+    },
+    {
+      "id": "sunny",
+      "url": "https://note.com/sunny__32_/n/nbdcb3b21d64f",
+      "note": "5th 观众手记在术语说明中以本曲 B 段举例，提示按相同间隔拍手。"
+    },
+    {
+      "id": "hibi",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "按个人整理定位第一轮主歌和预副歌的拍手候选句，只采用原混音里能独立跟出的预副歌前半。"
     }
   ]
 }

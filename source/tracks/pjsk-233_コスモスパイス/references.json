@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-233",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2688710017",
   "lyrics": "https://music.163.com/api/song/lyric?id=2688710017&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-233_コスモスパイス.m4a",
-      "note": "听第六感的起拍，分开チーズ与ピース，末次开眼留给齐声。"
+      "note": "核对两轮星期唱词、接声、过门的「アツマレ」和末段长句。星期段鼓组逐拍行进，后半旋律拉开时恢复前挥，过门仍有人声和接词，不加里跳。"
     }
   ]
 }

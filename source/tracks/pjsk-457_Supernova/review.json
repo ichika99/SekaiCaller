@@ -156,6 +156,84 @@
       },
       "basis": "延续本段挥法，按相邻拍距补齐长句，保留原来的起音与收势。",
       "refs": []
+    },
+    {
+      "at": 21.149,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流",
+        "hits": null
+      },
+      "basis": "预副歌起句抽去饱满的低鼓，拉开的旋律适合缓抬，下一句伴奏逐层回来再前挥。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 38.292,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "副歌和紧接的合唱都有持续四拍低鼓，换长音时贝斯仍在逐拍推进。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 47.435,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "副歌和紧接的合唱都有持续四拍低鼓，换长音时贝斯仍在逐拍推进。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 116.007,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "副歌和紧接的合唱都有持续四拍低鼓，换长音时贝斯仍在逐拍推进。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 125.149,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "副歌和紧接的合唱都有持续四拍低鼓，换长音时贝斯仍在逐拍推进。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 134.292,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "副歌和紧接的合唱都有持续四拍低鼓，换长音时贝斯仍在逐拍推进。",
+      "refs": [
+        "audio"
+      ]
     }
   ]
 }

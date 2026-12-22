@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-172",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2122286002",
   "lyrics": "https://music.163.com/api/song/lyric?id=2122286002&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-172_Happy Halloween.m4a",
-      "note": "铃声缓抬，复核末轮连唱的标题词，最后一句后跟八音盒放下。"
+      "note": "对比开头八音盒、第一记低鼓、两轮 Happy Halloween 齐唱和尾声。前奏等鼓组稳定再起，主歌保留隔拍前挥，副歌和重复尾句跟逐拍低鼓。"
     },
     {
       "id": "cast",

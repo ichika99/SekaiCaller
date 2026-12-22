@@ -33,6 +33,84 @@
       "refs": [
         "audio"
       ]
+    },
+    {
+      "at": 15.638,
+      "kind": "tap",
+      "basis": "三次吉他主题下的低鼓每拍都在推进，短音与强拍交替，逐拍挥至主旋律退出。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 122.305,
+      "kind": "tap",
+      "basis": "三次吉他主题下的低鼓每拍都在推进，短音与强拍交替，逐拍挥至主旋律退出。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 168.019,
+      "kind": "tap",
+      "basis": "三次吉他主题下的低鼓每拍都在推进，短音与强拍交替，逐拍挥至主旋律退出。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 61.352,
+      "kind": "tap",
+      "basis": "副歌低鼓恢复完整的逐拍律动，能持续到下个段落。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 107.067,
+      "kind": "tap",
+      "basis": "副歌低鼓恢复完整的逐拍律动，能持续到下个段落。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
+    },
+    {
+      "at": 152.781,
+      "kind": "tap",
+      "basis": "副歌低鼓恢复完整的逐拍律动，能持续到下个段落。",
+      "refs": [
+        "audio"
+      ],
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      }
     }
   ]
 }

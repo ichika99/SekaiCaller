@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-679",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=3371407137",
   "lyrics": "https://music.163.com/api/song/lyric?id=3371407137&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-679_CRASH THE PARTY.m4a",
-      "note": "核对三次双语接唱、Party people 与收尾短句，前奏仅按铺底声抬棒。"
+      "note": "逐轮核对三次双语接唱与 AYA。间奏先让过人声拖尾，按录音反拍编排 168.530–172.233 秒六声里跳。Put your hands 起跟逐拍鼓点，留出 Party people 的起声。"
     }
   ]
 }

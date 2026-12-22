@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-141",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=1914690498",
   "lyrics": "https://music.163.com/api/song/lyric?id=1914690498&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-141_群青讃歌.m4a",
-      "note": "吉他引子随乐句缓抬，核对两组呼应和尾奏最后的乐队重音。"
+      "note": "对照三次吉他主题，前奏稳定后起跳，间奏先等唱尾，尾奏较短并留出末尾齐击。副歌每拍均有鼓组支撑，两轮「走れ」的跟唱不改变手部速度。"
     },
     {
       "id": "cast",

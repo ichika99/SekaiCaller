@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-476",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=2702706958",
   "lyrics": "https://music.163.com/api/song/lyric?id=2702706958&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-476_Shadow Shadow.m4a",
-      "note": "跳过录入的掌声，核对第一记低鼓、间奏回唱和最后无鼓的标题句。"
+      "note": "对照两轮副歌、木质短击后的电子间奏与弱尾声。副歌随低鼓逐拍挥，过门先等鼓组进入，尾声电鼓退去后回到缓抬。"
     }
   ]
 }
