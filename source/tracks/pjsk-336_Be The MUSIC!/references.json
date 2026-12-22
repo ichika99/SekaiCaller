@@ -1,13 +1,13 @@
 {
   "songId": "pjsk-336",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "recording": "https://music.163.com/song?id=2068152904",
   "lyrics": "https://music.163.com/api/song/lyric?id=2068152904&lv=-1",
   "draft": [
     {
       "id": "live",
       "url": "https://note.com/sunny__32_/n/nbdcb3b21d64f",
-      "note": "手记提示两次词头三连、Brand new song 后四声和第二轮 WAO，按作者 VS 版复核。"
+      "note": "手记提示两次词头三连、Brand new song 后四声和第二轮 WAO。另核对前奏与两次间奏的合いの手位置，具体次数按本站录音编排。"
     },
     {
       "id": "words",
@@ -24,7 +24,17 @@
     {
       "id": "audio",
       "url": "assets/pjsk-336_Be The MUSIC!.m4a",
-      "note": "分声核对三处 Brand new song，下方四次ハイ都在拍后半。开场对白只抬棒，桥段跟末尾的イェーイ。"
+      "note": "用最终录音复核开头低鼓、三段器乐的换气与收尾、弱副歌及尾句，另用左右声道差分确认三处 Brand new song 下的四声ハイ都在拍后半。"
+    },
+    {
+      "id": "swing",
+      "url": "https://note.com/connecting_st4r/n/ne6a4170a6a34",
+      "note": "昼场第 11 曲手记提到副歌左右挥时穿插转棒，未给出完整轮次，基础谱保留前挥。"
+    },
+    {
+      "id": "gesture",
+      "url": "https://note.com/prsknjsjmrs/n/n2a5dcbf0bc0f",
+      "note": "核对副歌有舞台引导及弱副歌的响指动作，仅作该场参考，不照搬个人振付。"
     }
   ]
 }

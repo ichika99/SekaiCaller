@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import { calls, time } from '../catalog'
 import { position, seek } from '../player'
+import { isIntervalKind } from '../editor/sheet-rules.mjs'
 import type { Cue } from '../types'
 
 import Icon from './Icon.vue'
@@ -22,7 +23,7 @@ const state = computed(() => {
   const t = position.value
   if (t >= until) return ''
   if (!active.value) return t >= c.at - 0.89 && t < c.at ? 'soon' : ''
-  return c.hits?.some((h) => h <= t && t < h + 0.12) ? 'beat' : 'on'
+  return !isIntervalKind(c.kind) && c.hits?.some((h) => h <= t && t < h + 0.12) ? 'beat' : 'on'
 })
 const syllable = computed(() =>
   (c.kind === 'reply' || c.kind === 'alert') && c.hits

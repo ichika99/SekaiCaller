@@ -3,7 +3,7 @@ import {readFileSync,existsSync,readdirSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {assetStem} from './asset-name.mjs'
 import {renderSpecialNote} from '../src/editor/special-note.mjs'
-import {regularKinds, usesHands} from '../src/editor/sheet-rules.mjs'
+import {cuePoints, isIntervalKind, regularKinds, usesHands} from '../src/editor/sheet-rules.mjs'
 import {cueRanges, cueRuns} from '../src/cueRuns.mjs'
 const local=f=>new URL('../'+f,import.meta.url)
 const read=f=>readFileSync(local(f),'utf8')
@@ -22,14 +22,15 @@ for(const kinds of Object.values(site.callGroups)){
   assert(kinds.length && kinds.every(kind=>Object.hasOwn(settings,kind)), '应援大类包含未知类型或为空')
 }
 assert.deepEqual(Object.keys(settings), Object.keys(base.calls))
-assert.deepEqual(Object.keys(catalog.hitTimeline.kinds).sort(), Object.keys(settings).sort())
+assert.deepEqual(Object.keys(catalog.hitTimeline.kinds).sort(), Object.keys(settings).filter(k=>!isIntervalKind(k)).sort())
 const hitColor = kind => catalog.hitTimeline.kinds[kind].color ?? catalog.hitTimeline.defaultHit.color
-const groups = [['tap','fast','hit','jump'], ['ppph','alert'], ['choreo','wave'], ['special']]
+const groups = [['jump'], ['ppph','alert'], ['choreo','wave'], ['special']]
 for(const group of groups) assert.equal(new Set(group.map(hitColor)).size,1)
 assert.equal(new Set(groups.map(([kind])=>hitColor(kind))).size,groups.length)
 for (const [kind, value] of Object.entries(settings)) {
   assert.equal(value.visible, kind !== 'alert')
-  assert.equal(value.sound, ['alert','sing','reply','special','choreo'].includes(kind) ? null : !['tap','fast','raise','hit'].includes(kind))
+  assert.equal(value.sound, ['jump','ppph','wave','clap'].includes(kind) ? true : null)
+  if (isIntervalKind(kind)) assert(!Object.hasOwn(catalog.cueSfx.voices,kind))
 }
 for(const d of Object.values(dictionaries)){
   for(const k of Object.keys(base))assert(d[k],k+' 缺少界面词条')
@@ -108,7 +109,12 @@ for(const id of available){
         assert(lines.some(l=>l.at===c.line))
         if(i)assert(cues[i-1].end<=c.at,'同轨重叠 '+c.at)
         assert(c.end<=duration)
-        if(!spoken)assert(c.hits?.length)
+        if(isIntervalKind(c.kind)){
+          assert(!Object.hasOwn(c,'hits') && !/ ×\d+$/.test(c.label), id+' 区间手势不应附落点或次数 '+c.at)
+          assert.deepEqual(cuePoints(c),[])
+        }else if(!spoken){
+          assert(c.hits?.length && c.hits[0]===c.at)
+        }
       }
     }
   }

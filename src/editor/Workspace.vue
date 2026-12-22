@@ -6,7 +6,7 @@ import Glyph from './Glyph.vue'
 import Waveform from './Waveform.vue'
 import TrackRecords from './TrackRecords.vue'
 import type { References, Review } from './records'
-import { alertLabel, sheetIssues, usesHands, vocalKinds } from './sheet-rules.mjs'
+import { alertLabel, cuePoints, isIntervalKind, sheetIssues, usesHands, vocalKinds } from './sheet-rules.mjs'
 import { clamp, clock, roundTime, useAudio, type Loop } from './useAudio'
 
 type Row = { id: string; cue: Cue }
@@ -28,13 +28,14 @@ const selectedId = ref(''), target = ref<Target>('whole')
 const duration = computed(() => sheet.value?.duration ?? 0)
 const currentTrack = computed(() => catalog.value?.tracks.find(t => t.id === sheet.value?.id))
 const ordered = computed(() => [...rows.value].sort((a, b) => a.cue.at - b.cue.at))
-const pointList = computed(() => ordered.value.flatMap(({ cue: c }) => (c.hits?.length ? c.hits : [c.at]).map((at, i) => ({
+const pointList = computed(() => ordered.value.flatMap(({ cue: c }) => cuePoints(c).map((at, i) => ({
   at, voice: voices.has(c.kind), accent: c.kind === 'ppph' ? i % 4 === 3 : i === 0 || c.kind === 'jump',
 }))).sort((a, b) => a.at - b.at))
 const loop = ref<Loop>({ a: null, b: null, enabled: false })
 const { position, playing, rate, volume, clicks, audioError, waveError, peaks, seek, play, toggle, toggleClicks, load } = useAudio(duration, loop, pointList)
 const chart = ref<HTMLElement>()
 const selected = computed(() => rows.value.find(r => r.id === selectedId.value))
+const interval = computed(() => !!selected.value && isIntervalKind(selected.value.cue.kind))
 const loading = ref(true), loadError = ref(''), saving = ref(false), note = ref(''), notice = ref(''), saveError = ref(''), pendingTrack = ref('')
 const remoteIssues = shallowRef<Issue[]>([])
 const signature = (list: Row[]) => JSON.stringify(list.map(({ id, cue: c }) => [id, c.kind, c.line, c.label, c.at, c.end, c.hits ?? null]).sort((a, b) => String(a[0]).localeCompare(String(b[0]))))
@@ -259,6 +260,11 @@ function nudge(direction: number, amount = step.value) {
 function setKind(kind: string) {
   const c = selected.value?.cue
   if (!c || c.kind === kind) return
+  target.value = 'whole'
+  if (isIntervalKind(kind)) {
+    patch({ kind, hits: undefined, label: kindName(kind) })
+    return
+  }
   const hand = !voices.has(kind)
   const hits = hand || kind === 'alert' ? [...new Set([c.at, ...(c.hits ?? [])])] : c.hits
   const label = kind === 'alert' ? alertLabel : hand ? countLabel({ ...c, kind, label: kindName(kind) }, hits!) : voices.has(c.kind) ? c.label : ''
@@ -273,7 +279,7 @@ function addCue(voice: boolean) {
   const kind = voice ? 'reply' : 'tap'
   const id = 'added:' + crypto.randomUUID()
   const before = rows.value
-  rows.value = [...before, { id, cue: { kind, at, end, line: line.at, label: voice ? '' : kindName(kind), hits: voice ? undefined : [at] } }]
+  rows.value = [...before, { id, cue: { kind, at, end, line: line.at, label: voice ? '' : kindName(kind) } }]
   choose(id)
   reveal(at)
   record(before)
@@ -288,7 +294,7 @@ function removeCue() {
 const canAddHit = computed(() => {
   const c = selected.value?.cue
   const at = roundTime(position.value)
-  return Boolean(c && at >= c.at && at < c.end && !c.hits?.includes(at))
+  return Boolean(c && !interval.value && at >= c.at && at < c.end && !c.hits?.includes(at))
 })
 function addHit() {
   const c = selected.value?.cue
@@ -487,7 +493,7 @@ onBeforeUnmount(() => {
                   @pointerdown.stop="dragStart($event, selected, part)" @click.stop="choose(selectedId, part)"></button>
               </template>
               <template v-for="row in lane.rows" :key="'points:' + row.id">
-                <template v-for="(at, i) in row.cue.hits ?? [row.cue.at]" :key="i">
+                <template v-for="(at, i) in cuePoints(row.cue)" :key="i">
                   <button v-if="onScreen(at)" class="hit" :class="{ selected: selectedId === row.id, aimed: selectedId === row.id && target === i, accent: row.cue.kind === 'ppph' && i % 4 === 3 }"
                     :title="words.hits + ' ' + (i + 1) + ' · ' + clock(at)" :aria-label="cueDescription(row.cue) + ' · ' + words.hits + ' ' + (i + 1)"
                     :tabindex="selectedId === row.id ? 0 : -1" :style="{ left: pct(at) }"
@@ -538,7 +544,7 @@ onBeforeUnmount(() => {
         </section>
 
         <section class="panel inspector points">
-          <header class="panel-header"><h2>{{ words.hits }}</h2><span v-if="selected?.cue.hits?.length" class="counter">{{ selected.cue.hits.length }}</span></header>
+          <header class="panel-header"><h2>{{ interval ? words.interval : words.hits }}</h2><span v-if="selected?.cue.hits?.length" class="counter">{{ selected.cue.hits.length }}</span></header>
           <template v-if="selected">
             <div class="timing">
               <button :aria-pressed="target === 'whole'" @click="target = 'whole'">{{ words.whole }}</button>
@@ -551,14 +557,14 @@ onBeforeUnmount(() => {
                 <input type="number" step="0.001" :value="sec(hit)" :disabled="saving" :aria-label="words.hits + ' ' + (i + 1)" @focus="target = i" @change="timeInput($event, i)" @keydown.enter="($event.target as HTMLInputElement).blur()" />
               </label>
             </div>
-            <p v-else class="muted">{{ words.noHits }}</p>
+            <p v-else class="muted">{{ interval ? words.intervalHint : words.noHits }}</p>
             <div class="nudge">
               <select v-model.number="step" :aria-label="words.step" :title="words.step"><option v-for="ms in [1, 10, 25, 50, 100]" :key="ms" :value="ms">{{ ms }} ms</option></select>
               <button :disabled="saving" :aria-label="'−' + step + ' ms'" @click="nudge(-1)">−</button>
               <button :disabled="saving" :aria-label="'+' + step + ' ms'" @click="nudge(1)">+</button>
               <button :disabled="saving" @click="moveTo(target, position)">{{ words.usePlayhead }}</button>
             </div>
-            <div class="cue-actions">
+            <div v-if="!interval" class="cue-actions">
               <button :disabled="saving || !canAddHit" :title="canAddHit ? words.addHit : words.hitUnavailable" @click="addHit"><Glyph name="plus" :size="15" />{{ words.addHit }}</button>
               <button v-if="typeof target === 'number' && (target !== 0 || voices.has(selected.cue.kind))" :disabled="saving" @click="removeHit">{{ words.removeHit }}</button>
             </div>

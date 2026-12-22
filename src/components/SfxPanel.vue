@@ -55,14 +55,15 @@ import { mode, vol, sfxOffset, bumpLead, testSfx, audible } from '../useCueSfx'
       </div>
       <div v-for="(item, key) in cueSettings" :key="key" class="cueOption" :data-kind="key">
         <span class="cue" :class="key"><Icon :name="key" :size="16" />{{ calls[key][0] }}</span>
-        <button
-          v-for="field in (['visible', 'sound'] as const)" :key="field"
-          v-show="item[field] !== null" type="button" role="switch"
-          :aria-checked="!!item[field]"
-          :aria-label="calls[key][0] + ' · ' + (field === 'visible' ? L.sfxShow : L.sfxSound)"
-          :class="{ dormant: field === 'sound' && !item.visible }"
-          @click="item[field] = !item[field]"
-        ></button>
+        <template v-for="field in (['visible', 'sound'] as const)" :key="field">
+          <button
+            v-if="item[field] !== null" type="button" role="switch"
+            :aria-checked="!!item[field]"
+            :aria-label="calls[key][0] + ' · ' + (field === 'visible' ? L.sfxShow : L.sfxSound)"
+            :class="{ dormant: field === 'sound' && !item.visible }"
+            @click="item[field] = !item[field]"
+          ></button>
+        </template>
         <span v-if="item.sound === null" class="silent">{{ L.sfxSilent }}</span>
         <button v-else type="button" class="sfxPreview" data-do="testSfx"
           :aria-label="L.sfxTest + ' · ' + calls[key][0]" :disabled="!audible(key)"

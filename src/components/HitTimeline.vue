@@ -54,7 +54,7 @@ const visible = computed(() => {
         ...p,
         on,
         past: p.t < t - cfg.pastFadeSec,
-        transform: translate(p.t) + p.rotation + (on ? ' scale(1.42)' : ''),
+        transform: translate(p.t) + p.rotation + (on ? ' scale(var(--hit-scale, 1.42))' : ''),
       }
     })
 })

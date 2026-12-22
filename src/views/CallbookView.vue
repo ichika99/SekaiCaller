@@ -2,7 +2,7 @@
 import { computed, nextTick, onMounted, onBeforeUnmount, ref, watch } from 'vue'
 import { calls, format, fmtShow, L, loadPref, pref, showInfo, teams, time } from '../catalog'
 import { current, failed, gotoSection, playing, position, section, seek, seekRevision, song } from '../player'
-import { regularKinds, usesHands, vocalKinds } from '../editor/sheet-rules.mjs'
+import { isIntervalKind, regularKinds, usesHands, vocalKinds } from '../editor/sheet-rules.mjs'
 import { cueRanges, cueRuns } from '../cueRuns.mjs'
 import type { Cue, Line, Sheet, Show, Track } from '../types'
 import Icon from '../components/Icon.vue'
@@ -97,7 +97,8 @@ const rows = computed(() => {
 })
 const hand = computed(() => {
   const t = position.value
-  if (playing.value || t > 0) return sheet.cues.find((c) => usesHands(c.kind) && t >= c.at - 0.45 && t < c.end)
+  if (playing.value || t > 0)
+    return sheet.cues.find((c) => usesHands(c.kind) && t >= c.at - (isIntervalKind(c.kind) ? 0 : 0.45) && t < c.end)
 })
 const count = computed(() => {
   if (!hand.value || !counted(hand.value) || !hand.value.label.match(/ ×\d+$/)) return ''

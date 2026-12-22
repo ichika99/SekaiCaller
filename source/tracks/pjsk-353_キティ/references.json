@@ -1,13 +1,13 @@
 {
   "songId": "pjsk-353",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "recording": "https://www.bilibili.com/video/BV1Ph4y1n7WG/",
   "lyrics": "https://music.163.com/api/song/lyric?id=2094458243&lv=-1",
   "draft": [
     {
       "id": "live",
       "url": "https://note.com/sunny__32_/n/nbdcb3b21d64f",
-      "note": "手记与民间谱核对两轮接唱和英语数拍。器乐段按手记选反拍上击，Ooh yeah 只唱第一轮。"
+      "note": "5th 观众手记用于核对接唱、数拍与器乐上击。提到首副歌和末副歌「旋律」处拍手，未写掌数和拍位。"
     },
     {
       "id": "guide",
@@ -29,7 +29,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-353_キティ.m4a",
-      "note": "以 MV 起始吸气对齐首句。对照两次「旋律」附近的切分掌声和四声数拍，手声间预留换势。"
+      "note": "对照两轮副歌和邻句的鼓声。「旋律」附近的切分反复出现，无法确认三掌。核对序唱、两次预副歌进入快挥的时间及尾句缓抬。另核主歌里打和四声数拍，四段器乐里跳依次编排 15、15、14、8 声。"
     }
   ]
 }

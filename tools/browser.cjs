@@ -212,6 +212,10 @@ function visibleMarkers(track) {
     await p.waitForSelector('#sections [data-sec="2"].selected')
     const beforeSeek=await position()
     const timeline=await p.locator('#miniTrack').boundingBox()
+    await p.emulateMedia({reducedMotion:'reduce'})
+    const ticks=await p.locator('.miniTick').evaluateAll(items=>items.map(el=>el.getBoundingClientRect().x))
+    assert(ticks.length>1&&ticks[1]>ticks[0],'减少动态效果时节奏条刻度仍应按时间分开')
+    await p.emulateMedia({reducedMotion:'no-preference'})
     await p.mouse.click(timeline.x+timeline.width*.8,timeline.y+timeline.height/2)
     await p.waitForFunction(t=>document.querySelector('audio').currentTime>t+1,beforeSeek)
     await click('#sfxBtn')
@@ -219,7 +223,11 @@ function visibleMarkers(track) {
     const alert = p.locator('[data-kind=alert]')
     assert.equal(await alert.getByRole('switch').first().getAttribute('aria-checked'),'false')
     assert.equal(await alert.getByRole('switch').count(),1)
-    assert.equal(await p.locator('[data-kind=hit] [role=switch]').last().getAttribute('aria-checked'),'false')
+    for(const kind of ['tap','fast','hit','raise']){
+      const row = p.locator('[data-kind='+kind+']')
+      assert.equal(await row.getByRole('switch').count(),1)
+      assert.equal(await row.locator('.sfxPreview').count(),0)
+    }
     await alert.getByRole('switch').first().click()
     assert.equal(await alert.locator('.sfxPreview').count(),0)
     await click('[data-kind=sing] [role=switch]')

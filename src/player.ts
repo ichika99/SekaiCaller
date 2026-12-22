@@ -1,6 +1,7 @@
 import { computed, ref, shallowRef } from 'vue'
 import { clamp, getData, loadPref, pref, site, songsById } from './catalog'
 import { cueSettings } from './cueSettings'
+import { cuePoints } from './editor/sheet-rules.mjs'
 import type { Song, Track } from './types'
 
 // One media element survives navigation. Its clock drives lyrics, sound and timeline.
@@ -141,7 +142,7 @@ export function toggleKeep() {
 export const hits = computed(() =>
   (sheet.value?.cues ?? [])
     .flatMap((c) =>
-      (c.hits?.length ? c.hits : [c.at]).map((t, i, times) => ({
+      cuePoints(c).map((t, i, times) => ({
         t, kind: c.kind, index: i,
         spacing: Math.min(t - (times[i - 1] ?? -Infinity), (times[i + 1] ?? Infinity) - t),
         span: (times[i + (c.kind === 'ppph' && i % 4 === 0 ? 3 : 1)] ?? c.end) - t,

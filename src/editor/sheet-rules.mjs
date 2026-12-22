@@ -1,10 +1,16 @@
 export const vocalKinds = ['sing', 'reply', 'alert']
 export const regularKinds = ['tap', 'fast', 'hit', 'jump', 'raise']
+const intervalKinds = new Set(['tap', 'fast', 'hit', 'raise'])
+export const isIntervalKind = kind => intervalKinds.has(kind)
+export function cuePoints(cue) {
+  if (isIntervalKind(cue.kind)) return []
+  return cue.hits?.length ? cue.hits : [cue.at]
+}
 export const usesHands = kind => kind !== 'sing' && kind !== 'reply'
 export const alertLabel = 'Hai Se-no Hai-Hai-HaiHaiHaiHai'
 const timestamp = n => Number.isFinite(n) && n === Math.round(n * 1000) / 1000
 
-export function sheetIssues({ sections, cues }, lines, duration, calls, { historical = false } = {}) {
+export function sheetIssues({ sections, cues }, lines, duration, calls, { historical = false, allowLegacyHits = false } = {}) {
   const anchors = new Map(lines.map(l => [l.at, l.text]))
   const issues = []
   if (!sections.length || !sections.every((s, i, a) => s.name?.trim() && anchors.has(s.at) && (!i || a[i - 1].at < s.at))) issues.push({ message: '段落的歌词锚点或顺序无效' })
@@ -41,8 +47,12 @@ export function sheetIssues({ sections, cues }, lines, duration, calls, { histor
       continue
     }
     if (!voice) {
-      if (!hits.length || hits[0] !== c.at) fail('手部动作的第一个落点必须等于起点')
       const count = label.match(/ ×(\d+)$/)
+      if (isIntervalKind(c.kind) && !(allowLegacyHits && hits.length)) {
+        if (c.hits != null || count) fail('该动作只标起点和收尾，不写落点或次数')
+        continue
+      }
+      if (!hits.length || hits[0] !== c.at) fail('手部动作的第一个落点必须等于起点')
       if (c.kind === 'ppph' && !(count && +count[1] * 4 === hits.length)) fail('PPPH 每轮要有三掌和一次上击，标记末尾写「 ×轮数」')
       if (c.kind !== 'ppph' && count && +count[1] !== hits.length) fail('标记上的次数与落点数量不符')
     }

@@ -164,7 +164,7 @@ function play(k: string, index: number, when: number, span: number) {
     return
   }
   if (k === 'jump') return chant(c, 'hai', baseT, span)
-  for (const l of cfg.voices[k === 'fast' ? 'tap' : k] ?? []) {
+  for (const l of cfg.voices[k] ?? []) {
     const t = baseT + (l.delay || 0), g = vol.value * l.gain
     if (l.type === 'noise') hitNoise(c, t, l.freq ?? 1600, l.q ?? 1, l.dur, g)
     else {
@@ -186,9 +186,6 @@ export async function testSfx(kind: string) {
     ppph: [0, 0.8, 1, 1.2],
     clap: [0, 0.14, 0.56],
     wave: [0, 0.44],
-    fast: [0, 0.24, 0.48],
-    tap: [0, 0.48],
-    hit: [0, 0.56],
   }
   const times = demo[kind] ?? [0]
   times.forEach((t, i) => {

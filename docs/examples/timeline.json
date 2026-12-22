@@ -40,7 +40,7 @@
     {
       "id": "a3", "kind": "ura_hit", "lane": "hands", "lineId": "l4",
       "startMs": 66500, "endMs": 68000, "previewMs": 65500,
-      "hitsMs": [66500, 67500], "layer": "base", "evidenceIds": ["e1"]
+      "layer": "base", "evidenceIds": ["e1"]
     }
   ],
   "evidence": [

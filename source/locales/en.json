@@ -206,7 +206,18 @@
   "bilibili": "Bilibili",
   "bilibiliCredit": "Fan reupload",
   "actions": "Motion and voice",
-  "actionIntro": "These are practice suggestions for our call sheets. The examples use four beats. Timing varies by song. At the show, follow the performers and join in if you like.",
+  "actionIntro": "Follow the music for forward swings, fast swings, Ura hits and rises. The sheet shows when to start, stop or switch. Ura lifts have a marker for each Hai. The examples share one bar of 4/4. At the show, follow the performers and venue rules.",
+  "beatDemo": "Four-beat practice",
+  "beatDemoHint": "Follow one row as the beats light up. The pattern repeats every four beats.",
+  "demo.forward": "Out",
+  "demo.back": "Back",
+  "demo.quick": "Flick",
+  "demo.strike": "Hit",
+  "demo.lift": "↑ Hai",
+  "demo.low": "Low",
+  "demo.rise": "Lift",
+  "demo.high": "High",
+  "demo.lower": "Lower",
   "rules": "At the venue",
   "rulesIntro": "These tips draw on past COLORFUL LIVE notices. Check the rules for your date and ticket type before you go, and follow staff instructions at the venue.",
   "seatsTitle": "Check your seating area",
@@ -228,23 +239,23 @@
     ],
     "jump": [
       "Ura lift",
-      "In fast intros, breaks and outros, follow the backbeat as for the Ura hit. Strike upward and call Hai once on each lift. You can keep both feet planted. Skip the call at quiet shows."
+      "Try this in fast intros, breaks and outros with a strong pulse. Lift on the backbeat and call Hai once per diamond. You can keep both feet planted. Skip the call at quiet shows."
     ],
     "tap": [
       "Forward swing",
-      "Relax your elbow and swing forward from the wrist. Let the tip reach the front on the beat, then draw it back. Try one swing per beat, or every other beat in a fast song."
+      "With a steady pulse, relax your elbow and swing forward from the wrist. Try moving out on 1 and 3 and back on 2 and 4. Adapt the spacing to the phrase."
     ],
     "fast": [
       "Fast swing",
-      "Keep your elbow close and shorten each stroke. For two swings per beat, count “one and two and” and flick forward on each syllable. Leave room to draw back between strokes."
+      "When the drums drive every beat, keep your elbow close and give a small flick on each beat. Keep your previous pace through a brief drum fill or a flurry of lyrics."
     ],
     "raise": [
       "Rise",
-      "Start low and lift your stick gradually through a sustained note or phrase. Make one smooth lift for the whole note. Lower it gently at the end so you can start the next lift from low down."
+      "As the backing thins, start low and raise your stick in one smooth motion through the phrase. Lower it gently at the end. The example takes four beats. Longer phrases can take more."
     ],
     "ppph": [
       "PPPH",
-      "One round goes “clap, clap-clap, Hai.” Hold a soft Wu as you clap on beat 1, beat 3 and halfway between 3 and 4. On 4, thrust your empty hand up and call Hai. PPPH ×4 means four rounds."
+      "One round goes “clap, clap-clap, Hai.” Hold a soft Wu and clap on the three dots. The quick pair can start halfway through beat 2 or on beat 3. On the diamond at beat 4, raise your empty hand and call Hai. PPPH ×4 means four rounds."
     ],
     "alert": [
       "Lead-in",

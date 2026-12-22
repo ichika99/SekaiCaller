@@ -370,6 +370,19 @@ html{scrollbar-gutter:stable}
 .videos small{display:block;font-weight:500;font-size:12px;color:inherit}
 .guide .subTitle{margin:28px 0 6px}
 .guideIntro{margin-bottom:14px}
+.beatDemo{display:grid;grid-template-columns:1fr 2fr;align-items:center;gap:24px;padding:14px 24px;margin-bottom:14px}
+.beatDemo p{margin:6px 0 14px}
+.beatDemo .plain{color:var(--teal);background:var(--active);padding:8px 16px}
+.beatDemo .plain:hover{box-shadow:inset 0 0 0 1px currentColor}
+.beatDemo table{border-collapse:separate;border-spacing:4px 2px;font-size:13px;text-align:center;font-variant-numeric:tabular-nums}
+.beatDemo th,.beatDemo td{border:0;border-radius:6px;padding:4px 0;font-size:inherit}
+.beatDemo th:first-child{width:96px;text-align:left;background:none}
+.beatDemo:lang(en) th:first-child{width:116px}
+.beatDemo th svg{margin-right:6px;color:var(--blue)}
+.beatDemo td{background:var(--soft);font-weight:600}
+.beatDemo .rest{color:var(--muted);font-weight:400}
+.beatDemo td.active{background:var(--lav);color:var(--blue);font-weight:700}
+.beatDemo th[aria-current]{background:var(--blue);color:var(--page)}
 .glossary,.rules{display:grid;grid-template-columns:1fr 1fr;column-gap:36px;padding:4px 24px}
 .glossary article{display:grid;align-items:start;grid-template-columns:92px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
 .glossary article:last-child{grid-column:1/-1;border:0}
@@ -508,7 +521,11 @@ html{scrollbar-gutter:stable}
  .songView{padding:4px 0;gap:4px}.sheetbar{min-height:38px}
  #sections button{height:28px}.transport .play{width:36px;height:36px}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important;transform:none!important}}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{transition:none!important}
+ .cue[data-state=beat],.timing .cue[data-state=beat] svg{transform:none}
+ .miniHit{--hit-scale:1}
+}
 @media(max-width:1050px){
  .glossary{column-gap:23px}.glossary article{grid-template-columns:80px 1fr;gap:10px}
 }
@@ -528,6 +545,12 @@ html{scrollbar-gutter:stable}
  #volume{width:128px;height:34px}
  .programHead h1{font-size:18px}
  .lesson{display:grid;gap:14px;padding:17px}
+ .beatDemo{grid-template-columns:1fr;gap:8px;padding:14px}
+ .beatDemo>div{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px}
+ .beatDemo p{grid-column:1/-1;grid-row:2;margin:4px 0 0}
+ .beatDemo table{border-spacing:2px;font-size:12px}
+ .beatDemo th:first-child{width:80px}
+ .beatDemo th svg{margin-right:3px}
  .glossary,.rules{grid-template-columns:1fr;padding-inline:17px}
  .glossary article{grid-template-columns:87px 1fr;gap:14px;padding:14px 0}
  .guide .subTitle{margin:23px 0 5px}
@@ -566,6 +589,8 @@ html{scrollbar-gutter:stable}
  .sheetbar{gap:6px}
 }
 @media(max-width:385px){
+ .beatDemo:lang(en) th:first-child{width:91px}
+ .beatDemo:lang(en) th svg{display:none}
  nav a{font-size:12.5px}
  .tools .icon,.language{width:27px}
  .bar{gap:4px}

@@ -4,11 +4,11 @@
     "volume": 0.9,
     "offsetMs": 0,
     "cues": {
-      "hit": { "visible": true, "sound": false },
+      "hit": { "visible": true, "sound": null },
       "jump": { "visible": true, "sound": true },
-      "tap": { "visible": true, "sound": false },
-      "fast": { "visible": true, "sound": false },
-      "raise": { "visible": true, "sound": false },
+      "tap": { "visible": true, "sound": null },
+      "fast": { "visible": true, "sound": null },
+      "raise": { "visible": true, "sound": null },
       "ppph": { "visible": true, "sound": true },
       "alert": { "visible": false, "sound": null },
       "sing": { "visible": true, "sound": null },
@@ -31,23 +31,11 @@
     "release": 0.08
   },
   "voices": {
-    "hit": [
-      { "type": "tone", "wave": "sine", "f1": 710, "f2": 305, "dur": 0.094, "gain": 0.66 },
-      { "type": "tone", "wave": "sine", "f1": 1870, "f2": 1210, "dur": 0.038, "gain": 0.32, "delay": 0.008 }
-    ],
-    "tap": [
-      { "type": "tone", "wave": "sine", "f1": 940, "f2": 510, "dur": 0.062, "gain": 0.31 },
-      { "type": "tone", "wave": "sine", "f1": 2200, "f2": 1650, "dur": 0.033, "gain": 0.1 }
-    ],
     "clap": [
       { "type": "noise", "freq": 1600, "q": 0.8, "dur": 0.075, "gain": 1.4 },
       { "type": "noise", "delay": 0.012, "freq": 2400, "q": 1, "dur": 0.085, "gain": 1.1 },
       { "type": "noise", "delay": 0.021, "freq": 1250, "q": 0.6, "dur": 0.175, "gain": 0.56 },
       { "type": "tone", "wave": "triangle", "f1": 1100, "f2": 420, "dur": 0.03, "gain": 0.5 }
-    ],
-    "raise": [
-      { "type": "tone", "wave": "sine", "f1": 395, "f2": 790, "dur": 0.78, "gain": 0.14, "attack": 0.15 },
-      { "type": "tone", "wave": "sine", "f1": 590, "f2": 1180, "dur": 0.7, "gain": 0.065, "attack": 0.18 }
     ],
     "wave": [
       { "type": "tone", "wave": "sine", "f1": 640, "f2": 380, "dur": 0.29, "gain": 0.18, "attack": 0.04 },

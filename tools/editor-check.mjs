@@ -8,7 +8,7 @@ import { join } from 'node:path'
 import { test } from 'node:test'
 import { pathToFileURL } from 'node:url'
 import { editorApi } from './editor.mjs'
-import { sheetIssues, alertLabel, regularKinds } from '../src/editor/sheet-rules.mjs'
+import { sheetIssues, alertLabel, cuePoints, isIntervalKind, regularKinds } from '../src/editor/sheet-rules.mjs'
 import { cueRanges, cueRuns } from '../src/cueRuns.mjs'
 import { compileTrack } from './sheets.mjs'
 import { renderSpecialNote } from '../src/editor/special-note.mjs'
@@ -21,7 +21,9 @@ test('特别说明渲染 Markdown，只允许 HTTP(S) 链接，禁用原始 HTML
   assert.equal(renderSpecialNote('  \n'), '')
 })
 
-test('手工保存沿用冻结锚点和原引用，新增事件可编译，冲突不覆盖文件', async t => {
+const { calls } = JSON.parse(readFileSync(new URL('../source/locales/zh-CN.json', import.meta.url)))
+
+async function editorFixture(t, cues, review) {
   const folder = mkdtempSync(join(tmpdir(), 'sekaicaller-editor-'))
   const root = pathToFileURL(folder + '/')
   const dirs = ['source', 'source/locales', 'source/tracks', 'source/tracks/pjsk-1_Fixture']
@@ -39,29 +41,19 @@ test('手工保存沿用冻结锚点和原引用，新增事件可编译，冲�
     return file
   }
   const track = { id: 'pjsk-1', file: 'pjsk-1_Fixture.m4a', duration: 12 }
-  const calls = { wave: ['雨刷', '测试'], reply: ['回应', '测试'] }
   write('source/site.json', { defaultTrack: track.id, defaultLocale: 'zh-CN', tracks: [track] })
   write('source/catalog.json', { songs: [{ id: track.id, title: 'Fixture' }] })
   write('source/locales/zh-CN.json', { calls })
   const dir = dirs.at(-1) + '/'
-  const raw = JSON.stringify({
-    sections: [{ at: 0, name: '起段' }],
-    cues: [
-      { kind: 'wave', label: '雨刷 ×2', line: 0, at: 1, end: 3, hits: [1, 2] },
-      { kind: 'reply', label: 'ハイ', line: 4, at: 4, end: 4.5 },
-    ],
-  }) + '\n'
+  const raw = JSON.stringify({ sections: [{ at: 0, name: '起段' }], cues }) + '\n'
   const blindFile = write(dir + 'blind.json', raw)
-  write(dir + 'lyrics.lrc', '[00:00.000] First\n[00:04.000] Second\n')
+  write(dir + 'lyrics.lrc', '[00:00.000] First\n[00:04.000] Second\n[00:08.000] Third\n')
   write(dir + 'references.json', {
     songId: track.id, date: '2026-01-01', lyrics: 'fixture', recording: 'fixture',
     draft: [], check: [{ id: 'known', url: 'https://example.com/', note: 'fixture' }],
   })
   const draftSha256 = createHash('sha256').update(raw).digest('hex')
-  const reviewFile = write(dir + 'review.json', {
-    sections: [{ at: 0, name: '序唱' }, { at: 4, name: '主歌 A1' }],
-    draftSha256, changes: [{ at: 1, kind: 'wave', hits: [1, 2.1], basis: '原复核依据', refs: ['known'] }],
-  })
+  const reviewFile = write(dir + 'review.json', { draftSha256, ...review })
 
   let handler
   editorApi(root).configureServer({ middlewares: { use(fn) { handler = fn } } })
@@ -70,16 +62,27 @@ test('手工保存沿用冻结锚点和原引用，新增事件可编译，冲�
   server.listen(0, '127.0.0.1')
   await once(server, 'listening')
   const url = 'http://127.0.0.1:' + server.address().port + '/__editor/tracks/' + track.id
+  const put = (revision, rows, specialNote) => fetch(url, {
+    method: 'PUT', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ revision, rows, note: '对准鼓声', specialNote }),
+  })
+  return { root, track, raw, blindFile, draftSha256, reviewFile, url, put }
+}
+
+test('手工保存沿用冻结锚点和原引用，新增事件可编译，冲突不覆盖文件', async t => {
+  const { root, track, raw, blindFile, draftSha256, reviewFile, url, put } = await editorFixture(t, [
+    { kind: 'wave', label: '雨刷 ×2', line: 0, at: 1, end: 3, hits: [1, 2] },
+    { kind: 'reply', label: 'ハイ', line: 4, at: 4, end: 4.5 },
+  ], {
+    sections: [{ at: 0, name: '序唱' }, { at: 4, name: '主歌 A1' }],
+    changes: [{ at: 1, kind: 'wave', hits: [1, 2.1], basis: '原复核依据', refs: ['known'] }],
+  })
   const initial = await (await fetch(url)).json()
   assert.equal(initial.references.check[0].id, 'known')
   assert.equal(initial.review.changes[0].basis, '原复核依据')
   assert.deepEqual(initial.sections.map(s => s.name), ['序唱', '主歌 A1'])
   const moved = { id: initial.rows[0].id, cue: { ...initial.rows[0].cue, at: 1.01, end: 3.01, hits: [1.01, 2.11] } }
   const addition = { id: 'added:' + randomUUID(), cue: { kind: 'reply', label: 'ハイ', line: 0, at: 2.11, end: 2.4 } }
-  const put = (revision, rows, specialNote) => fetch(url, {
-    method: 'PUT', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ revision, rows, note: '对准鼓声', specialNote }),
-  })
   const response = await put(initial.revision, [moved, addition])
   const { revision, error, review: returned } = await response.json()
   assert.equal(response.status, 200, error)
@@ -127,6 +130,62 @@ test('手工保存沿用冻结锚点和原引用，新增事件可编译，冲�
   assert.equal(noteOnly.specialNoteHtml, published.specialNoteHtml)
 })
 
+test('调谱和发布只显示区间，旧稿改里跳仍继承落点，移动区间只修订选中行', async t => {
+  const refs = ['known']
+  const { root, track, raw, blindFile, url, put } = await editorFixture(t, [
+    { kind: 'hit', label: '里打 ×2', line: 0, at: 1, end: 3, hits: [1, 2] },
+    { kind: 'tap', label: '前挥 ×2', line: 4, at: 4, end: 6, hits: [4, 5] },
+    { kind: 'raise', label: '上升气流', line: 8, at: 8, end: 10 },
+  ], {
+    changes: [
+      { at: 1, kind: 'hit', set: { kind: 'jump', label: '里跳 ×2' }, basis: '核过两声', refs },
+      { at: 4, kind: 'tap', set: { end: 6.1 }, basis: '核过收势', refs },
+    ],
+    additions: [{ id: randomUUID(), basis: '补前挥', refs,
+      cue: { kind: 'tap', label: '前挥 ×2', line: 4, at: 6.5, end: 7.9, hits: [6.5, 7.5] } }],
+  })
+  const open = async () => (await fetch(url)).json()
+  const compile = () => compileTrack(track, 'pjsk-1_Fixture', calls, root)
+  const initial = await open()
+  const { draft, reviewed } = compile()
+  assert.deepEqual(draft.cues[0], { kind: 'hit', label: '里打', line: 0, at: 1, end: 3 })
+  assert.deepEqual(reviewed.cues[0], { kind: 'jump', label: '里跳 ×2', line: 0, at: 1, end: 3, hits: [1, 2] })
+  assert.deepEqual(reviewed.cues[1], { kind: 'tap', label: '前挥', line: 4, at: 4, end: 6.1 })
+  assert.deepEqual(initial.rows.map(r => r.cue), reviewed.cues)
+  assert.deepEqual(initial.rows.flatMap(r => cuePoints(r.cue)), [1, 2])
+  assert.equal((await (await put(initial.revision, initial.rows)).json()).revision, initial.revision)
+
+  const rows = structuredClone(initial.rows)
+  rows[1].cue.at = 4.2
+  rows.push({ id: 'added:' + randomUUID(), cue: { kind: 'raise', label: '上升气流', line: 8, at: 10, end: 11 } })
+  assert.equal((await put(initial.revision, rows)).status, 200)
+  const reopened = await open()
+  assert.deepEqual(reopened.rows, rows)
+  assert.deepEqual(reopened.review.changes[0], initial.review.changes[0])
+  assert.deepEqual(reopened.review.changes[1].set, { at: 4.2, end: 6.1, label: '前挥', hits: null })
+  assert.deepEqual(reopened.review.changes[1].refs, refs)
+  assert.deepEqual(reopened.review.additions[0], initial.review.additions[0])
+  assert.deepEqual(compile().reviewed.cues, rows.map(r => r.cue))
+  assert.equal(readFileSync(blindFile, 'utf8'), raw)
+})
+
+test('四种无声基础手势不产生提示点，里跳必须逐击，单声回应保留起点', () => {
+  const issues = cue => sheetIssues({ sections: [{ at: 0, name: 'A' }], cues: [cue] }, [{ at: 0, text: '♪' }], 4, calls)
+  const timing = { line: 0, at: 1, end: 3 }
+  for (const kind of ['hit', 'tap', 'fast', 'raise']) {
+    const cue = { ...timing, kind, label: calls[kind][0] }
+    assert.deepEqual(issues(cue), [])
+    assert.deepEqual(cuePoints(cue), [])
+    assert.deepEqual(cuePoints({ ...cue, hits: [1, 2] }), [])
+    assert(issues({ ...cue, hits: [1] }).length)
+    assert(issues({ ...cue, label: cue.label + ' ×2' }).length)
+  }
+  const jump = { ...timing, kind: 'jump', label: '里跳 ×2' }
+  for (const hits of [undefined, [], [1], [1.1, 2], [1, 3]]) assert(issues({ ...jump, hits }).length)
+  assert.deepEqual(issues({ ...jump, hits: [1, 2] }), [])
+  assert.deepEqual(cuePoints({ ...timing, kind: 'reply', label: 'Yeah' }), [1])
+})
+
 test('完整警报含起喊、Se-no 和两长四短，逐声标八个落点', () => {
   const issues = (label, hits) => sheetIssues({
     sections: [{ at: 0, name: 'B' }],
@@ -140,16 +199,16 @@ test('完整警报含起喊、Se-no 和两长四短，逐声标八个落点', ()
 })
 
 test('同句常规动作互斥，警报同时占用手声两轨，跟唱和回应可以配手势', () => {
-  const { calls } = JSON.parse(readFileSync(new URL('../source/locales/zh-CN.json', import.meta.url)))
   const lines = [{ at: 0, text: '歌' }, { at: 1, text: '♪' }]
   const issues = (...cues) => sheetIssues({ sections: [{ at: 0, name: 'A' }], cues }, lines, 8, calls)
   const alert = { kind: 'alert', line: 0, at: 1, end: 6, label: alertLabel, hits: [1, 1.5, 2, 3, 4, 4.5, 5, 5.5] }
   for (const kind of regularKinds) {
-    const move = { kind, line: 0, at: 0, end: 1, label: calls[kind][0], hits: [0] }
+    const move = { kind, line: 0, at: 0, end: 1, label: calls[kind][0], hits: isIntervalKind(kind) ? undefined : [0] }
     for (const other of [...regularKinds, 'ppph', 'wave', 'clap', 'choreo', 'special', 'alert']) {
       if (other === kind) continue
       const next = other === 'alert' ? alert : { kind: other, line: 0, at: 1, end: 6,
-        label: calls[other][0] + ' ×1', hits: other === 'ppph' ? [1, 3, 3.5, 4] : [1] }
+        label: calls[other][0] + (isIntervalKind(other) ? '' : ' ×1'),
+        hits: isIntervalKind(other) ? undefined : other === 'ppph' ? [1, 3, 3.5, 4] : [1] }
       assert.match(issues(move, next)[0].message, /同一句/)
       assert.deepEqual(issues(move, { ...next, line: 1 }), [])
     }
@@ -161,6 +220,20 @@ test('同句常规动作互斥，警报同时占用手声两轨，跟唱和回�
       assert.match(issues(call, alert)[0].message, /重叠/)
     }
   }
+})
+
+test('无落点区间合并延续行，短尾不占下一句，穿插回应和换手保留各自提示', () => {
+  const lines = [0, 2, 4, 6, 8].map(at => ({ at, text: '歌' }))
+  const runs = cueRuns([
+    { kind: 'tap', line: 0, at: 0.1, end: 2, label: '前挥' },
+    { kind: 'reply', line: 0, at: 1, end: 1.3, label: 'Y' },
+    { kind: 'tap', line: 2, at: 2, end: 4.1, label: '前挥' },
+    { kind: 'tap', line: 6, at: 6, end: 8.2, label: '前挥' },
+    { kind: 'jump', line: 8, at: 8.2, end: 10, label: '里跳', hits: [8.2, 9.2] },
+  ])
+  assert.deepEqual(runs.flatMap(cuePoints), [1, 8.2, 9.2])
+  assert.deepEqual(cueRanges(runs, lines, [{ at: 0 }]).map(r => [r.first, r.last, r.showLabel]),
+    [[0, 1, true], [0, 0, true], [3, 3, false], [4, 4, true]])
 })
 
 test('同句变速只标一次，换手截断延续线，跟唱和回应的高亮止于下一行', () => {

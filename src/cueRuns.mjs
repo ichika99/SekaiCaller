@@ -9,7 +9,7 @@ function continues(previous, cue) {
   if (['choreo', 'special'].includes(cue.kind) && previous.label !== cue.label) return false
   if (cue.at - previous.end <= 0.12) return true
   const hits = previous.hits
-  if (hits.length < 2 || cue.hits.length < 2) return false
+  if (!hits || !cue.hits || hits.length < 2 || cue.hits.length < 2) return false
   const step = cue.at - hits.at(-1)
   return Math.abs(step - (hits.at(-1) - hits.at(-2))) <= 0.08 &&
     Math.abs(step - (cue.hits[1] - cue.at)) <= 0.08
@@ -23,10 +23,11 @@ export function cueRuns(cues) {
       runs.push(cue)
     } else if (continues(hand, cue)) {
       hand.end = cue.end
-      hand.hits.push(...cue.hits)
+      if (cue.hits) (hand.hits ??= []).push(...cue.hits)
       hand.label = hand.label.replace(/ ×\d+$/, '')
     } else {
-      hand = { ...cue, hits: [...cue.hits] }
+      hand = { ...cue }
+      if (cue.hits) hand.hits = [...cue.hits]
       runs.push(hand)
     }
   }
@@ -47,7 +48,7 @@ export function cueRanges(runs, lines, sections) {
     if (usesHands(c.kind)) {
       while (last + 1 < nextHand) {
         const at = lines[last + 1].at
-        if (at >= c.end || (c.end - at < 0.32 && c.hits.at(-1) < at)) break
+        if (at >= c.end || (c.end - at < 0.32 && (c.hits?.at(-1) ?? c.at) < at)) break
         last++
       }
       nextHand = first

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-57",
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "recording": "https://music.163.com/song?id=1854236014",
   "lyrics": "https://lrclib.net/api/get/24170478",
   "draft": [
@@ -29,7 +29,7 @@
     {
       "id": "signal",
       "url": "assets/pjsk-57_アイドル新鋭隊.m4a",
-      "note": "按侧声道核对四轮 More More Jump、点名词尾重音、过门和预副歌的ハイ及ウー，提取里跳、警报和 PPPH 的提示人声。"
+      "note": "用最终录音和左右声道差分逐轮核对四处 PPPH，按 1、2&、3 拍的击声编排三掌，第 4 拍上击。另核两组六声里跳、点名回应、桥段里打及末句收势。里跳、警报和 PPPH 的提示人声取自此录音。"
     }
   ]
 }

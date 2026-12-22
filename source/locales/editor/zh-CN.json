@@ -1,7 +1,7 @@
 {
   "workspace": "本地工作台",
   "title": "Call 调谱台",
-  "intro": "边听原曲，边对准每一个 Call 点。",
+  "intro": "跟着原曲调整起止、换势和每声 Call 的落点。",
   "loading": "正在打开谱面…",
   "loadFailed": "无法打开调谱台",
   "retry": "重试",
@@ -43,6 +43,8 @@
   "end": "收尾",
   "whole": "整段",
   "hits": "落点",
+  "interval": "动作区间",
+  "intervalHint": "只调起手和收势，跟着音乐挥棒，不设逐拍提示。",
   "noHits": "随起点触发，未单独标落点。",
   "usePlayhead": "对齐播放头",
   "addHit": "在播放头加点",

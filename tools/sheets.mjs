@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
-import { sheetIssues } from '../src/editor/sheet-rules.mjs'
+import { isIntervalKind, sheetIssues } from '../src/editor/sheet-rules.mjs'
 import { renderSpecialNote } from '../src/editor/special-note.mjs'
 
 export const revisionOf = (...parts) => createHash('sha256').update(JSON.stringify(parts)).digest('hex')
@@ -10,6 +10,16 @@ const additionsId = /^[a-f0-9-]{36}$/
 export const publicCue = ({ line, kind, label, at, end, hits }) => ({
   line, kind, label, at, end, ...(hits == null ? {} : { hits }),
 })
+
+// 旧谱换型可能继承原落点，例如里打改为里跳。先合并修订，再为练习和调谱去掉区间动作的落点。
+export function practiceCue(cue) {
+  const result = publicCue(cue)
+  if (isIntervalKind(result.kind)) {
+    delete result.hits
+    result.label = result.label.replace(/ ×\d+$/, '')
+  }
+  return result
+}
 
 export function readTrackSheet({ id, duration, sha256 }, stem, root = new URL('../', import.meta.url)) {
   const dir = new URL('source/tracks/' + encodeURIComponent(stem) + '/', root)
@@ -77,9 +87,9 @@ export function compileTrack(track, stem, calls, root) {
   const { draft, review, lines, refs } = readTrackSheet(track, stem, root)
   const { rows } = resolveReview(draft, review, refs)
   const sheet = ({ sections, cues }, historical = false) => {
-    const first = sheetIssues({ sections, cues }, lines, duration, calls, { historical })[0]
+    const first = sheetIssues({ sections, cues }, lines, duration, calls, { historical, allowLegacyHits: true })[0]
     assert(!first, first && id + ' ' + (cues[first.index]?.at ?? '') + '：' + first.message)
-    return { sections: sections.map(({ at, name }) => ({ at, name })), cues: cues.map(publicCue) }
+    return { sections: sections.map(({ at, name }) => ({ at, name })), cues: cues.map(practiceCue) }
   }
   const hasReview = review.sections != null || review.changes.length > 0 || (review.additions?.length ?? 0) > 0
   const specialNoteHtml = renderSpecialNote(review.specialNote ?? '')

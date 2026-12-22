@@ -3,7 +3,7 @@ import { readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs'
 import { randomUUID } from 'node:crypto'
 import { isDeepStrictEqual } from 'node:util'
 import { assetStem } from './asset-name.mjs'
-import { publicCue, readTrackSheet, resolveReview } from './sheets.mjs'
+import { practiceCue, publicCue, readTrackSheet, resolveReview } from './sheets.mjs'
 import { sheetIssues } from '../src/editor/sheet-rules.mjs'
 
 const route = /^\/__editor\/tracks(?:\/(pjsk-\d+)(?:\/(audio|cover))?)?$/
@@ -59,7 +59,8 @@ function checkRows(rows, draft) {
 function revised(data, rows, note) {
   const { draft, review, refs } = data
   const { edits, rows: previousRows } = resolveReview(draft, review, refs)
-  const previous = new Map(previousRows.map(r => [r.id, r.cue]))
+  // 按调谱台实际显示的内容比较，避免保存时改写其他行和旧的补加记录。
+  const previous = new Map(previousRows.map(r => [r.id, practiceCue(r.cue)]))
   const updated = new Map(rows.map(r => [r.id, r.cue]))
   const reason = '手工调谱：' + (note || '复听练习录音后调整。')
   const withReason = old => old?.basis
@@ -122,7 +123,7 @@ export function editorApi(root = new URL('../', import.meta.url)) {
           if (!saving) return send(res, 200, {
             id, duration: track.duration, revision: data.revision, lines: data.lines, sections,
             references: data.references, review: data.review,
-            rows: resolveReview(data.draft, data.review, data.refs).rows,
+            rows: resolveReview(data.draft, data.review, data.refs).rows.map(({ id, cue }) => ({ id, cue: practiceCue(cue) })),
           })
           if (payload?.revision !== data.revision) throw reject(409, '谱面文件已在别处更新。请先复制或记下你的改动，再刷新加载新版本。')
           const rows = checkRows(payload.rows, data.draft)
