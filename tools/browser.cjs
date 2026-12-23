@@ -41,6 +41,7 @@ function visibleMarkers(track) {
         window.splashCleared=top.bottom<=0 && bottom.top>=innerHeight
       },true)
     })
+    await p.emulateMedia({colorScheme:'dark'})
     await p.goto(url)
     await p.waitForSelector('#landing')
     await p.waitForSelector('#splash[open]', {state:'hidden'})
@@ -51,7 +52,14 @@ function visibleMarkers(track) {
     assert.equal(await p.locator('nav a').count(),4)
     assert.equal(await p.locator('nav [aria-current]').count(),0)
     assert.equal(await p.locator('.unitKey').count(),catalog.site.home.units.length)
-    assert.equal(await p.locator('.slogan').getAttribute('alt'),'みんなで Wonderhoy！')
+    assert.equal(await p.locator('.slogan').getAttribute('aria-label'),'みんなで Wonderhoy！')
+    // The site theme can differ from the phone's system theme.
+    const wordmarkColors=()=>p.locator('.wordmark > .ink:first-of-type').evaluateAll(paths=>paths.map(path=>getComputedStyle(path).fill))
+    assert.deepEqual(await wordmarkColors(),['rgb(38, 37, 85)','rgb(38, 37, 85)'])
+    await p.emulateMedia({colorScheme:'light'})
+    await click('[data-do=mode]')
+    assert.deepEqual(await wordmarkColors(),['rgb(246, 249, 255)','rgb(246, 249, 255)'])
+    await click('[data-do=mode]')
     assert.deepEqual(await p.locator('.showPick').evaluateAll(links=>links.map(a=>a.hash)),catalog.site.home.shows.map(id=>'#live/'+id))
     assert.equal(await p.locator('audio').getAttribute('src'),null)
     await click('.unitKey[data-unit=ln]')

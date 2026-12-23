@@ -50,7 +50,9 @@ body:has(.dock.mini:not([hidden])) #landing{padding-bottom:calc(var(--dock) + 12
 #fan:before,#fan:after{content:'';width:1em;aspect-ratio:1;clip-path:polygon(50% 0,63% 38%,100% 50%,63% 63%,50% 100%,38% 63%,0 50%,38% 38%);background:#00c8b7}
 #fan:after{background:#fa458d;width:.7em}
 .stageCopy h1{width:96%;transform:rotate(-4deg);margin:1.4cqw 0 2.55cqw -1.3cqw}
-.slogan{width:100%;aspect-ratio:625/278}
+.slogan{display:block;width:100%;aspect-ratio:625/278}
+.slogan text{font-weight:900;letter-spacing:-.022em}
+.dark .slogan{--headline-ink:#fff;--headline-outline:#232459;--headline-shadow:#6d71e6;--headline-end:#04dfdf}
 .cta,.hero .btn,.hero .go{display:flex;align-items:center;justify-content:center}
 .cta{gap:1.1cqw;justify-content:flex-start}
 .hero .btn{font-weight:850;padding:0 1.9cqw;height:clamp(49px,4.5cqw,68px);gap:12px;border-radius:100px;transition:translate .2s;white-space:nowrap;position:relative}
@@ -155,7 +157,6 @@ body:has(.dock.mini:not([hidden])) #landing{padding-bottom:calc(var(--dock) + 12
   position:relative;width:min(72vw,540px,104vh);
   animation:pop .6s cubic-bezier(.18,.8,.2,1.1) both,recoil var(--intro-gather) var(--intro-hold) ease-in forwards;
 }
-.splashInner img{width:100%}
 .splashInner:before,.splashInner:after{content:'';position:absolute;top:-39%;right:0;width:7%;aspect-ratio:1;rotate:10deg;background:#ffca28;clip-path:polygon(50% 0,63% 37%,100% 50%,63% 63%,50% 100%,37% 63%,0 50%,37% 37%)}
 .splashInner:after{width:4%;top:93%;left:-1%;background:#ff4b90}
 .beats{display:flex;justify-content:center;gap:clamp(9px,1.6vmin,16px);position:absolute;top:128%;left:0;width:100%}

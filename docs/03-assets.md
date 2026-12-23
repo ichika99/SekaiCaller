@@ -36,7 +36,9 @@
 | `wxs` | `unite04` | `tsukasa` |
 | `n25` | `unite05` | `kanade` |
 
-站标图形为本站设计。`assets/mark.svg` 用于标签页，`wordmark.svg` 用于导航和开场。首页各语言共用 `headline.svg`，标题固定为「みんなで Wonderhoy！」。更换标题时同步更新标题图和两份语言文件中用作替代文本的 `homeTitle`。首页演唱会卡片直接复用各场次的 `poster`。
+站标图形为本站设计。`assets/mark.svg` 用于标签页。导航和开场共用 [Wordmark.vue](../src/components/Wordmark.vue)，首页各语言共用 [HomeHeadline.vue](../src/components/HomeHeadline.vue)。两个组件都用内联 SVG，由页面的 `.dark` 类控制配色，避免系统与站内主题不一致时文字和背景同色。
+
+首页标题固定为「みんなで Wonderhoy！」。更换标题时同步更新标题组件和两份语言文件中用作替代文本的 `homeTitle`。首页演唱会卡片直接复用各场次的 `poster`。
 
 ## 练习提示人声
 

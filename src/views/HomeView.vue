@@ -5,6 +5,8 @@ import {
   songPath, songs, songsById, teams,
 } from '../catalog'
 import Icon from '../components/Icon.vue'
+import HomeHeadline from '../components/HomeHeadline.vue'
+import Wordmark from '../components/Wordmark.vue'
 import '../home.css'
 
 const props = defineProps<{ firstVisit: boolean }>()
@@ -105,7 +107,7 @@ onDeactivated(() => {
         <div class="stageCopy">
           <div id="fan">{{ L.homeLabel }}</div>
           <h1 lang="ja">
-            <img class="slogan" src="assets/stage/headline.svg" :alt="L.homeTitle" />
+            <HomeHeadline :aria-label="L.homeTitle" />
           </h1>
           <div class="cta">
             <a class="btn primary" href="#catalog">
@@ -183,7 +185,7 @@ onDeactivated(() => {
       </div>
       <div class="pulse" aria-hidden="true"></div>
       <div class="splashInner">
-        <img src="assets/stage/wordmark.svg" :alt="site.name" />
+        <Wordmark :aria-label="site.name" />
         <div class="beats" aria-hidden="true">
           <i v-for="(unit, i) in units" :key="unit" :class="unit" :style="{ '--i': i }"></i>
         </div>

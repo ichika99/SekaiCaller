@@ -35,6 +35,7 @@ import {
 import type { Show, Song } from './types'
 import Icon from './components/Icon.vue'
 import IconButton from './components/IconButton.vue'
+import Wordmark from './components/Wordmark.vue'
 import Units from './components/Units.vue'
 import AudioPlayer from './components/AudioPlayer.vue'
 import SfxPanel from './components/SfxPanel.vue'
@@ -180,7 +181,7 @@ onBeforeUnmount(() => {
   <header id="header">
     <div class="bar">
       <a class="logo" href="#home" :aria-label="site.name + ' · ' + L.home" @click="returnHome">
-        <img src="assets/stage/wordmark.svg" :alt="site.name" />
+        <Wordmark :aria-label="site.name" />
       </a>
       <nav id="sectionsNav" :aria-label="L.menu" :class="{ expanded: menu }" @click="menu = false">
         <a

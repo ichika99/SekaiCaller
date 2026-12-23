@@ -31,8 +31,10 @@ time,.number{font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabula
 #header{height:var(--header);position:sticky;top:0;z-index:8;border:0;background:var(--page);box-shadow:0 2px 13px #323a710b}
 .bar,.listing,.songView,.player{width:min(calc(100% - 2 * var(--pad)),var(--max));margin:auto}
 .bar{height:100%;justify-content:space-between;gap:15px}
-.logo{white-space:nowrap;flex:none}
-.logo img{width:clamp(172px,14.5vw,218px);margin:0;display:block}
+.logo{width:clamp(172px,14.5vw,218px);flex:none}
+.wordmark{display:block;width:100%}
+.dark .wordmark .ink{fill:#f6f9ff}
+.dark .wordmark .caller{fill:#26efdb}
 nav{height:100%;margin-right:4%;gap:clamp(27px,3.8vw,68px)}
 nav a{position:relative;height:100%;white-space:nowrap;font-size:16px;font-weight:800;color:var(--ink);gap:9px}
 nav a svg{width:21px;height:21px;stroke-width:2.1}
@@ -830,7 +832,7 @@ body[data-page=song] #toast{bottom:calc(var(--dock) + 56px)}
 @media (max-width:1130px){
   :root{--pad:4vw;--header:67px}
   .bar{gap:15px}
-  .logo img{width:165px}
+  .logo{width:165px}
   .bar nav{gap:2.6vw;margin:0}
   .bar nav a{font-size:15px;gap:6px}
   .tools{gap:12px}
@@ -839,13 +841,13 @@ body[data-page=song] #toast{bottom:calc(var(--dock) + 56px)}
   .bar nav a svg{display:none}
   .bar{gap:10px}
   .tools{gap:8px}
-  .logo img{width:148px}
+  .logo{width:148px}
   .bar nav a{font-size:14px}
   .bar nav{gap:2.5vw}
 }
 @media (max-width:760px){
   :root{--header:59px;--pad:4.7vw}
-  .logo img{width:151px}
+  .logo{width:151px}
   .tools{gap:10px}
   .tools .language{font-size:13px;gap:4px}
   .tools .language>svg:first-child{display:none}
@@ -860,12 +862,12 @@ body[data-page=song] #toast{bottom:calc(var(--dock) + 56px)}
   .bar nav a[aria-current]{background:var(--active)}
 }
 @media (max-width:360px){
-  .logo img{width:135px}
+  .logo{width:135px}
   .tools{gap:5px}
 }
 @media (max-height:525px) and (min-width:561px){
   :root{--header:46px}
-  .bar .logo img{width:136px}
+  .bar .logo{width:136px}
 }
 @media (max-width:1160px){
   .albumGrid{grid-template-columns:repeat(5,minmax(0,1fr))}

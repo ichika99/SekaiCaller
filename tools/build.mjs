@@ -40,8 +40,6 @@ export function compileContent({dev=false,previous,dirty=new Set()}={}){
   assert(units.length && new Set(units).size===units.length,'首页团队不能为空或重复')
   assert(new Set(featured).size===featured.length && featured.every(id=>songsById.has(id)),'首页推荐曲目重复或不在曲库')
   assert(new Set(shows).size===shows.length && shows.every(id=>catalog.shows.some(s=>s.id===id)),'首页演唱会重复或场次不存在')
-  assets.add('assets/stage/wordmark.svg')
-  assets.add('assets/stage/headline.svg')
   for(const unit of units){
     assert(/^[a-z0-9]+$/.test(unit) && Object.hasOwn(site.teams,unit),'首页团队无效 '+unit)
     for(const lang of site.locales) assert(dictionaries[lang].portrait[unit],lang+' 缺少首页角色名称 '+unit)
