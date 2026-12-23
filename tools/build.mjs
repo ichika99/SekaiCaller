@@ -36,6 +36,18 @@ export function compileContent({dev=false,previous,dirty=new Set()}={}){
   const callsKey=JSON.stringify(calls)
   const data=new Map()
   const assets=new Set(['assets/mark.svg','assets/sfx/hai.wav','assets/sfx/wu.wav'])
+  const {units,featured,shows}=site.home
+  assert(units.length && new Set(units).size===units.length,'首页团队不能为空或重复')
+  assert(new Set(featured).size===featured.length && featured.every(id=>songsById.has(id)),'首页推荐曲目重复或不在曲库')
+  assert(new Set(shows).size===shows.length && shows.every(id=>catalog.shows.some(s=>s.id===id)),'首页演唱会重复或场次不存在')
+  assets.add('assets/stage/wordmark.svg')
+  assets.add('assets/stage/headline.svg')
+  for(const unit of units){
+    assert(/^[a-z0-9]+$/.test(unit) && Object.hasOwn(site.teams,unit),'首页团队无效 '+unit)
+    for(const lang of site.locales) assert(dictionaries[lang].portrait[unit],lang+' 缺少首页角色名称 '+unit)
+    assets.add(`assets/stage/${unit}.webp`)
+    assets.add(`assets/stage/${unit}-logo.webp`)
+  }
   for(const song of catalog.songs)assets.add(song.cover)
   for(const {poster} of catalog.shows){
     assert(/^assets\/shows\/[a-z0-9-]+\.webp$/.test(poster),'演出封面路径无效 '+poster)
@@ -81,7 +93,7 @@ export function buildContent(){
   }
   fs.mkdirSync(new URL('data/',out),{recursive:true})
   for(const [name,value] of data)fs.writeFileSync(new URL('data/'+name+'.json',out),JSON.stringify(value))
-  for(const dir of ['covers','sfx','shows'])fs.mkdirSync(new URL('assets/'+dir+'/',out),{recursive:true})
+  for(const dir of ['covers','sfx','shows','stage'])fs.mkdirSync(new URL('assets/'+dir+'/',out),{recursive:true})
   for(const asset of assets)fs.copyFileSync(file(asset),new URL(asset,out))
   const {available,site}=data.get('catalog')
   console.log('已生成',available.length,'份谱，'+site.locales.join(' / '))

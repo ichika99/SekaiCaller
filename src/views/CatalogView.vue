@@ -31,7 +31,7 @@ const q = ref(''),
   live = ref(''),
   callGroup = ref(''),
   ready = ref(false)
-const view = ref<ViewMode>(loadPref('view', 'list') === 'grid' ? 'grid' : 'list')
+const view = ref<ViewMode>(loadPref('view', 'grid') === 'grid' ? 'grid' : 'list')
 const page = ref(1),
   sort = ref<SortKey>('default'),
   asc = ref(true)
@@ -141,10 +141,6 @@ function reset() {
     <div class="filters">
       <SearchBox id="q" v-model="q" :label="L.query" />
       <div class="filterSelects">
-        <select id="unit" v-model="unit" :aria-label="L.unit">
-          <option value="">{{ L.allUnits }}</option>
-          <option v-for="k in units" :key="k" :value="k">{{ teams[k] }}</option>
-        </select>
         <select id="live" v-model="live" :aria-label="L.edition">
           <option value="">{{ L.allShows }}</option>
           <option v-for="[k, v] in editions" :key="k" :value="k">{{ v }}</option>
@@ -157,27 +153,36 @@ function reset() {
       <label class="check"><input type="checkbox" id="ready" v-model="ready" />{{ L.ready }}</label
       ><button data-do="reset" class="link" @click="reset">{{ L.reset }}</button>
     </div>
+    <div class="teamStrip" role="group" :aria-label="L.unit">
+      <button
+        v-for="k in ['', ...units]" :key="k" :class="k || 'all'" :data-unit="k"
+        :title="k ? teams[k] : L.allUnits" :aria-pressed="unit === k" @click="unit = k"
+      >
+        <img v-if="site.home.units.includes(k)" :src="`assets/stage/${k}-logo.webp`" :alt="teams[k]" />
+        <span v-else>{{ k ? teams[k] : L.allUnits }}</span>
+      </button>
+    </div>
     <div id="results" :class="view === 'grid' ? 'tiles' : 'paper'">
       <div v-if="view === 'grid'" class="albumGrid">
         <button
           v-for="s in slice"
           :key="s.id"
           class="tile"
+          :class="s.units[0]"
           :data-title="s.id"
           :title="s.title"
           @click="$emit('select', s)"
         >
-          <span class="jacket"
-            ><img class="cover" :src="s.cover" alt="" loading="lazy" /><span
-              v-if="readyFor(s)"
-              class="badge"
-              :aria-label="L.practice"
-              ><Icon name="book" :size="17" /></span
-          ></span>
-          <strong lang="ja">{{ s.title }}</strong
-          ><span class="byline"
-            ><Units :units="s.units" /><span>{{ s.artist }}</span></span
-          >
+          <span class="jacket">
+            <img class="cover" :src="s.cover" alt="" loading="lazy" />
+            <span v-if="readyFor(s)" class="badge"><Icon name="play" :size="11" />{{ L.practice }}</span>
+            <span v-else class="badge incomplete">{{ L.pending }}</span>
+          </span>
+          <strong lang="ja">{{ s.title }}</strong>
+          <span class="byline">
+            <span class="albumArtist">{{ s.artist }}</span>
+            <span class="albumUnits"><Units :units="s.units" /></span>
+          </span>
         </button>
       </div>
       <table v-else>
@@ -199,7 +204,7 @@ function reset() {
           <tr v-for="s in slice" :key="s.id">
             <td class="c-title">
               <button class="track-title" :data-title="s.id" @click="$emit('select', s)">
-                <img class="cover" :src="s.cover" alt="" loading="lazy" /><span lang="ja">{{ s.title }}</span>
+                <img class="cover" :src="s.cover" alt="" loading="lazy" /><span lang="ja">{{ s.title }}<small class="mobileArtist">{{ s.artist }}</small></span>
               </button>
             </td>
             <td class="c-unit"><Units :units="s.units" /></td>

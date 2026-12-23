@@ -35,6 +35,7 @@ onBeforeUnmount(() => window.clearInterval(timer))
       <h1>{{ L.guide }}</h1>
     </div>
     <section class="paper lesson">
+      <div class="teachArt"><img src="assets/stage/vs.webp" alt="" /></div>
       <div>
         <h2>{{ L.officialGuide }}</h2>
         <p>{{ L.lessonIntro }}</p>
@@ -51,7 +52,7 @@ onBeforeUnmount(() => window.clearInterval(timer))
     <h2 class="subTitle">{{ L.actions }}</h2>
     <p class="guideIntro">{{ L.actionIntro }}</p>
     <section class="paper beatDemo">
-      <div>
+      <div class="beatCopy">
         <h3 id="demoTitle">{{ L.beatDemo }}</h3>
         <p>{{ L.beatDemoHint }}</p>
         <button class="plain" aria-controls="beatExample" @click="toggleDemo">

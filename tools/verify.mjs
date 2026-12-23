@@ -67,6 +67,18 @@ for(const s of shows){
 const bundles=Array.from(read('dist/index.html').matchAll(/(?:src|href)="\.\/(assets\/[^"]+\.(?:js|css))"/g),m=>m[1])
 for(const ext of ['.js','.css'])assert(bundles.some(f=>f.endsWith(ext)),'缺少前端入口 '+ext)
 const files=[...bundles,'index.html','assets/mark.svg','data/catalog.json',...songs.map(s=>s.cover)]
+for(const name of ['wordmark','headline']){
+  const path=`assets/stage/${name}.svg`
+  assert.match(read('dist/'+path),/^<svg\b/)
+  files.push(path)
+}
+for(const unit of site.home.units){
+  for(const suffix of ['','-logo']){
+    const path=`assets/stage/${unit}${suffix}.webp`
+    assert.equal(readFileSync(local('dist/'+path)).toString('ascii',8,12),'WEBP',path)
+    files.push(path)
+  }
+}
 for(const poster of new Set(shows.map(s=>s.poster))){
   assert.equal(readFileSync(local('dist/'+poster)).toString('ascii',8,12),'WEBP',poster)
   files.push(poster)

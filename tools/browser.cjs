@@ -25,7 +25,7 @@ function visibleMarkers(track) {
     const click=s=>p.locator(s).first().click()
     const goto=async r=>{
       await p.goto(url+'#'+r)
-      await p.waitForSelector(r.startsWith('song')?'#lyrics .words':({catalog:'#count',guide:'.videos',live:'.ticket'})[r]||'#program')
+      await p.waitForSelector(r.startsWith('song')?'#lyrics .words':({home:'#landing',catalog:'#count',guide:'.videos',live:'.ticket'})[r]||'#program')
       if(r.startsWith('song/'))await p.waitForSelector('.nowPlaying[href="#'+r+'"]',{state:'attached'})
     }
     async function snap(name){await p.waitForTimeout(160);await p.screenshot({path:'.work/'+name+'.png'})}
@@ -33,16 +33,44 @@ function visibleMarkers(track) {
     const range=async(selector,n)=>p.locator(selector).evaluate((el,value)=>{
       el.value=value;el.dispatchEvent(new Event('input',{bubbles:true}));el.dispatchEvent(new Event('change',{bubbles:true}))
     },n)
+    // The modal stays open until both panels have cleared the stage.
+    await p.addInitScript(()=>{
+      document.addEventListener('animationend',e=>{
+        if(e.animationName!=='partStage' || !e.target.matches('#splash[open] .splashPanel.lower'))return
+        const [top,bottom]=[...document.querySelectorAll('.splashPanel')].map(el=>el.getBoundingClientRect())
+        window.splashCleared=top.bottom<=0 && bottom.top>=innerHeight
+      },true)
+    })
     await p.goto(url)
+    await p.waitForSelector('#landing')
+    await p.waitForSelector('#splash[open]', {state:'hidden'})
+    assert(await p.evaluate(()=>window.splashCleared))
+    for(const selector of ['.ribbons i','.beats i']){
+      assert.deepEqual(await p.locator('#splash '+selector).evaluateAll(els=>els.map(el=>el.className)),catalog.site.home.units)
+    }
+    assert.equal(await p.locator('nav a').count(),4)
+    assert.equal(await p.locator('nav [aria-current]').count(),0)
+    assert.equal(await p.locator('.unitKey').count(),catalog.site.home.units.length)
+    assert.equal(await p.locator('.slogan').getAttribute('alt'),'みんなで Wonderhoy！')
+    assert.deepEqual(await p.locator('.showPick').evaluateAll(links=>links.map(a=>a.hash)),catalog.site.home.shows.map(id=>'#live/'+id))
+    assert.equal(await p.locator('audio').getAttribute('src'),null)
+    await click('.unitKey[data-unit=ln]')
+    await p.waitForSelector('#landing[data-unit=ln]')
+    const picks=await p.locator('#landing .track').evaluateAll(links=>links.map(a=>a.hash.split('/')[1]))
+    assert(picks.length && picks.every(id=>catalog.available.includes(id) && catalog.songs.find(s=>s.id===id).units[0]==='ln'))
+    await click('#landing .primary')
+    await click('[data-view=list]')
     await p.waitForSelector('#count')
     assert.equal(await p.locator('nav [aria-current]').getAttribute('href'),'#catalog')
     assert.equal(await p.locator('audio').getAttribute('src'),null)
     assert(await p.locator('.dock').isHidden())
     await click('#ready')
     const ready=catalog.available
-    assert.equal(await p.locator('#results .ready').count(),ready.length)
+    assert.equal(await p.innerText('#count'),catalog.dictionaries['zh-CN'].count.replace('{n}',ready.length))
+    assert.equal(await p.locator('#results .ready').count(),Math.min(ready.length,catalog.site.pageSize.list))
     assert.equal(await p.locator('#results .pending').count(),0)
     await click('#ready')
+    await p.fill('#q',catalog.songs.find(s=>s.id===defaultTrack).title)
     await click('#results .ready'+defaultLink)
     await p.waitForFunction(()=>document.querySelector('audio').duration>232)
     await snap('desk')
@@ -83,7 +111,7 @@ function visibleMarkers(track) {
     await click('#toggle')
     await p.locator('#lyrics').press('PageDown')
     await click('#return');assert(await p.locator('#return').isHidden())
-    await click('.logo');await p.waitForSelector('#count')
+    await click('.logo');await p.waitForSelector('#landing')
     const paused=()=>p.locator('audio').evaluate(el=>el.paused)
     const position=()=>p.locator('audio').evaluate(el=>el.currentTime)
     assert(await paused())
@@ -102,16 +130,17 @@ function visibleMarkers(track) {
     assert.equal(await p.locator('#rate').inputValue(),'0.75')
     await click('#keepPlaying')
     assert(!(await paused()))
-    await click('.logo');await p.waitForSelector('#count')
+    await click('.logo');await p.waitForSelector('#landing')
     assert(await paused())
     const stopped=await position()
     assert(stopped>=55)
     await click('.nowPlaying');await p.waitForSelector('#lyrics')
     assert.equal(await position(),stopped)
-    await click('.logo');await p.waitForSelector('#count')
+    await click('.logo');await p.waitForSelector('#landing')
     await click('#toggle');await click('nav [href="#live"]');await p.waitForSelector('.ticket')
     assert(await paused())
-    await click('.logo');await p.waitForSelector('#count')
+    await click('nav [href="#catalog"]');await p.waitForSelector('#count')
+    await click('[data-do=reset]')
     await snap('table');await click('[data-view=grid]')
     assert.equal(await p.locator('.tile').count(),48);await snap('deskgrid')
     await click('[data-do=nextPage]');await click('[data-view=list]');assert.match(await p.innerText('.pager'),/^3 \/ \d+$/)
@@ -121,10 +150,13 @@ function visibleMarkers(track) {
     await click('.c-live [data-appearances]')
     assert(await p.locator('dialog .appearance[href^="#live/fanmeeting-20260516-"]').count())
     await click('dialog [data-do=close]')
-    await p.fill('#q','我是我的');await p.selectOption('#unit','vs');await p.selectOption('#live','colorful-4')
+    await p.fill('#q','我是我的');await click('.teamStrip [data-unit=vs]');await p.selectOption('#live','colorful-4')
     await click('[data-view=grid]');assert.equal(await p.locator('.tile').count(),1)
     await p.selectOption('#gridSort select','title');await click('[data-do=reverse]')
-    await click('[data-do=reset]');await click('.tile:not(:has(.badge))');await click('dialog .appearance')
+    await click('[data-do=reset]')
+    const missing = catalog.songs.find(s => !ready.includes(s.id) && catalog.shows.some(show => show.entries.some(e => e.songId === s.id)))
+    await p.fill('#q',missing.title)
+    await click(`.tile[data-title="${missing.id}"]`);await click('dialog .appearance')
     await p.waitForSelector('.programRow.focused')
     await click('.backLink');await p.waitForSelector('.ticket')
     await p.locator('.ticket .poster').evaluateAll(images=>Promise.all(images.map(img=>{
@@ -201,7 +233,9 @@ function visibleMarkers(track) {
     assert(await paused())
     await click('#keepPlaying')
     await p.goto(url)
-    await p.waitForSelector('#count');await click('nav '+defaultLink)
+    await p.waitForSelector('#landing')
+    await p.waitForSelector('#splash[open]', {state:'hidden'})
+    await click('.compactNav');await click('nav '+defaultLink)
     await p.waitForFunction(duration=>Math.abs(document.querySelector('audio').duration-duration)<.1,defaultAudio.duration)
     assert.equal(await p.locator('audio').getAttribute('src'),first.source)
     await click('#toggle');await p.waitForFunction(()=>document.querySelector('audio').currentTime>.1)
@@ -245,7 +279,7 @@ function visibleMarkers(track) {
     await click('dialog [data-do=close]')
     await p.goto(url+'#song/im-mine')
     await p.waitForURL(url+'#song/'+defaultTrack)
-    console.log('Passed catalog landing and deployed audio')
+    console.log('Passed stage landing and deployed audio')
     for(const id of ready.filter(id=>id!==defaultTrack)){
       await goto('song/'+id)
       const track=require('../dist/data/'+id+'.json')
@@ -283,7 +317,7 @@ function visibleMarkers(track) {
     await p.waitForSelector('.origin[href="#live/cl5-tokyo-night/1"]')
     await click('.origin')
     await p.waitForSelector('#track-1.focused')
-    const pages=[...ready.map(id=>'song/'+id),'catalog','live','live/cl4-tokyo-day','guide']
+    const pages=[...ready.map(id=>'song/'+id),'home','catalog','live','live/cl4-tokyo-day','guide']
     for(const locale of ['zh-CN','en']){
       await goto('catalog')
       if(locale==='zh-CN')await click('[data-view=grid]')
@@ -299,7 +333,7 @@ function visibleMarkers(track) {
           assert.equal(await p.locator('.nowPlaying').isVisible(),!book)
           assert(await p.locator('#keepPlaying').isVisible())
           const result=await p.evaluate(()=>{
-            const els=[...document.querySelectorAll('.bar .logo,.bar nav a,.bar .tools')].map(x=>x.getBoundingClientRect())
+            const els=[...document.querySelectorAll('.bar .logo,.bar nav a,.bar .tools')].filter(x=>x.getClientRects().length).map(x=>x.getBoundingClientRect())
             const overlaps=els.some((r,i)=>i&&r.left<els[i-1].right)
             const bad=[...document.querySelectorAll('.player,.bar,.list-title,.programHead,.videos,.ticket,.sheetbar,.filters,.lyric')].filter(el=>el.scrollWidth>el.clientWidth+1).map(x=>x.className)
             const meta=document.querySelector('.trackInfo .meta')?.getBoundingClientRect()

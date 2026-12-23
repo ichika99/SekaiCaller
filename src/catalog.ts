@@ -51,6 +51,11 @@ export const ordinal = (n: number) =>
 export const seriesName = (k: string) => L[k] || site.series[k]
 export const seriesId = (s: Show) => [s.series, s.edition, s.unit].filter(Boolean).join('-')
 export const editionLabel = (s: Show) => (typeof s.edition === 'number' ? ordinal(s.edition) : s.edition)
+export function cardTitle(s: Show) {
+  if (s.series === 'colorful') return editionLabel(s) + ' · ' + s.name
+  if (s.series === 'thanks') return format('anniversary', editionLabel(s))
+  return s.name
+}
 export const fmtEdition = (s: Show) =>
   [L[s.series + 'Short'] || seriesName(s.series), editionLabel(s), s.unit && short[s.unit]]
     .filter(Boolean)

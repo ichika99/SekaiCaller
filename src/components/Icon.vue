@@ -1,5 +1,9 @@
 <script lang="ts">
 const paths: Record<string, string> = {
+  menu: 'M3 6h18M3 12h18M3 18h18',
+  arrow: 'M5 12h14m-6-6 6 6-6 6',
+  shuffle: 'M3 6h3c6 0 6 12 12 12h3m-3-3 3 3-3 3M3 18h3q2 0 4-3M14 9q2-3 4-3h3m-3-3 3 3-3 3',
+  cheer: 'M4 10 16 5v14L4 14Q1 12 4 10ZM16 3v18M6 15l2 6h4l-2-5M20 7l2-2M20 12h3M20 17l2 2',
   grid: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
   guide: 'M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-2v7',
   globe: 'M22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20z',

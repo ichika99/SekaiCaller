@@ -38,6 +38,7 @@ import IconButton from './components/IconButton.vue'
 import Units from './components/Units.vue'
 import AudioPlayer from './components/AudioPlayer.vue'
 import SfxPanel from './components/SfxPanel.vue'
+import HomeView from './views/HomeView.vue'
 import CatalogView from './views/CatalogView.vue'
 import LiveView from './views/LiveView.vue'
 import GuideView from './views/GuideView.vue'
@@ -53,7 +54,29 @@ function language(e: Event) {
   pref('locale', (e.target as HTMLSelectElement).value)
   location.reload()
 }
-const nav = { catalog: 'catalog', live: 'live', song: 'book', guide: 'guide' }
+const nav = { catalog: 'sing', live: 'live', song: 'book', guide: 'guide' }
+const menu = ref(false)
+const menuButton = ref<HTMLButtonElement>()
+const firstVisit = !location.hash || location.hash === '#home'
+const narrowScreen = window.matchMedia('(max-width: 760px)')
+function resetMenu() {
+  menu.value = false
+}
+async function toggleMenu(event: MouseEvent) {
+  menu.value = !menu.value
+  if (menu.value && event.detail === 0) {
+    await nextTick()
+    document.querySelector<HTMLAnchorElement>('#sectionsNav a')?.focus()
+  }
+}
+function closeMenu() {
+  if (menu.value) menuButton.value?.focus()
+  menu.value = false
+}
+function returnHome() {
+  menu.value = false
+  if (route.value === 'home') window.scrollTo(0, 0)
+}
 const route = ref(''),
   show = shallowRef<Show>(),
   no = ref(0),
@@ -81,6 +104,7 @@ let revision = 0,
   showsY = 0
 async function navigate() {
   const token = ++revision
+  menu.value = false
   modal.value?.close()
   kind.value = ''
   if (route.value === 'catalog') catalogY = scrollY
@@ -88,7 +112,7 @@ async function navigate() {
   if (!keepPlaying.value) audio.pause()
   dragging.value = fullPlayer.value = loadError.value = false
   const bits = location.hash.slice(1).split('/')
-  let page = Object.hasOwn(nav, bits[0]) ? bits[0] : 'catalog'
+  let page = !bits[0] || bits[0] === 'home' ? 'home' : Object.hasOwn(nav, bits[0]) ? bits[0] : 'catalog'
   let withdrawn: Song | undefined
   if (page === 'song' && bits[1]) {
     if (site.legacySongIds && Object.hasOwn(site.legacySongIds, bits[1])) {
@@ -124,6 +148,10 @@ async function navigate() {
   }
 }
 function shortcut(e: KeyboardEvent) {
+  if (menu.value) {
+    if (e.key === 'Escape') closeMenu()
+    return
+  }
   if (!fullPlayer.value || modal.value?.open || e.isComposing || e.metaKey || e.ctrlKey || e.altKey) return
   if (e.target instanceof Element && e.target.closest('select,input,button,a')) return
   if (e.key === ' ') {
@@ -136,12 +164,14 @@ function shortcut(e: KeyboardEvent) {
   }
 }
 onMounted(() => {
+  narrowScreen.addEventListener('change', resetMenu)
   history.scrollRestoration = 'manual'
   window.addEventListener('hashchange', navigate)
   document.addEventListener('keydown', shortcut)
   navigate()
 })
 onBeforeUnmount(() => {
+  narrowScreen.removeEventListener('change', resetMenu)
   window.removeEventListener('hashchange', navigate)
   document.removeEventListener('keydown', shortcut)
 })
@@ -149,11 +179,10 @@ onBeforeUnmount(() => {
 <template>
   <header id="header">
     <div class="bar">
-      <a class="logo" href="#catalog" :aria-label="site.name"
-        ><img src="assets/mark.svg" alt="" />{{ site.name.replace(/Caller$/, '')
-        }}<span v-if="site.name.endsWith('Caller')">Caller</span></a
-      >
-      <nav>
+      <a class="logo" href="#home" :aria-label="site.name + ' · ' + L.home" @click="returnHome">
+        <img src="assets/stage/wordmark.svg" :alt="site.name" />
+      </a>
+      <nav id="sectionsNav" :aria-label="L.menu" :class="{ expanded: menu }" @click="menu = false">
         <a
           v-for="(icon, key) in nav"
           :key="key"
@@ -163,23 +192,30 @@ onBeforeUnmount(() => {
         >
       </nav>
       <div class="tools">
-        <label class="language" :title="L.locale"
-          ><Icon name="globe" /><select id="locale" :value="locale" :aria-label="L.locale" @change="language">
+        <label class="language" :title="L.locale">
+          <Icon name="globe" /><span>{{ L.shortLanguage }}</span><Icon name="down" :size="13" />
+          <select id="locale" :value="locale" :aria-label="L.locale" @change="language">
             <option v-for="v in site.locales" :key="v" :value="v">{{ dictionaries[v].language }}</option>
-          </select></label
-        >
+          </select>
+        </label>
         <IconButton
           action="mode"
           :icon="dark ? 'sun' : 'moon'"
           :label="dark ? L.light : L.dark"
           @click="theme"
         />
+        <button
+          ref="menuButton" class="compactNav" aria-controls="sectionsNav"
+          :aria-label="menu ? L.close : L.menu" :aria-expanded="menu" @click="toggleMenu"
+        ><Icon :name="menu ? 'x' : 'menu'" :size="23" /></button>
       </div>
     </div>
   </header>
+  <button v-if="menu" class="scrim" :aria-label="L.close" tabindex="-1" @click="closeMenu" />
   <main id="app">
-    <KeepAlive include="CatalogView,LiveView">
-      <CatalogView v-if="route === 'catalog'" @select="select" @details="popup('details', $event)" />
+    <KeepAlive include="HomeView,CatalogView,LiveView">
+      <HomeView v-if="route === 'home'" :first-visit="firstVisit" />
+      <CatalogView v-else-if="route === 'catalog'" @select="select" @details="popup('details', $event)" />
       <LiveView v-else-if="route === 'live'" :show="show" :no="no" @select="select" />
       <GuideView v-else-if="route === 'guide'" />
       <CallbookView

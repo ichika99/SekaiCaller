@@ -27,7 +27,7 @@
     "jump": { "lane": "hand", "color": "#595acb", "width": 11, "height": 11, "radius": "2px", "rotate": 45 },
     "wave": { "lane": "hand", "color": "#0ea5a4", "width": 13, "height": 7, "radius": "4px" },
     "ppph": { "lane": "hand", "color": "#e4543b", "width": 11, "height": 11, "radius": "2px", "rotate": 45 },
-    "sing": { "lane": "vocal", "color": "#e11d74", "width": 10, "height": 8, "radius": "3px" },
+    "sing": { "lane": "vocal", "color": "#775ce0", "width": 10, "height": 8, "radius": "3px" },
     "reply": { "lane": "vocal", "color": "#ec4899", "width": 10, "height": 8, "radius": "3px" },
     "alert": { "lane": "vocal", "color": "#e4543b", "width": 12, "height": 8, "radius": "3px" }
   }

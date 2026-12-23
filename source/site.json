@@ -16,6 +16,15 @@
     "zh-CN",
     "en"
   ],
+  "home": {
+    "units": ["vs", "ln", "mmj", "vbs", "wxs", "n25"],
+    "featured": [
+      "pjsk-368", "pjsk-63", "pjsk-57", "pjsk-54",
+      "pjsk-127", "pjsk-385", "pjsk-76", "pjsk-578",
+      "pjsk-64", "pjsk-91", "pjsk-77", "pjsk-366"
+    ],
+    "shows": ["cl5-tokyo-night", "symphony-20260811-day", "thanks-20261004-live", "connect-20261220"]
+  },
   "pageSize": {
     "list": 20,
     "grid": 48

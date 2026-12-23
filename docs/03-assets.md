@@ -23,6 +23,21 @@
 
 [命名函数](../tools/asset-name.mjs)对原题做 NFC 规范化，去掉首尾空格，将文件名禁用符号、`#`、`%` 和末尾英文句点换为全角。例子包括 `pjsk-596_D／N／A.webp` 和 `pjsk-243_Calc．.webp`。曲库展示原题。构建会检查歌曲编号、封面、全曲与目录是否匹配。
 
+## 首页与团队标识
+
+`assets/stage/` 只存前台实际使用的图片。立绘及团队 Logo 取自 [Project SEKAI 日服官方角色页](https://pjsekai.sega.jp/character/index.html)（2026-12-23）。以 `https://pjsekai.sega.jp/assets/data/webp/character/` 为根，立绘取下表目录的 `now/img_pc.png.webp`，团标取团队目录的 `logo.png.webp`。立绘裁掉透明留白和舞台下缘以外的部分，按原像素存为 `<键>.webp`，团标保持原比例保存为 `<键>-logo.webp`。© SEGA / © Colorful Palette Inc. / © Crypton Future Media, INC.
+
+| 团队键 | 团队目录 | 角色目录 |
+| --- | --- | --- |
+| `vs` | `virtualsinger` | `miku` |
+| `ln` | `unite01` | `ichika` |
+| `mmj` | `unite02` | `minori` |
+| `vbs` | `unite03` | `kohane` |
+| `wxs` | `unite04` | `tsukasa` |
+| `n25` | `unite05` | `kanade` |
+
+站标图形为本站设计。`assets/mark.svg` 用于标签页，`wordmark.svg` 用于导航和开场。首页各语言共用 `headline.svg`，标题固定为「みんなで Wonderhoy！」。更换标题时同步更新标题图和两份语言文件中用作替代文本的 `homeTitle`。首页演唱会卡片直接复用各场次的 `poster`。
+
 ## 练习提示人声
 
 [assets/sfx/](../assets/sfx/) 只放用于应援提示的单声道 WAV 成品（24 kHz、16 位）。`hai.wav` 和 `wu.wav` 来自《アイドル新鋭隊》约 30.34 秒的齐喊与 76.55 秒的拖声，用左右声道差分、分频和叠声减轻伴奏。两段提示人声的录音出处见 [pjsk-57 来源记录](../source/tracks/pjsk-57_アイドル新鋭隊/references.json)。警报只显示喊词，原有的 `seno.wav` 不再加载或发布。临时分轨不入库。
@@ -50,7 +65,7 @@
 
 ### COLORFUL LIVE 1st 至 4th
 
-1st、2nd 各收录东京终场，3rd、4th 各收录东京昼场和夜场。六份曲单含安可共 143 个曲位，均已配齐全曲。与 5th 合计 191 个曲位，按游戏 ID 去重后共 107 首。各场共用同曲的练习录音，演唱者见[曲目表](../README.md#使用-call-本)。
+1st、2nd 各收录东京终场，3rd、4th 各收录东京昼场和夜场。六份曲单含安可共 143 个曲位，均已配齐全曲。与 5th 合计 191 个曲位，按游戏 ID 去重后共 107 首。各场共用同曲的练习录音。
 
 《千本桜》使用六位 VIRTUAL SINGER 合唱的 COLORFUL LIVE ver.。《STAGE OF SEKAI》按 Leo/need 与鏡音レン的完整 2DMV 校时，开头保留静默，首句在 2.66 秒。《ノマド》和《ジェヘナ》按各自全曲的实际起唱和尾奏校时。使用其他发行版的同步歌词时，需逐段检查录音偏移和尾响。
 
@@ -76,7 +91,7 @@
 
 三届分别收录 27、29、30 首不同歌曲，含 4 周年前夜祭，共 10 场均可练。按常规 SEKAI 版或同阵容完整 MV 校时，现场串烧拆成独立全曲。跨场、跨届的同曲沿用同一录音。例如《バグ》在 2 周年和 4 周年均用 25時、ナイトコードで。与鏡音レン的版本。
 
-4 周年安可的《ニジイロストーリーズ》《君の夜をくれ》《パラソルサイダー》《Flyway》按各曲常规阵容练习。查找与安可表演对应的唱段时，以歌词和段落名定位。练习版的演唱者列在[曲目表](../README.md#使用-call-本)。
+4 周年安可的《ニジイロストーリーズ》《君の夜をくれ》《パラソルサイダー》《Flyway》按各曲常规阵容练习。查找与安可表演对应的唱段时，以歌词和段落名定位。
 
 ### 世界计划感谢祭 5th
 

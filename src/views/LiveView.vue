@@ -8,7 +8,7 @@ import {
   seriesId,
   fmtShow,
   showInfo,
-  editionLabel,
+  cardTitle,
   seriesName,
   songsById,
   searchable,
@@ -36,12 +36,6 @@ for (const s of [...shows].sort((a, b) => a.date.localeCompare(b.date))) {
   const id = cardId(s)
   if (!byCard.has(id)) byCard.set(id, [])
   byCard.get(id)!.push(s)
-}
-
-function cardTitle(s: Show) {
-  if (s.series === 'colorful') return editionLabel(s) + ' · ' + s.name
-  if (s.series === 'thanks') return format('anniversary', editionLabel(s))
-  return s.name
 }
 
 function sameProgram(a: Show, b: Show) {
@@ -132,8 +126,10 @@ const rows = computed(
     <section v-for="group in groups" :key="group.key">
       <h2 class="series"><Icon name="live" />{{ seriesName(group.key) }}</h2>
       <div class="ticketGrid">
-        <article v-for="{ first, slots } in group.cards" :key="first.id" class="ticket paper">
-          <img class="poster" :src="first.poster" alt="" loading="lazy" />
+        <article v-for="{ first, slots } in group.cards" :key="first.id" class="ticket paper" :data-series="group.key">
+          <div class="billboard" :style="{ '--backdrop': `url('${first.poster}')` }">
+            <img class="poster" :src="first.poster" alt="" loading="lazy" />
+          </div>
           <h3><time>{{ yearOf(first) }}</time>{{ cardTitle(first) }}</h3>
           <div class="slots">
             <a

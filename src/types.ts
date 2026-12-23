@@ -93,6 +93,7 @@ export interface Catalog {
     defaultLocale: string
     guideLinks: Record<'youtube' | 'bilibili' | 'venueRules' | 'seating' | 'cheering', string>
     locales: string[]
+    home: { units: string[]; featured: string[]; shows: string[] }
     pageSize: Record<ViewMode, number>
     callGroups: Record<string, string[]>
     series: Record<string, string>
@@ -100,7 +101,11 @@ export interface Catalog {
   }
   dictionaries: Record<
     string,
-    Record<string, string> & { calls: Record<string, [string, string]>; sections: Record<string, string> }
+    Record<string, string> & {
+      calls: Record<string, [string, string]>
+      sections: Record<string, string>
+      portrait: Record<string, string>
+    }
   >
   hitTimeline: {
     windowSec: { mobile: number; desktop: number; mobileBreakpoint: number }
