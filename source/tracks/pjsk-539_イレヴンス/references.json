@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-539",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1KH75zjEGX/?p=2",
+  "lyrics": "https://lrclib.net/api/get/32432129",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10990/",
+      "note": "核对第十二张单曲第一轨，采用同阵容 MORE MORE JUMP！与 MEIKO 的完整 2DMV 音轨。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-539_イレヴンス.m4a",
+      "note": "MV 片头静默保留。对照首句、弱副歌和「離れたりしない」，唱片词时间先加约 1.19 秒再对齐。主歌看反拍，弱副歌前半转缓抬，最后和弦前收手。"
+    }
+  ]
+}

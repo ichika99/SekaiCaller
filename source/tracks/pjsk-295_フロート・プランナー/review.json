@@ -1,0 +1,29 @@
+{
+  "draftSha256": "6d54713e9eba465d80a1ec8a41d9ad4fc28bb3b0326cb7fb09e9e69ba0bc5147",
+  "changes": [
+    {
+      "at": 80.335,
+      "kind": "sing",
+      "set": {
+        "at": 79.898,
+        "end": 80.212
+      },
+      "basis": "「ほら」后的 JUMP 早一拍，原位已经唱到「宙」。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 186.426,
+      "kind": "sing",
+      "set": {
+        "at": 185.984,
+        "end": 186.307
+      },
+      "basis": "末轮同样从「宙」前移一拍。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

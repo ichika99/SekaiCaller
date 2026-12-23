@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-118",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1c5411n7Lr/",
+  "lyrics": "https://lrclib.net/api/get/7426943",
+  "draft": [
+    {
+      "id": "mv",
+      "url": "https://www.youtube.com/watch?v=oVb6Gkf-IJM",
+      "note": "按 sasakure.UK 本人公开的初音ミク HQ 重制 MV 核实片头与尾奏，保留约四秒静默。"
+    },
+    {
+      "id": "call",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/27.html",
+      "note": "民间提示在ミク的招呼后接同一句，最后轻声两句不接。以录音第二声为准。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-118_＊ハロー、プラネット。.m4a",
+      "note": "第一声电子音在四秒后。三轮各接四次「オハヨーハヨー」，只提示短促的第二声，第一组在 94.484 秒。压低音量的最后两问留给ミク。间奏转入低声独唱前收势，尾奏电子长音渐停后不再加动作。"
+    }
+  ]
+}

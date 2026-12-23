@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-351",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2098462203",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2098462203&lv=-1&yv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10696/",
+      "note": "第 7 张单曲第二轨。选 Leo/need 与 MEIKO 合唱版。"
+    },
+    {
+      "id": "parts",
+      "url": "https://www.uta-net.com/song/347955/",
+      "note": "核实副歌重复短句及「MOTTO」「DATTE」的括号声；按同版录音补入第二段 OK 和末轮欢呼。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-351_相生.m4a",
+      "note": "开头先随渐强起棒，乐队进齐后随吉他前挥，切分处不加喊声。三轮分别跟第二遍的 SAYONARA、OHAYO、SAYONARA。93.556、177.553、218.695 秒的短答落在主唱之后，独立于快挥。末轮突然停奏，224.247 秒接欢呼后再起挥。来月和来年之间隔过一段器乐，尾句齐停。"
+    }
+  ]
+}

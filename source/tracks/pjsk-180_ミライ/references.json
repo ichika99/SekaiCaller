@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-180",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2030454452",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2030454452&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10622/",
+      "note": "第 4 张单曲第 1 轨，Vivid BAD SQUAD 与巡音ルカ。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12741500184.html",
+      "note": "核首轮与巡音ルカ的分声及副歌歌词，长行按实际换气分开。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-180_ミライ.m4a",
+      "note": "起唱前吸气留空，第二轮预副歌拆回三句。间奏后在 181.95 秒进入弱唱，等「茜」重音再恢复快挥。尾奏约 224.7 秒停，保留最后回声。"
+    }
+  ]
+}

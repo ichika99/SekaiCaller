@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-22",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1hy4y1B7S4/?p=4",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1935704604&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10495/",
+      "note": "核对 SEKAI ALBUM vol.1 第四轨，选宵崎奏与初音ミク合唱，排除另收的宵崎奏独唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-22_命に嫌われている.m4a",
+      "note": "钢琴开头先抬棒，第二轮主歌延长，句末停顿留给「そんなSFを」。第二段间奏抽薄改抬棒。复听「生きろ」后的鼓组，保留快挥到 242 秒才换回前挥。"
+    }
+  ]
+}

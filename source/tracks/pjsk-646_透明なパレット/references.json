@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-646",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=3374340140",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3374340140&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10993/",
+      "note": "按第 12 张单曲第一轨核对四人和鏡音リン的演唱，区分与同名游戏剪辑。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-646_透明なパレット.m4a",
+      "note": "前奏按半速感的反拍入手。吉他单独拉长处两对短掌，第一掌在 9.295 秒，第四掌在 9.866 秒。乐队回归后让一拍再快挥。首轮「最高のデザートを」随长音上抬，第二轮先唱「最高の笑顔で」，多一句后才进入尾奏。低音重击结束后停棒。"
+    }
+  ]
+}

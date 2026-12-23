@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-374",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2148749220",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2148749220&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10780/",
+      "note": "第八张单曲第一轨，按四人和鏡音レン的发行版录音定时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-374_チームメイト.m4a",
+      "note": "序唱等人声抬棒，钢琴过门后进第一组十四声里跳。第一轮副歌的「ほどけない」跨进间奏，第二组少两声。末轮独唱后再起，尾奏不追最后的单击。各组里跳为本站编排。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/15421076",
+      "note": "核对开场「楽しもう」、两轮「楽しめ」和桥段到末副歌的次序。"
+    }
+  ]
+}

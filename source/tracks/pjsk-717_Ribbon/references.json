@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-717",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV15te8zLELc/",
+  "lyrics": "https://lrclib.net/api/get/25044542",
+  "draft": [
+    {
+      "id": "mv",
+      "url": "https://www.youtube.com/watch?v=_a-eNWjvw1g",
+      "note": "核对 sabio 原作及重音テト（Synthesizer V）歌唱，歌词服务仅到整秒，重新按录音细定。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-717_Ribbon.m4a",
+      "note": "「きっと」前吸气不挥，第一段随和弦缓抬。首轮和末轮副歌都等噪声切开后再起，桥段的游戏音效不作喊词。末句「一つずつ」后乐队突然收住，清唱的「外してゆく」不挥。"
+    }
+  ]
+}

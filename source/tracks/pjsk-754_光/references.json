@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-754",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1XmNR64E8Z/",
+  "lyrics": "https://ameblo.jp/kamitukayoriko/entry-12972264901.html",
+  "draft": [
+    {
+      "id": "mv",
+      "url": "https://www.youtube.com/watch?v=7xrmpZ_L0-0",
+      "note": "按水野あつ作曲、25時、ナイトコードで。与 MEIKO 合唱的完整 2DMV 核对阵容、曲长和演唱顺序。"
+    },
+    {
+      "id": "author",
+      "url": "https://www.youtube.com/watch?v=G9Qs6ljjHVo",
+      "note": "核对作者公布的日文原词，第二轮 MEIKO 唱「擦り切れるほど」，分声整理把首字误作「振」。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-754_光.m4a",
+      "note": "逐行对齐 2DMV 的独唱和合唱。第一间奏开头编排八声里跳，第二轮只取七声，转折后跟弦乐前挥。「僕らは一つだ」前后收棒，等全员合唱再起，尾奏随鼓花停。"
+    }
+  ]
+}

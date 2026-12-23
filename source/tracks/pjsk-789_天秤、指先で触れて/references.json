@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-789",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1yQu86HER6/",
+  "lyrics": "https://utaten.com/lyric/mi26082401/",
+  "draft": [
+    {
+      "id": "mv",
+      "url": "https://www.4gamer.net/games/476/G047609/20260810002/",
+      "note": "核对鏡音リン参加的完整 SEKAI 版 2DMV。"
+    },
+    {
+      "id": "word",
+      "url": "https://www.youtube.com/watch?v=MSVNeSQQMMY",
+      "note": "核对词作者公开文本的两个セカイ和末句，时间只按组合版实测。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-789_天秤、指先で触れて.m4a",
+      "note": "四下短击后从吉他进入，贝斯转折处先收。第二轮预副歌比第一轮多出几句。第二次间奏保留铃响前后的空拍，桥段重音后随リン独唱上抬。末副歌「流れのままに」先清唱，等全团再入才快挥。最后「よかったんだよ」停棒听完。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-181",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1hy4y1B7S4/?p=19",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2111988589&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10749/",
+      "note": "核对 SEKAI ALBUM vol.2 的合唱阵容。采用朝比奈まふゆ、東雲絵名和初音ミク三人全曲。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-181_愛して愛して愛して.m4a",
+      "note": "按三拍分组听八音盒与鼓组。首轮「愛して」接合奏，第二轮三次同词下方只剩稀疏伴奏，分两句抬棒。末轮恢复律动，最后一次「幸せなの」单独起落，收在下滑音前。"
+    }
+  ]
+}

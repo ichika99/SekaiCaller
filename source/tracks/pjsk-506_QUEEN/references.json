@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-506",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Qk4y1H7h5/?p=58",
+  "lyrics": "https://lrclib.net/api/get/34958677",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10895/",
+      "note": "对照 SEKAI ALBUM vol.3 的 QUEEN，与同作者的 KING 分开定时。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12865092481.html",
+      "note": "鳳えむ、草薙寧々与 MEIKO 版，两轮ランベリック的换人不同。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-506_QUEEN.m4a",
+      "note": "弱起先让出吸气。复听两轮ランベリック前的四音人声，按各行起声跟唱，保留后面的角色接词。过门收手，末段器乐跟回逐拍重音，到结尾鼓花收住。"
+    }
+  ]
+}

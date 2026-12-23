@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-169",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122286004",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122286004&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10753/",
+      "note": "核对 SEKAI ALBUM vol.2 收录曲《少女レイ》所用的桐谷遥、日野森雫与初音ミク版。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-169_少女レイ.m4a",
+      "note": "开头等笑声与环境声过去再起挥，副歌用 150 BPM 跟底鼓。第二轮「青空」收住后，给列车声和独白留白，尾奏转轻再收棒。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/21547048",
+      "note": "交叉核对「君は友達」的独白与最后一次「繰り返す」和尾句。"
+    }
+  ]
+}

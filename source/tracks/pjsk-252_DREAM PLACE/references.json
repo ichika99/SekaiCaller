@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-252",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2075574000",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2075574000&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10683/",
+      "note": "核对第六张单曲第一轨的完整演唱，使用 MORE MORE JUMP！与 MEIKO 的五人版。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "采用民间整理的两处 Hey! 和两轮 B 段句末拍手位置，按唱片复核间隔。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-252_DREAM PLACE.m4a",
+      "note": "按 136 BPM 量取，两轮 B 段先接 Hey!，再在四处句尾各留一掌。首段、第二段和尾段电子过门各排十二声里跳，低音退出即收，掌数和里跳属本站编排。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/18175623",
+      "note": "校对弱副歌缩短的两句和最后一轮「もっと」后的续句。"
+    }
+  ]
+}

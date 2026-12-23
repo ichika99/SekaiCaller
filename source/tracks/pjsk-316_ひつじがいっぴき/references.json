@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-316",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2091876014",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2091876014&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10694/",
+      "note": "第 7 张单曲首轨，与 MEIKO 合唱。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12837075442.html",
+      "note": "核对四次「あっそ」逐渐加人的顺序及三轮「姑息」「孤独」「徒党」差词。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-316_ひつじがいっぴき.m4a",
+      "note": "开头和 138 秒附近的处理人声采样按器乐过门定位。第二段抽掉持棒动作，四次「あっそ」按相隔 2.4 秒起声，留出其间的低鼓。末轮让出短促猫叫再起，最后一字拉长时停手。"
+    }
+  ]
+}

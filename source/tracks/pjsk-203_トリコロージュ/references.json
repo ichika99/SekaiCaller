@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-203",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1hy4y1B7S4/?p=21",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2034869322&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10623/",
+      "note": "第四张单曲第二轨，采用四人与初音ミク合唱的完整录音。保留序唱后的音效与最后一句独唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-203_トリコロージュ.m4a",
+      "note": "按 130 BPM 核对器乐反拍。两次间奏的合成器旋律和鼓组相同，复听后第二次也给里跳。过门、两次间奏和尾奏分别编排十五、十三、十三、十二声，收在「あなたも」前。"
+    }
+  ]
+}

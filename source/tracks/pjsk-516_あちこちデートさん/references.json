@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-516",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1iz421d77h/",
+  "lyrics": "https://linkco.re/eh6yprqh/songs/2735068/lyrics?lang=ja",
+  "draft": [
+    {
+      "id": "words",
+      "url": "https://note.com/ogatadagashi/n/n68ead94a811d",
+      "note": "对照作者公开的めろう版歌词，末尾「合言葉」只唱一次。"
+    },
+    {
+      "id": "mv",
+      "url": "https://www.nicovideo.jp/watch/sm43431860",
+      "note": "核对原作投稿编号、演唱和间奏，按同版 MV 音轨重新逐行定时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-516_あちこちデートさん.m4a",
+      "note": "口哨起先跟正拍，鼓组加入后换里打。首轮清唱式列举和后面有鼓的两轮手势不同。第二次间奏随吉他加密，管乐接回时放宽。最后一次「次は」前有环境声，等鼓组再入。散唱后只跟尾句起落，不补拍手。"
+    }
+  ]
+}

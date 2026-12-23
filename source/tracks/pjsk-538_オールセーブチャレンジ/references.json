@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-538",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Qk4y1H7h5/?p=69",
+  "lyrics": "https://lrclib.net/api/get/39033816",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10949/",
+      "note": "第 11 张单曲第 2 轨，核实 KAITO 与四人合唱的全长版。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12902025081.html",
+      "note": "对照分声表校正「恋の完成」「意志を」和末段的断句。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-538_オールセーブチャレンジ.m4a",
+      "note": "开头人声实起约 0.53 秒。前奏 171 BPM 的低鼓进入后编排十四次里跳，到 24.057 秒停喊。第二轮转入抽薄的独唱，末段密集低鼓从 141.956 秒恢复，最后一击后只留弦乐余响。"
+    }
+  ]
+}

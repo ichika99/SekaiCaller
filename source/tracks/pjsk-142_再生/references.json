@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-142",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1hy4y1B7S4/?p=27",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1988508926&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10581/",
+      "note": "第三张单曲第二轨。按含鏡音リン的五人完整录音复核钢琴引子和第三轮弱唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-142_再生.m4a",
+      "note": "开头和两轮主歌随钢琴分句起落。首轮「何故か寂しくなる」提前抽薄，第二轮后仍有器乐拍子。弱唱后在 227.913 秒接回前挥，末句放慢收棒。"
+    }
+  ]
+}

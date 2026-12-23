@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-361",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2140443073",
+  "lyrics": "https://lrclib.net/api/get/23634524",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10897/",
+      "note": "依据 SEKAI ALBUM vol.3 首曲及单曲署名核对 MORE MORE JUMP！与 MEIKO 五人版。实际使用同阵容单曲全长录音。"
+    },
+    {
+      "id": "words",
+      "url": "https://music.163.com/api/song/lyric?id=2140443073&lv=-1",
+      "note": "逐轮比对「きゅう」「ぎゅう」「ちゅう」与第二轮「ちゃんと」。该时间表落后，改按同录音 LRCLIB 分行。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-361_きゅうくらりん.m4a",
+      "note": "以 110 BPM 的半速脉冲跟切分。开场滚奏后再入，第二段「どうする？」和末句「ちゅうぶらりん」让出停顿，间奏不跟失谐采样喊。"
+    }
+  ]
+}

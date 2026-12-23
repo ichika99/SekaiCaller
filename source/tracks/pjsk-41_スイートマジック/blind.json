@@ -1,0 +1,371 @@
+{
+  "sections": [
+    {
+      "at": 0.33,
+      "name": "前奏"
+    },
+    {
+      "at": 2.264,
+      "name": "前奏合唱"
+    },
+    {
+      "at": 10.066,
+      "name": "前奏后半"
+    },
+    {
+      "at": 25.85,
+      "name": "主歌 A1"
+    },
+    {
+      "at": 56.77,
+      "name": "预副歌 B1"
+    },
+    {
+      "at": 72.527,
+      "name": "过门 1"
+    },
+    {
+      "at": 76.39,
+      "name": "副歌 C1"
+    },
+    {
+      "at": 92.095,
+      "name": "间奏"
+    },
+    {
+      "at": 99.852,
+      "name": "吉他间奏"
+    },
+    {
+      "at": 115.544,
+      "name": "合唱间奏"
+    },
+    {
+      "at": 130.88,
+      "name": "桥段"
+    },
+    {
+      "at": 146.611,
+      "name": "过门 2"
+    },
+    {
+      "at": 154.42,
+      "name": "末副歌"
+    },
+    {
+      "at": 178.216,
+      "name": "尾声合唱"
+    }
+  ],
+  "cues": [
+    {
+      "line": 2.264,
+      "kind": "hit",
+      "label": "里打",
+      "at": 2.796,
+      "end": 10.038
+    },
+    {
+      "line": 10.066,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 10.113,
+      "end": 25.636
+    },
+    {
+      "line": 25.85,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 25.723,
+      "end": 41.296
+    },
+    {
+      "line": 41.45,
+      "kind": "hit",
+      "label": "里打",
+      "at": 41.816,
+      "end": 56.755
+    },
+    {
+      "line": 56.77,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 56.94,
+      "end": 72.168
+    },
+    {
+      "line": 72.527,
+      "kind": "hit",
+      "label": "里打",
+      "at": 73.038,
+      "end": 76.268
+    },
+    {
+      "line": 76.39,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 76.458,
+      "end": 91.983
+    },
+    {
+      "line": 76.39,
+      "kind": "reply",
+      "label": "ハイ",
+      "at": 76.899,
+      "end": 77.185,
+      "hits": [
+        76.899
+      ]
+    },
+    {
+      "line": 76.39,
+      "kind": "reply",
+      "label": "ハイ",
+      "at": 78.859,
+      "end": 79.145,
+      "hits": [
+        78.859
+      ]
+    },
+    {
+      "line": 76.39,
+      "kind": "reply",
+      "label": "ハイ",
+      "at": 80.81,
+      "end": 81.096,
+      "hits": [
+        80.81
+      ]
+    },
+    {
+      "line": 81.18,
+      "kind": "reply",
+      "label": "ハイ",
+      "at": 84.7,
+      "end": 84.986,
+      "hits": [
+        84.7
+      ]
+    },
+    {
+      "line": 84.96,
+      "kind": "reply",
+      "label": "ハイ",
+      "at": 86.641,
+      "end": 86.927,
+      "hits": [
+        86.641
+      ]
+    },
+    {
+      "line": 84.96,
+      "kind": "reply",
+      "label": "ハイ",
+      "at": 88.592,
+      "end": 88.878,
+      "hits": [
+        88.592
+      ]
+    },
+    {
+      "line": 92.095,
+      "kind": "hit",
+      "label": "里打",
+      "at": 92.555,
+      "end": 99.69
+    },
+    {
+      "line": 99.852,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 99.87,
+      "end": 115.319
+    },
+    {
+      "line": 115.544,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 115.484,
+      "end": 129.11
+    },
+    {
+      "line": 115.544,
+      "kind": "sing",
+      "label": "Sweetie, sweetie, sweetie, magical!",
+      "at": 115.576,
+      "end": 119.164
+    },
+    {
+      "line": 119.457,
+      "kind": "sing",
+      "label": "Sweetie, sweetie, sweetie, yeah, yeah!",
+      "at": 119.489,
+      "end": 122.84
+    },
+    {
+      "line": 123.361,
+      "kind": "sing",
+      "label": "Sweetie, sweetie, sweetie, magical!",
+      "at": 123.393,
+      "end": 126.981
+    },
+    {
+      "line": 130.88,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 131.094,
+      "end": 146.56
+    },
+    {
+      "line": 146.611,
+      "kind": "hit",
+      "label": "里打",
+      "at": 147.174,
+      "end": 154.301
+    },
+    {
+      "line": 154.42,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 154.504,
+      "end": 162.185
+    },
+    {
+      "line": 159.1,
+      "kind": "reply",
+      "label": "ハイ",
+      "at": 162.754,
+      "end": 163.04,
+      "hits": [
+        162.754
+      ]
+    },
+    {
+      "line": 162.89,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 162.798,
+      "end": 178.116
+    },
+    {
+      "line": 162.89,
+      "kind": "reply",
+      "label": "ハイ",
+      "at": 164.704,
+      "end": 164.99,
+      "hits": [
+        164.704
+      ]
+    },
+    {
+      "line": 162.89,
+      "kind": "reply",
+      "label": "ハイ",
+      "at": 166.66,
+      "end": 166.946,
+      "hits": [
+        166.66
+      ]
+    },
+    {
+      "line": 166.81,
+      "kind": "reply",
+      "label": "ハイ",
+      "at": 170.536,
+      "end": 170.822,
+      "hits": [
+        170.536
+      ]
+    },
+    {
+      "line": 170.8,
+      "kind": "reply",
+      "label": "ハイ",
+      "at": 172.506,
+      "end": 172.792,
+      "hits": [
+        172.506
+      ]
+    },
+    {
+      "line": 170.8,
+      "kind": "reply",
+      "label": "ハイ",
+      "at": 174.464,
+      "end": 174.75,
+      "hits": [
+        174.464
+      ]
+    },
+    {
+      "line": 178.216,
+      "kind": "sing",
+      "label": "Sweetie, sweetie, sweetie, magical!",
+      "at": 178.248,
+      "end": 181.836
+    },
+    {
+      "line": 178.216,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 178.416,
+      "end": 193.46
+    },
+    {
+      "line": 182.115,
+      "kind": "sing",
+      "label": "Sweetie, sweetie, sweetie, yeah, yeah!",
+      "at": 182.147,
+      "end": 185.498
+    },
+    {
+      "line": 186.017,
+      "kind": "sing",
+      "label": "Sweetie, sweetie, sweetie, magical!",
+      "at": 186.049,
+      "end": 189.637
+    },
+    {
+      "line": 189.929,
+      "kind": "sing",
+      "label": "Sweetie, sweetie, sweetie, yeah, yeah!",
+      "at": 189.961,
+      "end": 193.312
+    },
+    {
+      "line": 193.83,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 193.538,
+      "end": 209.425
+    },
+    {
+      "line": 193.83,
+      "kind": "sing",
+      "label": "Sweetie, sweetie, sweetie, magical!",
+      "at": 193.862,
+      "end": 197.45
+    },
+    {
+      "line": 197.734,
+      "kind": "sing",
+      "label": "Sweetie, sweetie, sweetie, yeah, yeah!",
+      "at": 197.766,
+      "end": 201.117
+    },
+    {
+      "line": 201.64,
+      "kind": "sing",
+      "label": "Sweetie, sweetie, sweetie, magical!",
+      "at": 201.672,
+      "end": 205.26
+    },
+    {
+      "line": 205.53,
+      "kind": "sing",
+      "label": "Sweetie, sweetie, sweetie, yeah, yeah!",
+      "at": 205.562,
+      "end": 208.913
+    }
+  ]
+}

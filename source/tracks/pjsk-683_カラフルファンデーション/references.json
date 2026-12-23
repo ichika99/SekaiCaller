@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-683",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1gQwiz3ELP/",
+  "lyrics": "https://utaten.com/lyric/mi26031953/",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-11062/",
+      "note": "第十四张单曲第一轨，按 MORE MORE JUMP！与 KAITO 的完整动画 MV 定时。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/kamitukayoriko/entry-12959297143.html",
+      "note": "按分声核对开头愛莉和 KAITO 的接唱，间奏英语由五人版 MV 的侧声道复核。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-683_カラフルファンデーション.m4a",
+      "note": "用 168 BPM 的半速听感跟钢琴和鼓组。开头等鼓花，间奏英语为背唱，短停后转独唱。末句「未来を」随长音收起，尾部断奏不补喊。"
+    }
+  ]
+}

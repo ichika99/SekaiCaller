@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-760",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Qk4y1H7h5/?p=83",
+  "lyrics": "https://ameblo.jp/kamitukayoriko/entry-12970254537.html",
+  "draft": [
+    {
+      "id": "mv",
+      "url": "https://www.youtube.com/watch?v=erMpHZQVcF8",
+      "note": "核对四人与鏡音レン合唱的完整 2DMV、变速段和失真尾奏。"
+    },
+    {
+      "id": "call",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "根据民间整理回听首轮三个「僕だ」和末段两组无词合唱，具体分句以录音为准。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-760_オールイン・ワン.m4a",
+      "note": "从 2.074 秒齐唱起手。开场人声与主歌之间保留过门，电子间奏收在鼓花之前。末轮由「そうだ」接齐唱，两组 wo 各分两次起声，留出最后的停顿和延音。"
+    }
+  ]
+}

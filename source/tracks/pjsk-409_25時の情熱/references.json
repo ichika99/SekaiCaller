@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-409",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2114394281",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2114394281&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10781/",
+      "note": "核对第八张单曲第二轨与先行公开的同版全长录音，四人与 KAITO 合唱，保留末尾渐隐。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-409_25時の情熱.m4a",
+      "note": "先让出独唱的吸气。第一轮副歌之后合奏持续加密，间奏用快挥，到「世界が」换回前挥。「いつか歩く」一段按两句抬棒，末副歌后单列标题句，随伴奏渐弱收势。"
+    }
+  ]
+}

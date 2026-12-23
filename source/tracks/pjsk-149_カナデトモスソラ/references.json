@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-149",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1hy4y1B7S4/?p=26",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1988508925&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10581/",
+      "note": "第三张单曲第一轨。采用四人与巡音ルカ的完整录音，保留开篇的环境声。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-149_カナデトモスソラ.m4a",
+      "note": "环境声后从钢琴正拍抬棒。两声「まだ」随角色分声保留。间奏后半跟电子节奏前挥，弱唱先收小，末轮等鼓花过去再快挥。最后八句回到前挥。"
+    }
+  ]
+}

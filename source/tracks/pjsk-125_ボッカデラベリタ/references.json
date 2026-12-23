@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-125",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1935705488",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1935705488&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10495/",
+      "note": "核对 SEKAI ALBUM vol.1 第八轨，采用朝比奈まふゆ和暁山瑞希的全长双人版。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-125_ボッカデラベリタ.m4a",
+      "note": "按半速听感对齐两处短过门和尾奏的反拍，分别编排七、七、十五声里跳。第二次副歌后的长间奏有碎拍和音色变化，先前挥再加速。「はい」是双人唱词，未加答声。"
+    }
+  ]
+}

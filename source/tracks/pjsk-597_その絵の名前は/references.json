@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-597",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=3449226051",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3449226051&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-11039/",
+      "note": "核对第十三张单曲第一轨，采用四人与初音ミク的录音室全曲。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-597_その絵の名前は.m4a",
+      "note": "开头先让钢琴和第一字进入。两轮副歌按鼓组推进快挥，第二轮后接较长的器乐。末段「未来」之后多出一段延伸，最后一句随长音收棒，尾响不续拍。"
+    }
+  ]
+}

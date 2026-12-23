@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-421",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2132947345",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2132947345&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10784/",
+      "note": "第 8 张单曲第 2 轨，巡音ルカ与 Vivid BAD SQUAD。按本文件鼓组和开头静默校时。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12844883723.html",
+      "note": "核对全员 Hey 的位置，拆开上一行括号与下一句领唱。"
+    },
+    {
+      "id": "call",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "按民间笔记复核每轮三声、空一组、再三声的结构。Clap back 只跟词。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-421_CR詠ZY.m4a",
+      "note": "开场齐声在 23.602 秒。三轮各六声，首声分别为 51.170、104.271、143.612 秒，给 ride on 留出空拍。尾奏只有鼓点，最后一下后停手。"
+    }
+  ]
+}

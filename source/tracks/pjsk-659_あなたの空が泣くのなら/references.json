@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-659",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=3424343115",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3424343115&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-11035/",
+      "note": "核对第 13 张单曲第一轨。练习用 MEIKO 与四名团员合唱的完整发行版。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-659_あなたの空が泣くのなら.m4a",
+      "note": "先听呼吸和首句，钢琴段用抬棒，节拍进入后按半速前挥。三轮副歌均给第一句的弱起留空，最后一次「はんぶんに」收束后只听琴尾。"
+    }
+  ]
+}

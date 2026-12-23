@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-537",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1EDuc68E99/",
+  "lyrics": "https://lrclib.net/api/get/11951624",
+  "draft": [
+    {
+      "id": "mv",
+      "url": "https://www.youtube.com/watch?v=bqXIwutzqUA",
+      "note": "采用 Vivid BAD SQUAD 与初音ミク的完整 2DMV，开头保留拨弦，第二段和桥段均完整。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12893741309.html",
+      "note": "用同阵容分声表交叉核对第一段、桥段和尾句。原曲同步词只取文本，重听第二轮并按 MV 重定全部起唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-537_花に風.m4a",
+      "note": "拨弦后 6.538 秒随鼓加快。两轮停顿后先让出吸气，末轮「行かないで」由独唱起头，等齐唱回来再起挥。尾奏的吉他回到开头动机，终击后收手。"
+    }
+  ]
+}

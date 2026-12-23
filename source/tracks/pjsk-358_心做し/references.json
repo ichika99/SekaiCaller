@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-358",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2702706952",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2702706952&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10893/",
+      "note": "核对 SEKAI ALBUM vol.3 的曲目与阵容，采用宵崎奏、朝比奈まふゆ和鏡音レン合唱版。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-358_心做し.m4a",
+      "note": "首段钢琴与弦乐拉开后再接前挥。第二次「僕の心臓は」后转为弱唱，两句一抬，在「独りにしないで」前收势，到合奏重入再挥。尾声给鏡音レン的回答留白。"
+    }
+  ]
+}

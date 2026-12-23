@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-2",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1946819306",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1946819306&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10497/",
+      "note": "核准一歌与初音ミク的 SEKAI ALBUM vol.1 翻唱。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12757540018.html",
+      "note": "对照两位主唱的换人和尾句，按录音补齐「信者」「Selfy」「ベイビー」等反复。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-2_ロキ.m4a",
+      "note": "片头鼓花后接八声 Woo。用第一轮抽薄的「信者」核对掌声，45.790 至 54.590 秒间隔两拍，第二轮低鼓加密处改里打。三轮只跟两声 Don’t Stop，桥段四声「は？」留给角色。尾奏在连续重击后收棒，弦响留白。"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-497",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2677085202",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2677085202&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10882/",
+      "note": "第 10 张单曲首轨，采用巡音ルカ与四人版。"
+    },
+    {
+      "id": "call",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "核实第一段的两声回应以及第二轮和末轮的 oh 合唱，按实际演唱拆分。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/33996202",
+      "note": "补齐开头的 Yeah、两次副歌前的短声和间奏叠唱，校对延长音。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-497_烈火.m4a",
+      "note": "前奏等第一下合成器强音起手。两轮 Oh 合唱按乐句跟唱，间奏只跟最清楚的第一句，后续留给高音独唱。末尾低鼓结束后让出混响。"
+    }
+  ]
+}

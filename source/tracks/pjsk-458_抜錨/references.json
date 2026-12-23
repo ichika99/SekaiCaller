@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-458",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2714331380",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2714331380&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10899/",
+      "note": "核对 SEKAI ALBUM vol.3 的 Leo/need 与巡音ルカ合唱版。"
+    },
+    {
+      "id": "text",
+      "url": "https://www.uta-net.com/song/375825/",
+      "note": "核对汉字与读音，歌词去除重复显示的注音。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-458_抜錨.m4a",
+      "note": "从第一击低音开始快挥。主歌切换到较疏的反拍，预副歌随「船よ」「羽よ」恢复正拍。副歌后「羽よ　花よ」唱到长音落下，第二次间奏先跟切分，旋律展开后再加密。尾奏末次齐停后不追余音。"
+    }
+  ]
+}

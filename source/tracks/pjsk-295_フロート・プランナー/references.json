@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-295",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2075568468",
+  "lyrics": "https://lrclib.net/api/get/21232546",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10683/",
+      "note": "核对第六张单曲第二轨，选四人和鏡音リン的全曲。"
+    },
+    {
+      "id": "words",
+      "url": "https://music.163.com/api/song/lyric?id=2075568468&lv=-1",
+      "note": "按日文行词复核「焦りだしてる」和「ハッとする」，副歌后不省略各轮フロート及 La-la-la。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "据民间整理查序唱的四句拍手、BPM 回声和两次「せーの」。具体掌数和跟唱为本站安排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-295_フロート・プランナー.m4a",
+      "note": "起拍先让出数词，侧声道可辨 7.29、7.51 秒的双掌和 15.11 秒的收掌。BPM 只答回声，两个 JUMP 跟在「ほら」后。末轮 Melody 后的高音留在歌词里。"
+    }
+  ]
+}

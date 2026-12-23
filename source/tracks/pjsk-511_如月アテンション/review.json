@@ -1,0 +1,16 @@
+{
+  "draftSha256": "2b36013e4ff3a697dca7bec1541d3df942b18a0c3945b8323ca5399bf46bae1f",
+  "changes": [
+    {
+      "at": 246.507,
+      "kind": "jump",
+      "set": {
+        "end": 253.674
+      },
+      "basis": "尾奏最后一次 Hai 后给下一组断奏留出换手时间。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

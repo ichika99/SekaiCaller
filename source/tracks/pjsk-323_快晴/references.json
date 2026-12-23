@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-323",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122283436",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122283436&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10757/",
+      "note": "按 SEKAI ALBUM vol.2 的常规演唱曲核定。电影版另有发行，此处保留将近一分钟的器乐开场。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-323_快晴.m4a",
+      "note": "开头军鼓后先跟吉他快挥。前奏后半按吉他三次起句编排里跳，分别十六、十五、十四声。间奏的两句各十五、十四声，最后的停顿让出人声弱起。「泣いていたって」处节奏拉宽，末副歌恢复快挥。尾奏跟长吉他线，两百五十二秒后放下。"
+    }
+  ]
+}

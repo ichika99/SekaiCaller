@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-549",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2690902321",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2690902321&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10885/",
+      "note": "核对第十张单曲第二轨，使用四人与 KAITO 的完整演唱，保留末句后密集鼓组和收尾短音。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-549_化けの花.m4a",
+      "note": "三段器乐以 180 BPM 的反拍各编排十五次上击，截在短音及滚奏前。末轮「見ないで」先随薄声部抬棒，鼓组回来后加速。「そばに居て」和「あー もういいや」留给独唱。"
+    }
+  ]
+}

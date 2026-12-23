@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-97",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1920971819",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1920971819&lv=-1&yv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10460/",
+      "note": "选第 2 张单曲第一轨的五人歌唱版，核实第三轨为伴奏。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12757373111.html",
+      "note": "对照初音ミク与四位成员的段落次序，末句反复按实唱展开。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-97_霽れを待つ.m4a",
+      "note": "开头让出短促吉他引子，1.180 秒开始十四次里跳。两段「私だけ」均唱四遍。间奏里跳分两句，各十五声，句末空一击。弱副歌前半低音退出，顺着旋律缓抬。末段吉他独奏快挥至齐奏重音，长余响留白。"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-386",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Qk4y1H7h5/?p=44",
+  "lyrics": "https://lrclib.net/api/get/15914339",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10783/",
+      "note": "第 8 张单曲第 1 轨，与 MEIKO 合唱。含开场独唱、两段对白及尾声。"
+    },
+    {
+      "id": "call",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "用民间整理定位两处启程接词、三轮短答和尾声。保留「いっせーの！」领词。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-386_キラピピ★キラピカ.m4a",
+      "note": "开头第二次「心で」另分一行，逐一核对 66.747、132.737、187.856 秒三处「ピ！」和各自的「カ！」。尾声独唱标题词后接「じゃかじゃん！」，没有第四组短答。"
+    }
+  ]
+}

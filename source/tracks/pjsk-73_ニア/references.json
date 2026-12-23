@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-73",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1924741882",
+  "lyrics": "https://lrclib.net/api/get/22965585",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10493/",
+      "note": "核对 SEKAI ALBUM vol.1 收录版，采用花里みのり、桐谷遥与初音ミク的合唱。"
+    },
+    {
+      "id": "words",
+      "url": "https://music.163.com/api/song/lyric?id=1924741882&lv=-1",
+      "note": "对照「だけど」和第二轮副歌换词。英语人声按含分声的全曲词与录音补齐。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-73_ニア.m4a",
+      "note": "128 BPM。首句随钢琴抬棒，第二问才跟低鼓。三处 Hello 保留问句，尾声换为 I love you，末轮放下后听钢琴余韵。"
+    }
+  ]
+}

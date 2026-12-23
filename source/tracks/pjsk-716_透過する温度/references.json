@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-716",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=3442985557",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3442985557&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-11038/",
+      "note": "第 13 张单曲第 2 轨，核对四人和 KAITO 的正式录音。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12957661710.html",
+      "note": "核对开场的分声与末段主歌再现，去掉「揺蕩って」行重复的读音。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-716_透過する温度.m4a",
+      "note": "以 0.45 秒键盘起音和 2.15 秒弱起分开定时，200 BPM 细拍按半速体感挥棒。桥段滚鼓后让出空拍，「ねえ」起缓抬，尾奏在末次切分后收。"
+    }
+  ]
+}

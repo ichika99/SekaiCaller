@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-41",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Qk4y1H7h5/?p=2",
+  "lyrics": "https://lrclib.net/api/get/5178541",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10491/",
+      "note": "SEKAI ALBUM vol.1 第 1 轨，核对四人与鏡音リン的全曲。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12729853307.html",
+      "note": "对照角色分句，补回前后拟声段、间奏和尾声的 Sweetie 轮次。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-41_スイートマジック.m4a",
+      "note": "起手等开头鼓花结束，123 BPM 的副歌短喊按原混音逐声定位。末副歌前两句暂缓，162.754 秒才接回第一声。间奏第四句收短，尾声八句到最后一对 yeah 收势。"
+    }
+  ]
+}

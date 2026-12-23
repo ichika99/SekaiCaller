@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-107",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1924741068",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1924741068&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10493/",
+      "note": "首张 SEKAI ALBUM 收录的花里みのり、日野森雫与初音ミク版。排除两条独唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-107_ミルククラウン・オン・ソーネチカ.m4a",
+      "note": "以开头键盘的切分和 7.91 秒起的低鼓分两段起挥，鼓花过后排十四声里跳。第二轮和间奏重新定相，末轮收在键盘独奏前。里跳属本站编排。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/22989996",
+      "note": "对照两轮「放り出したって」及终句，分别保留「愛を説いて」「愛の教典」的换词。"
+    }
+  ]
+}

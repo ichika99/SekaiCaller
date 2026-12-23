@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-511",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2713560381",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2713560381&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10897/",
+      "note": "核实 SEKAI ALBUM vol.3 第十一轨的四人和巡音ルカ版本。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-511_如月アテンション.m4a",
+      "note": "开头侧声道可分出七组「两掌紧邻，再一掌」，9.035 秒收手给滚奏。第二轮主歌起句只有人声和轻伴奏，不复制三连掌。首间奏与尾奏按 190 BPM 编排里跳，吉他独奏留给前挥。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/26817382",
+      "note": "对照四次 Wow 和末轮「奪っちゃうよ」的重复，保留人声开头。"
+    }
+  ]
+}

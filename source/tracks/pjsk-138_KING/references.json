@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-138",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Qk4y1H7h5/?p=15",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1919135177&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10491/",
+      "note": "SEKAI ALBUM vol.1 第 10 轨是天馬司、神代類二人版。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-138_KING.m4a",
+      "note": "开场单音之后才有连续低鼓，166 BPM 的里跳从 3.612 秒起排十四声，给人声弱起留出空拍。核对两段标题句分别两遍和三遍，末轮尾奏单独收回前挥，里跳属于练习编排。"
+    }
+  ]
+}

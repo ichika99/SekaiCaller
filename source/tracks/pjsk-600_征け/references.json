@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-600",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Qk4y1H7h5/?p=76",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3431591943&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-11037/",
+      "note": "第 13 张单曲首轨，核对鏡音リン与四人版，按所取完整 MV 的片头重定时间。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12950027661.html",
+      "note": "核对「世界」的唱法与两轮结句。第一轮五声，末轮分四、四、五三组。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-600_征け.m4a",
+      "note": "首句约 3.23 秒，原同步词早约 1.29 秒。中段轻声与停顿前收手，后半随速度变化另量，末轮从 163.57 秒跟唱，终击后不再挥。"
+    }
+  ]
+}

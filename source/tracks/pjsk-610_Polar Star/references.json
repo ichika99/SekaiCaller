@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-610",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=3424345863",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3424345863&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-11035/",
+      "note": "核实第十三张单曲第二轨，使用 MORE MORE JUMP！与鏡音レン的完整录音。"
+    },
+    {
+      "id": "guide",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "仅用于定位两轮副歌各两处短答。该文每组列三个 MORE，与唱片分声不同，按录音核数。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-610_Polar Star.m4a",
+      "note": "左右差分并对照四组原唱，前四声间隔约半秒，最后 JUMP 只隔一拍。按录音保留四个 MORE，接声和手势是本站练习编排。末轮有多出的「舞台へ」，尾句等最后单击前收手。"
+    }
+  ]
+}

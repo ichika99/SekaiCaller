@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-148",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=34",
+  "lyrics": "https://ameblo.jp/prsk-utwr/entry-12758409945.html",
+  "draft": [
+    {
+      "id": "mv",
+      "url": "https://www.youtube.com/watch?v=YkP0JMByjRM",
+      "note": "核实一歌与初音ミク双人完整 MV；保留末段乐队收声后的弦乐。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-148_ray.m4a",
+      "note": "按双人版交替起声定位，第一段随吉他逐步进拍。第二轮「理想で作った道を」低鼓抽空，改缓抬。只跟末轮二人合唱的「大丈夫だ」，末轮两次分开，第二次改随长句抬手。尾奏乐队与弦乐分段收势。"
+    }
+  ]
+}

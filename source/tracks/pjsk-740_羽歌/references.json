@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-740",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV16u4y6FEw4/",
+  "lyrics": "https://linkco.re/Gg58ZMsU/songs/4759749/lyrics?lang=ja",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-11065/",
+      "note": "核对第 14 张单曲的曲名和组合。"
+    },
+    {
+      "id": "mv",
+      "url": "https://www.youtube.com/watch?v=ssSYPUArrAY",
+      "note": "按 Vivid BAD SQUAD 与 KAITO 的正式完整 MV 确认全曲结构，作者版只作词文比对。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12975204730.html",
+      "note": "首段分声和第一轮副歌与 MV 对照，其余唱段按完整版补齐并独立定时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-740_羽歌.m4a",
+      "note": "从 1.93 秒首句入声后跟伴奏。第一轮后先听短暂的键盘，再跟弦乐进入间奏，95 秒起独唱缓抬。「全生命よ」停棒，不加答喊。尾句等长音收完再起，末击后留出余响。"
+    }
+  ]
+}
