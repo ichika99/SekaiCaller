@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-296",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1382508619",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1382508619&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-296_カンタレラ.m4a",
+      "note": "三拍按整小节推移，弦乐铺开后才跟双人主歌。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-296_カンタレラ.m4a",
+      "note": "末副歌由「仕掛ける」转向「捕まえて」，保持同一手势直到末句落下。"
+    }
+  ]
+}

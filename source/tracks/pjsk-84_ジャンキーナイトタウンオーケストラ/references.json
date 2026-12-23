@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-84",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1zJ411x7an/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1819447721&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-84_ジャンキーナイトタウンオーケストラ.m4a",
+      "note": "两轮主歌在四句之后有成组 Oh，跟原声同唱。"
+    },
+    {
+      "id": "guide",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/22.html",
+      "note": "仅用两轮主歌的 Oh 作落点线索。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-84_ジャンキーナイトタウンオーケストラ.m4a",
+      "note": "第二组比第一组换词，桥段先让出人声再接末副歌，最后一句后停。器乐里跳按本录音编排，0.996–13.406 秒 16 声、134.251–146.661 秒 16 声。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "draftSha256": "3d821c5bec73b83a3c803ecaef8a7c31d288878c5fdf27f174d0af8a776db63c",
+  "changes": [
+    {
+      "at": 1.816,
+      "kind": "tap",
+      "remove": true,
+      "basis": "开场孤立的铃音留白，等人声和节拍同进。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

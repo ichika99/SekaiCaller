@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-571",
+  "date": "2026-12-24",
+  "recording": "https://music.163.com/song?id=3379892564",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3379892564&lv=-1",
+  "draft": [
+    {
+      "id": "cast",
+      "url": "https://ameblo.jp/kokokororosekai2020/entry-12986038950.html",
+      "note": "核对 Parallel Paaaarty!!!! 的演唱阵容。"
+    },
+    {
+      "id": "mix",
+      "url": "assets/pjsk-571_偽物人間40号.m4a",
+      "note": "按双人唱答分开序唱、两轮副歌和桥段的弱唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-571_偽物人間40号.m4a",
+      "note": "低语前收手，最后一串「ジャンキー」让给两人，电子尾段只跟低音。"
+    }
+  ]
+}

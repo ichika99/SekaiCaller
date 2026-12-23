@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-165",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2007042322",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2007042322&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-165_そうだった！！.m4a",
+      "note": "等开场切分后再跟鼓，保留「じゃなくて」的顿挫。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-165_そうだった！！.m4a",
+      "note": "第二轮听完报幕再接独奏，两处题名都在主唱起句时跟唱。器乐里跳按本录音编排，5.871–13.996 秒 14 声、144.621–153.996 秒 16 声。"
+    }
+  ]
+}

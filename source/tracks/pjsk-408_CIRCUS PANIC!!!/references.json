@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-408",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2058897568",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2058897568&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-408_CIRCUS PANIC!!!.m4a",
+      "note": "开场报幕前只在低音稳定处上击，第一轮问候之后接 Show Time。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-408_CIRCUS PANIC!!!.m4a",
+      "note": "第二次报幕缩短，独奏留出前半里跳和后半前挥，尾奏减弱后停。器乐里跳按本录音编排，16.316–27.781 秒 14 声、93.976–105.431 秒 14 声、136.311–149.546 秒 16 声、210.436–223.701 秒 16 声。"
+    }
+  ]
+}

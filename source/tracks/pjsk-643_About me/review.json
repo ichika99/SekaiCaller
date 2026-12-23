@@ -1,0 +1,16 @@
+{
+  "draftSha256": "b1a6191594fc87fec801129bd9f9535f3bfaff37de273c076036bb87b293fbe7",
+  "changes": [
+    {
+      "at": 1.351,
+      "kind": "hit",
+      "set": {
+        "at": 2.468
+      },
+      "basis": "先让开鼓组的引拍，等贝斯落稳再里打。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

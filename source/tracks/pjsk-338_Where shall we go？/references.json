@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-338",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2634237156",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2634237156&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-338_Where shall we go？.m4a",
+      "note": "开头随和弦慢挥，问答句用里打，标题问句回到前挥。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-338_Where shall we go？.m4a",
+      "note": "三次英文问句都只唱题名，结尾拟声句顺后拍收住。"
+    }
+  ]
+}

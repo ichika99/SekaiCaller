@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-271",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=422132431",
+  "lyrics": "https://music.163.com/api/song/lyric?id=422132431&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-271_あったかいと.m4a",
+      "note": "先让过引子短停顿，每轮合声都等日文领句结束。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-271_あったかいと.m4a",
+      "note": "三轮各两处 oh，末轮多出一次题名收句，声音不延伸到最后。"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-601",
+  "date": "2026-12-24",
+  "recording": "https://music.163.com/song?id=3466864860",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3466864860&lv=-1",
+  "draft": [
+    {
+      "id": "cast",
+      "url": "https://ameblo.jp/kokokororosekai2020/entry-12986038950.html",
+      "note": "核对 AWAKE Real Pulse DAY 1 的演唱阵容。"
+    },
+    {
+      "id": "mix",
+      "url": "assets/pjsk-601_ルマ.m4a",
+      "note": "按现场双人版核对两次「愛を頂戴」与最后一次弱起，分开末段两轮。"
+    },
+    {
+      "id": "fest",
+      "url": "https://www.bilibili.com/video/BV1C3HL6qEHG/",
+      "note": "比对另一次感谢祭的片长与阵容，定时采用志歩、遥双人版。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-601_ルマ.m4a",
+      "note": "三次犬吠跟唱都在连打拟声之后，最后一处多唱一行再接。"
+    }
+  ]
+}

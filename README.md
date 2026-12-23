@@ -10,7 +10,9 @@
 
 在「应援教学」的「基础动作四拍示范」中，点「播放」跟着高亮列练习四拍动作，点「暂停」停在当前拍。
 
-Sekai Symphony 2021–2026 年的 20 场歌单中，131 首游戏歌曲均可练习。各场共用站内全曲，交响乐现场的编曲和长度可能不同。详见[练习版本说明](docs/03-assets.md#sekai-symphony)。
+曲库的 322 首游戏歌曲均已配齐 Call 本。其中 [16 首采用其他《世界计划》演唱阵容](docs/03-assets.md#现场演唱版与收录计划)，包括 10 首 CONNECT LIVE 跨团版和 6 首感谢祭声优现场版。
+
+[Sekai Symphony](docs/03-assets.md#sekai-symphony) 2021–2026 年的 20 场歌单收录 131 首游戏歌曲，[CONNECT LIVE](docs/03-assets.md#connect-live) 收录 212 首。各场共用站内全曲，现场的编曲、阵容和长度可能不同。
 
 ## 本地开发与调试
 

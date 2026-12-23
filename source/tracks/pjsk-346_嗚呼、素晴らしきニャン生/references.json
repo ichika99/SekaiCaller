@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-346",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2707003978",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2707003978&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-346_嗚呼、素晴らしきニャン生.m4a",
+      "note": "两只猫交替唱，主歌每两拍击一次，答句起势与第一轮分开。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-346_嗚呼、素晴らしきニャン生.m4a",
+      "note": "题名拟声只跟三次喵，结尾「待ってるから」后不再扩喊。"
+    }
+  ]
+}

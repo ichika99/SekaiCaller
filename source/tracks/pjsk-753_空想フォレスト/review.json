@@ -1,0 +1,16 @@
+{
+  "draftSha256": "0759b3d263bd51d9bef935c4b455370addec70a123d2bc6fbc2686d3edf02e0b",
+  "changes": [
+    {
+      "at": 247.15,
+      "kind": "raise",
+      "set": {
+        "at": 247.29
+      },
+      "basis": "等钢琴过门结束，末句清唱才开始缓抬。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-19",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1935705479",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1935705479&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-19_シャルル.m4a",
+      "note": "开头留给双人交替，吉他接入再前挥，桥段停顿后快挥。"
+    },
+    {
+      "id": "guide",
+      "url": "https://lrclib.net/api/get/32360101",
+      "note": "对照重复词及尾声文本，歌词时间按双人录音重定。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-19_シャルル.m4a",
+      "note": "最后一遍「否」后再唱两句，末句的告别独立收束。"
+    }
+  ]
+}

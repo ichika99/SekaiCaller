@@ -1,0 +1,16 @@
+{
+  "draftSha256": "7af542e10a84aa6b792bd2de99dac6d330b5fed5b554a67cd80d8108b9ee124a",
+  "changes": [
+    {
+      "at": 157.651,
+      "kind": "tap",
+      "set": {
+        "end": 167.13
+      },
+      "basis": "团奏结束在「落ちていく」之前还有独唱高音，稍早收住。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

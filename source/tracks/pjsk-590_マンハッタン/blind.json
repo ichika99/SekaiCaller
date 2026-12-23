@@ -1,0 +1,196 @@
+{
+  "sections": [
+    {
+      "at": 0,
+      "name": "前奏"
+    },
+    {
+      "at": 7.055,
+      "name": "前奏后半"
+    },
+    {
+      "at": 17.774,
+      "name": "主歌 A1"
+    },
+    {
+      "at": 38.457,
+      "name": "预副歌 B1"
+    },
+    {
+      "at": 52.114,
+      "name": "副歌 C1"
+    },
+    {
+      "at": 69.225,
+      "name": "主歌 A2"
+    },
+    {
+      "at": 89.419,
+      "name": "预副歌 B2"
+    },
+    {
+      "at": 117.269,
+      "name": "副歌 C2"
+    },
+    {
+      "at": 130.807,
+      "name": "尾声"
+    }
+  ],
+  "cues": [
+    {
+      "line": 0,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 0.863,
+      "end": 7.249
+    },
+    {
+      "line": 7.055,
+      "kind": "hit",
+      "label": "里打",
+      "at": 7.286,
+      "end": 17.535
+    },
+    {
+      "line": 17.774,
+      "kind": "hit",
+      "label": "里打",
+      "at": 17.571,
+      "end": 38.106
+    },
+    {
+      "line": 38.457,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 38.161,
+      "end": 51.821
+    },
+    {
+      "line": 52.114,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 51.851,
+      "end": 65.148
+    },
+    {
+      "line": 54.656,
+      "kind": "sing",
+      "label": "Disorder",
+      "at": 54.67,
+      "end": 55.27
+    },
+    {
+      "line": 58.049,
+      "kind": "sing",
+      "label": "Disorder",
+      "at": 58.08,
+      "end": 58.68
+    },
+    {
+      "line": 61.425,
+      "kind": "sing",
+      "label": "Disorder",
+      "at": 61.52,
+      "end": 62.11
+    },
+    {
+      "line": 64.858,
+      "kind": "sing",
+      "label": "Disorder",
+      "at": 64.93,
+      "end": 65.47
+    },
+    {
+      "line": 69.225,
+      "kind": "hit",
+      "label": "里打",
+      "at": 69.001,
+      "end": 89.535
+    },
+    {
+      "line": 89.419,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 89.601,
+      "end": 103.249
+    },
+    {
+      "line": 103.642,
+      "kind": "hit",
+      "label": "里打",
+      "at": 103.276,
+      "end": 116.963
+    },
+    {
+      "line": 117.269,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 117.006,
+      "end": 130.678
+    },
+    {
+      "line": 119.776,
+      "kind": "sing",
+      "label": "Disorder",
+      "at": 119.8,
+      "end": 120.4
+    },
+    {
+      "line": 123.173,
+      "kind": "sing",
+      "label": "Disorder",
+      "at": 123.21,
+      "end": 123.79
+    },
+    {
+      "line": 126.62,
+      "kind": "sing",
+      "label": "Disorder",
+      "at": 126.64,
+      "end": 127.25
+    },
+    {
+      "line": 130.002,
+      "kind": "sing",
+      "label": "Disorder",
+      "at": 130.05,
+      "end": 130.67
+    },
+    {
+      "line": 130.807,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 130.716,
+      "end": 144.434
+    },
+    {
+      "line": 133.333,
+      "kind": "sing",
+      "label": "Disorder",
+      "at": 133.49,
+      "end": 134.09
+    },
+    {
+      "line": 136.769,
+      "kind": "sing",
+      "label": "Disorder",
+      "at": 136.91,
+      "end": 137.49
+    },
+    {
+      "line": 140.319,
+      "kind": "sing",
+      "label": "Disorder",
+      "at": 140.33,
+      "end": 140.95
+    },
+    {
+      "line": 143.685,
+      "kind": "sing",
+      "label": "Disorder",
+      "at": 143.77,
+      "end": 144.36
+    }
+  ]
+}

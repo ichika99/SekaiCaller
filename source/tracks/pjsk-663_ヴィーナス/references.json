@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-663",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2163985775",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2163985775&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-663_ヴィーナス.m4a",
+      "note": "旋律按三拍成组流动，海浪句开始加密，首轮题名在段尾。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-663_ヴィーナス.m4a",
+      "note": "后段多次唱到ヴィーナス，最后两声之间保留完整器乐。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "draftSha256": "b327a51951dc699c89e9b220ea43ace8fb1214f4e22aaaac004c6038cc961dc6",
+  "changes": [
+    {
+      "at": 136.366,
+      "kind": "tap",
+      "set": {
+        "end": 152.51
+      },
+      "basis": "吉他仍在继续，前挥延到末轮人声前的过鼓。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

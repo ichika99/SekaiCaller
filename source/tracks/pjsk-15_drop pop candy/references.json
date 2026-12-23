@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-15",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1952528396",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1952528396&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-15_drop pop candy.m4a",
+      "note": "前奏保留电子音的正拍，主歌改跟后拍，两个女声的交替短句都不抢答。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-15_drop pop candy.m4a",
+      "note": "长梦句放慢，第三轮重回「駆け出したい」后再快挥。"
+    }
+  ]
+}

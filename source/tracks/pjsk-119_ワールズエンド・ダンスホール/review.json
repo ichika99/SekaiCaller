@@ -1,0 +1,17 @@
+{
+  "draftSha256": "0ccd88a8df640e99e81fb41cdd00ae4b5ddab841edfac6750b4af5ab09cdeb98",
+  "changes": [
+    {
+      "at": 3.865,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "开头吉他反馈声渐强，先缓抬，鼓落稳再上击。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

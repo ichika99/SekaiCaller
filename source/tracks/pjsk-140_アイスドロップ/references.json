@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-140",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Z24y1h7xY/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2013761063&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-140_アイスドロップ.m4a",
+      "note": "开场随键盘渐抬，低鼓稳定后才前挥。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-140_アイスドロップ.m4a",
+      "note": "前段两次「いつ」之间留器乐定位，末轮多唱一次「このセカイ」，等第二次唱完才换势。"
+    }
+  ]
+}

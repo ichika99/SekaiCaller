@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-670",
+  "date": "2026-12-24",
+  "recording": "https://www.bilibili.com/video/BV1YNHv6GEXe/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=529834569&lv=-1",
+  "draft": [
+    {
+      "id": "cast",
+      "url": "https://www.gamer.ne.jp/news/202610140049",
+      "note": "核对 6th 感谢祭 DAY 1 的演唱阵容。"
+    },
+    {
+      "id": "mix",
+      "url": "assets/pjsk-670_い〜やい〜やい〜や.m4a",
+      "note": "按三人现场版分开数两次器乐停顿，中段念唱收窄动作。"
+    },
+    {
+      "id": "stage",
+      "url": "https://www.bilibili.com/video/BV1YNHv6GEXe/",
+      "note": "以实际舞台演唱复核底本文字、现场加词和段落，按这份全曲重新校时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-670_い〜やい〜やい〜や.m4a",
+      "note": "六组跟唱均从领句后起声，末段两次合声入口重新核对，不向舞蹈空拍补词。"
+    }
+  ]
+}

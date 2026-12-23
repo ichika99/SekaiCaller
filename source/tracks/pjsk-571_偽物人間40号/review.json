@@ -1,0 +1,27 @@
+{
+  "draftSha256": "7ab2239d272dc62a17e7961b0dcbb09a6ed5ed27eb3f204c968a3afb3c03f42b",
+  "changes": [
+    {
+      "at": 81.16,
+      "kind": "sing",
+      "set": {
+        "at": 81.23
+      },
+      "basis": "第二次接声留出前一句尾字，跟上两人的合唱。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 181.95,
+      "kind": "tap",
+      "set": {
+        "end": 190.99
+      },
+      "basis": "最后一声鼓之后是有意保留的电流噪声，提前停棒。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

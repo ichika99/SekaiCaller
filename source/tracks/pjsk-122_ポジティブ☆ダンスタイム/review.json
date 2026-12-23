@@ -1,0 +1,87 @@
+{
+  "draftSha256": "85e9a78befa6b9b95223ed5c99c3b47ed57d2b0ccf77064528b2d9b8e90069a8",
+  "changes": [
+    {
+      "at": 1.481,
+      "kind": "tap",
+      "set": {
+        "line": 1.32
+      },
+      "basis": "先听完开头招呼，到「まみむめ」才起挥。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 5.47,
+      "kind": "reply",
+      "set": {
+        "line": 3.71
+      },
+      "basis": "回应接在 Are you ready 后面。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 54.82,
+      "kind": "reply",
+      "set": {
+        "line": 54.54
+      },
+      "basis": "跟在本行的 fly 后接 high，下一行另起。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 131.96,
+      "kind": "reply",
+      "set": {
+        "line": 131.67
+      },
+      "basis": "跟在本行的 fly 后接 high，下一行另起。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 132.53,
+      "kind": "reply",
+      "set": {
+        "line": 132.19
+      },
+      "basis": "跟在本行的 fly 后接 high，下一行另起。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 180.49,
+      "kind": "reply",
+      "set": {
+        "line": 180.21
+      },
+      "basis": "跟在本行的 fly 后接 high，下一行另起。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "4f789200-fc96-42b5-80e8-01b4f5665add",
+      "cue": {
+        "line": 162.58,
+        "kind": "tap",
+        "label": "前挥",
+        "at": 162.61,
+        "end": 172.8
+      },
+      "basis": "后半段独奏的底鼓还在推进，收住连续上击后换前挥，至 wake up 前收手。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

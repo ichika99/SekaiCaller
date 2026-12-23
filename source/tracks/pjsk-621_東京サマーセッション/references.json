@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-621",
+  "date": "2026-12-24",
+  "recording": "https://www.bilibili.com/video/BV1KysPzKEqp/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=418603430&lv=-1",
+  "draft": [
+    {
+      "id": "cast",
+      "url": "https://pjsekai.sega.jp/5thanniversarythanksfestival/stage/index.html",
+      "note": "核对 5th 感谢祭 DAY 2 的演唱阵容。"
+    },
+    {
+      "id": "mix",
+      "url": "assets/pjsk-621_東京サマーセッション.m4a",
+      "note": "对唱开头在前奏之后，首句、第二轮玩笑与烟花段分开定时。"
+    },
+    {
+      "id": "stage",
+      "url": "https://www.bilibili.com/video/BV1KysPzKEqp/",
+      "note": "以实际舞台演唱复核底本文字、现场加词和段落，按这份全曲重新校时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-621_東京サマーセッション.m4a",
+      "note": "按现场观众的后拍声定位两组过门，最后一句拖长，等人声落完再接尾奏。"
+    }
+  ]
+}

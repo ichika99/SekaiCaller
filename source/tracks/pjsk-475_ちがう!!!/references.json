@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-475",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2707007733",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2707007733&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-475_ちがう!!!.m4a",
+      "note": "开头先数拍，台词与「いくよ」留给角色，独奏不追每个细音。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-475_ちがう!!!.m4a",
+      "note": "末轮改词并缩短段尾，最后的「やったぜ」前先停棒。器乐里跳按本录音编排，14.321–24.266 秒 16 声、93.881–102.491 秒 14 声、245.036–254.976 秒 16 声。"
+    }
+  ]
+}

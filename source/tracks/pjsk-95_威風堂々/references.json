@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-95",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1952525618",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1952525618&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-95_威風堂々.m4a",
+      "note": "开场人声采样先听一轮，留出呼吸再跟低鼓。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-95_威風堂々.m4a",
+      "note": "两次「いらない」抢在重拍前，桥段加快咬字时维持里打，末段回到低鼓。"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-491",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2648920318",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2648920318&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-491_キャットラビング.m4a",
+      "note": "主歌后拍，英文交替段放慢手势，短答跟在英文领唱之间。"
+    },
+    {
+      "id": "guide",
+      "url": "https://www.gamer.ne.jp/news/202511250024",
+      "note": "核对宵崎奏、東雲絵名、巡音ルカ版全长 MV。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-491_キャットラビング.m4a",
+      "note": "两次「にゃん」都只跟开头一声，末次等「完全淘汰」才收棒。"
+    }
+  ]
+}

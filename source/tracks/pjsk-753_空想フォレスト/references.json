@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-753",
+  "date": "2026-12-24",
+  "recording": "https://music.163.com/song?id=3675615575",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3675615575&lv=-1",
+  "draft": [
+    {
+      "id": "cast",
+      "url": "https://ameblo.jp/kokokororosekai2020/entry-12986038950.html",
+      "note": "核对 FEEL Pure Harmony DAY 2 的演唱阵容。"
+    },
+    {
+      "id": "mix",
+      "url": "assets/pjsk-753_空想フォレスト.m4a",
+      "note": "根据五人版鼓组实测速率，前后分别核对两处「夏風」，保留末句回唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-753_空想フォレスト.m4a",
+      "note": "三次「ねぇねぇ」分别接未来、世界与未来。最后一段器乐后仍有四行人声。"
+    }
+  ]
+}

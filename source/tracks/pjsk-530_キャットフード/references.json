@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-530",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2713559580",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2713559580&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-530_キャットフード.m4a",
+      "note": "开头等钢琴引出摆动节奏，第一轮副歌从「なのに」起加密。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-530_キャットフード.m4a",
+      "note": "尾声三次英文领句各自接猫叫，最后一句仍留给主唱。"
+    }
+  ]
+}

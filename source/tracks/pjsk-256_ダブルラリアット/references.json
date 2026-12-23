@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-256",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=4888326",
+  "lyrics": "https://music.163.com/api/song/lyric?id=4888326&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-256_ダブルラリアット.m4a",
+      "note": "开头八十五厘米先抬棒，等乐队进入才跟正拍。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-256_ダブルラリアット.m4a",
+      "note": "桥段转到倾角后再起，最后重回开头半径，用长句缓收。"
+    }
+  ]
+}

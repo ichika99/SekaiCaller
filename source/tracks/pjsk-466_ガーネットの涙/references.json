@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-466",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2019338676",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2019338676&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-466_ガーネットの涙.m4a",
+      "note": "开场钢琴跟长音缓抬，双句之间不追细分。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-466_ガーネットの涙.m4a",
+      "note": "桥段撤去鼓组时停手，回到高区再加密，尾声长器乐放慢收束。"
+    }
+  ]
+}

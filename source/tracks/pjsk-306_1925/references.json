@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-306",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2111988587",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2111988587&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-306_1925.m4a",
+      "note": "前奏从短引子进入稳定鼓点，主歌切分不加速。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-306_1925.m4a",
+      "note": "火车比喻一段用长句抬棒，短停后重新进入，尾奏留给乐队。器乐里跳按本录音编排，4.376–15.131 秒 14 声。"
+    }
+  ]
+}

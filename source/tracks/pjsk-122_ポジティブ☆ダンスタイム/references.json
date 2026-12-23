@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-122",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1919135135",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1919135135&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-122_ポジティブ☆ダンスタイム.m4a",
+      "note": "开头先听「行くよ」，第一问后才接长答。"
+    },
+    {
+      "id": "guide",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/89.html",
+      "note": "开头接「はーい」，两轮预副歌在 fly 后接 high。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-122_ポジティブ☆ダンスタイム.m4a",
+      "note": "首尾两组 fly 后各多四声，第二轮只有两次 high，惊呼和再来一次的台词留白。器乐里跳按本录音编排，10.891–18.316 秒 14 声、88.606–96.036 秒 14 声、153.761–162.321 秒 16 声。"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "songId": "pjsk-551",
+  "date": "2026-12-24",
+  "recording": "https://www.bilibili.com/video/BV11PHm6hEAw/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1417885192&lv=-1",
+  "draft": [
+    {
+      "id": "cast",
+      "url": "https://www.gamer.ne.jp/news/202610140049",
+      "note": "核对 6th 感谢祭 DAY 1 的演唱阵容。"
+    },
+    {
+      "id": "mix",
+      "url": "assets/pjsk-551_ロストアンブレラ.m4a",
+      "note": "开头人声只跟正拍，等吉他与鼓都进入才加速。"
+    },
+    {
+      "id": "text",
+      "url": "https://lrclib.net/api/get/31916154",
+      "note": "对照末段雨声句的重复与词尾。"
+    },
+    {
+      "id": "stage",
+      "url": "https://www.bilibili.com/video/BV11PHm6hEAw/",
+      "note": "以实际舞台演唱复核底本文字、现场加词和段落，按这份全曲重新校时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-551_ロストアンブレラ.m4a",
+      "note": "首段器乐经过现场延长，分别定位前后两次雨声句，尾段回唱后让出欢呼。"
+    }
+  ]
+}

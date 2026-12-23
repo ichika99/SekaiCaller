@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-104",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1358188100",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1358188100&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-104_サンドリヨン 10th Anniversary.m4a",
+      "note": "按十周年双人版保留长引子，钟声与高音不补口号。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-104_サンドリヨン 10th Anniversary.m4a",
+      "note": "舞会句两轮分开，后段对唱留在原声，最后的器乐余韵缓收。"
+    }
+  ]
+}

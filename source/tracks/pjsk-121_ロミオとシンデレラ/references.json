@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-121",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1924741070",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1924741070&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-121_ロミオとシンデレラ.m4a",
+      "note": "开头先随长句抬棒，吉他接过再上击。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-121_ロミオとシンデレラ.m4a",
+      "note": "第二轮从钟声句转入副歌，桥段抽薄后再跟鼓，末句不再加喊。器乐里跳按本录音编排，13.391–22.566 秒 14 声、97.391–107.991 秒 16 声。"
+    }
+  ]
+}

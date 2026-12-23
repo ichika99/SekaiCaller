@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-146",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2111988582",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2111988582&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-146_リモコン.m4a",
+      "note": "开头指令按两拍一次里打，按钮连读不逐字加速。"
+    },
+    {
+      "id": "guide",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/36.html",
+      "note": "对照指令声与副歌的 oh、YEAH，未把横挥建议移到本版。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-146_リモコン.m4a",
+      "note": "副歌只跟动作词后的 oh，保留叠加的操作指令给原唱，尾段第四句已换喊法。器乐里跳按本录音编排，38.706–48.161 秒 14 声、111.436–122.346 秒 16 声、227.806–235.801 秒 12 声。"
+    }
+  ]
+}

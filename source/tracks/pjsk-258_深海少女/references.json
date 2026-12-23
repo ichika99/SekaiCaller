@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-258",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122283422",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122283422&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-258_深海少女.m4a",
+      "note": "开头人声先缓抬，乐队进入后才换前挥，两次海底段落分别定位。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-258_深海少女.m4a",
+      "note": "低声转折留白，最后一次离海句唱完回到器乐。"
+    }
+  ]
+}

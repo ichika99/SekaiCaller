@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-329",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1976814366",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1976814366&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-329_ヤミナベ!!!!.m4a",
+      "note": "每次变速都以当地短句换势，问句和假结束处停棒。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-329_ヤミナベ!!!!.m4a",
+      "note": "数词按原词跳过四和五，末击之后仍有一段加速器乐。"
+    }
+  ]
+}

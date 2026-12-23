@@ -1,0 +1,16 @@
+{
+  "draftSha256": "8950996b5986d3bcaaa4956f0ee7c68c990e704879ff28c25199cd28d7e929d1",
+  "changes": [
+    {
+      "at": 188.466,
+      "kind": "raise",
+      "set": {
+        "end": 202.84
+      },
+      "basis": "收势跟完「傍にいてください」的延音。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

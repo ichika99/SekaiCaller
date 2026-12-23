@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-436",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2707007729",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2707007729&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-436_古書屋敷殺人事件.m4a",
+      "note": "前奏等低音成形，叙事对白保留里打，唱到手拍子不另换手。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-436_古書屋敷殺人事件.m4a",
+      "note": "两次「ゆーな」间隔一问，末段改成连续两句，按人声收短。器乐里跳按本录音编排，14.716–25.856 秒 14 声、182.716–192.146 秒 12 声。"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-660",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=3431591944",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3431591944&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-660_とびだせ！わんだぴょい.m4a",
+      "note": "四句开场总唱后让出报数，两组 wan 和回声「だ」各用三点。"
+    },
+    {
+      "id": "guide",
+      "url": "https://www.youtube.com/watch?v=yyA_PdAytBI",
+      "note": "核对ワンダーランズ×ショウタイム与鏡音リン合唱版本。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-660_とびだせ！わんだぴょい.m4a",
+      "note": "再现只有三次题名短句，弹簧音不另配喊词，末句缓抬。"
+    }
+  ]
+}

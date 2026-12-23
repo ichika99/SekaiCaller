@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-470",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1392113599",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1392113599&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-470_ハジメテノオト.m4a",
+      "note": "首段按钢琴和长句抬落，主唱提出问题时切回正拍。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-470_ハジメテノオト.m4a",
+      "note": "第二轮从回忆句重起，最后一次「初めて」之后缓抬至尾音，不加口号。"
+    }
+  ]
+}

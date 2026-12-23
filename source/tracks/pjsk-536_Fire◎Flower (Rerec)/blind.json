@@ -1,0 +1,276 @@
+{
+  "sections": [
+    {
+      "at": 2.811,
+      "name": "序唱"
+    },
+    {
+      "at": 17.54,
+      "name": "过门合唱"
+    },
+    {
+      "at": 28.325,
+      "name": "主歌 A1"
+    },
+    {
+      "at": 49.159,
+      "name": "预副歌 B1"
+    },
+    {
+      "at": 62.227,
+      "name": "副歌 C1"
+    },
+    {
+      "at": 85.86,
+      "name": "间奏 1"
+    },
+    {
+      "at": 91.6,
+      "name": "副歌后合唱"
+    },
+    {
+      "at": 102.41,
+      "name": "主歌 A2"
+    },
+    {
+      "at": 123.277,
+      "name": "预副歌 B2"
+    },
+    {
+      "at": 136.35,
+      "name": "副歌 C2"
+    },
+    {
+      "at": 165.106,
+      "name": "桥段"
+    },
+    {
+      "at": 186.76,
+      "name": "间奏"
+    },
+    {
+      "at": 197.353,
+      "name": "弱副歌"
+    },
+    {
+      "at": 210.31,
+      "name": "末副歌"
+    },
+    {
+      "at": 239.71,
+      "name": "尾声合唱"
+    }
+  ],
+  "cues": [
+    {
+      "line": 2.811,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 3.0,
+      "end": 17.458
+    },
+    {
+      "line": 17.54,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 17.501,
+      "end": 28.458
+    },
+    {
+      "line": 17.54,
+      "kind": "sing",
+      "label": "Ah Oh Yeah Yeah Yeah",
+      "at": 17.558,
+      "end": 19.65
+    },
+    {
+      "line": 20.28,
+      "kind": "sing",
+      "label": "Ah Oh Yeah Yeah Yeah",
+      "at": 20.298,
+      "end": 22.39
+    },
+    {
+      "line": 23.02,
+      "kind": "sing",
+      "label": "Ah Oh Yeah Yeah Yeah",
+      "at": 23.038,
+      "end": 25.13
+    },
+    {
+      "line": 25.77,
+      "kind": "sing",
+      "label": "Ah Oh Yeah Yeah Yeah",
+      "at": 25.788,
+      "end": 27.88
+    },
+    {
+      "line": 28.325,
+      "kind": "hit",
+      "label": "里打",
+      "at": 28.496,
+      "end": 49.158
+    },
+    {
+      "line": 49.159,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 49.216,
+      "end": 62.358
+    },
+    {
+      "line": 62.227,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 62.401,
+      "end": 74.658
+    },
+    {
+      "line": 74.562,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 74.691,
+      "end": 86.058
+    },
+    {
+      "line": 85.86,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 86.081,
+      "end": 91.508
+    },
+    {
+      "line": 91.6,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 91.556,
+      "end": 102.508
+    },
+    {
+      "line": 91.6,
+      "kind": "sing",
+      "label": "Ah Oh Yeah Yeah Yeah",
+      "at": 91.618,
+      "end": 93.71
+    },
+    {
+      "line": 94.34,
+      "kind": "sing",
+      "label": "Ah Oh Yeah Yeah Yeah",
+      "at": 94.358,
+      "end": 96.45
+    },
+    {
+      "line": 97.08,
+      "kind": "sing",
+      "label": "Ah Oh Yeah Yeah Yeah",
+      "at": 97.098,
+      "end": 99.19
+    },
+    {
+      "line": 99.82,
+      "kind": "sing",
+      "label": "Ah Oh Yeah Yeah Yeah",
+      "at": 99.838,
+      "end": 101.93
+    },
+    {
+      "line": 102.41,
+      "kind": "hit",
+      "label": "里打",
+      "at": 102.531,
+      "end": 123.258
+    },
+    {
+      "line": 123.277,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 123.281,
+      "end": 136.358
+    },
+    {
+      "line": 136.35,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 136.431,
+      "end": 148.658
+    },
+    {
+      "line": 148.596,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 148.731,
+      "end": 165.058
+    },
+    {
+      "line": 165.106,
+      "kind": "hit",
+      "label": "里打",
+      "at": 165.106,
+      "end": 186.958
+    },
+    {
+      "line": 186.76,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 186.981,
+      "end": 197.358
+    },
+    {
+      "line": 197.353,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 197.4,
+      "end": 210.458
+    },
+    {
+      "line": 210.31,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 210.536,
+      "end": 222.758
+    },
+    {
+      "line": 222.629,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 222.786,
+      "end": 239.558
+    },
+    {
+      "line": 239.71,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 239.571,
+      "end": 247.5
+    },
+    {
+      "line": 239.71,
+      "kind": "sing",
+      "label": "Ah Oh Yeah Yeah Yeah",
+      "at": 239.728,
+      "end": 241.82
+    },
+    {
+      "line": 242.45,
+      "kind": "sing",
+      "label": "Ah Oh Yeah Yeah Yeah",
+      "at": 242.468,
+      "end": 244.56
+    },
+    {
+      "line": 245.2,
+      "kind": "sing",
+      "label": "Ah Oh Yeah Yeah Yeah",
+      "at": 245.218,
+      "end": 247.31
+    },
+    {
+      "line": 247.94,
+      "kind": "sing",
+      "label": "Ah Oh Yeah Yeah Yeah",
+      "at": 247.958,
+      "end": 250.05
+    }
+  ]
+}

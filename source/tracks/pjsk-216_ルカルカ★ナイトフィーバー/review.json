@@ -1,0 +1,49 @@
+{
+  "draftSha256": "d3991c0f3b44b6a1eff61f5f5eeb42d084f930ef318bcefd14ca73c15c23c59b",
+  "changes": [
+    {
+      "at": 48.81,
+      "kind": "reply",
+      "set": {
+        "line": 44.1
+      },
+      "basis": "カモーン接在引句唱完的空拍，在副歌题名之前结束。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 108.81,
+      "kind": "reply",
+      "set": {
+        "line": 104.1
+      },
+      "basis": "カモーン接在引句唱完的空拍，在副歌题名之前结束。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 156.8,
+      "kind": "reply",
+      "set": {
+        "line": 151.87
+      },
+      "basis": "カモーン接在引句唱完的空拍，在副歌题名之前结束。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 180.8,
+      "kind": "reply",
+      "set": {
+        "line": 178.21
+      },
+      "basis": "カモーン接在引句唱完的空拍，在副歌题名之前结束。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

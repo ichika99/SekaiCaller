@@ -1,0 +1,20 @@
+{
+  "draftSha256": "1c7c3d95f719c0f57e7b414a06f133bfc896bddb7ed1f450bc3f6c45d6c28e95",
+  "changes": [],
+  "additions": [
+    {
+      "id": "8bef6eb3-f9d5-40ca-8d08-52bbed72eaaa",
+      "cue": {
+        "line": 153.72,
+        "kind": "tap",
+        "label": "前挥",
+        "at": 153.86,
+        "end": 163.3
+      },
+      "basis": "让开过鼓，吉他再进后接前挥，唱回「何度」前放下。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

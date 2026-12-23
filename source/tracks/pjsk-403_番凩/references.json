@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-403",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=4888616",
+  "lyrics": "https://music.163.com/api/song/lyric?id=4888616&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-403_番凩.m4a",
+      "note": "前半按三拍的长句起落，间奏后乐句缩短，换到更紧的后拍。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-403_番凩.m4a",
+      "note": "对唱在两处「かわいた」起句重合，末次题名后让出尾响。"
+    }
+  ]
+}

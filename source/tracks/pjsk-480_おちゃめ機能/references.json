@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-480",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2707007730",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2707007730&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-480_おちゃめ機能.m4a",
+      "note": "标题旋律先唱一遍，第二次等 Oh my god 之后再出快挥。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-480_おちゃめ機能.m4a",
+      "note": "长间奏分开两段上击，中段前挥，最后一次叠唱回到开头的词。器乐里跳按本录音编排，153.651–165.676 秒 16 声、179.251–189.651 秒 14 声。"
+    }
+  ]
+}

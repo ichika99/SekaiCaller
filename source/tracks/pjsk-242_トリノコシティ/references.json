@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-242",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Jt421p76Y/",
+  "lyrics": "https://lrclib.net/api/get/6188300",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-242_トリノコシティ.m4a",
+      "note": "先等合成器低音稳定再转里打，两个问答段都随抬高的长音换势。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-242_トリノコシティ.m4a",
+      "note": "第二段倒数到「1人」后接无词合唱，最后一段回到键盘。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-50",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1966112474",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1966112474&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-50_Blessing.m4a",
+      "note": "题名句舒展起手，保留桥段示范四种唱法的空隙。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-50_Blessing.m4a",
+      "note": "前两轮各两次 Hip hip HOORAY，尾声连五次，最后一声拉长收棒。"
+    }
+  ]
+}

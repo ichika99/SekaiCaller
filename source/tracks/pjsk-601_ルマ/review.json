@@ -1,0 +1,17 @@
+{
+  "draftSha256": "b8c908d3991fe8db3b025a27b1aa1b4d63d52bdf45e2e0c6d1e679daca3dfa77",
+  "changes": [
+    {
+      "at": 167.84,
+      "kind": "sing",
+      "set": {
+        "at": 167.79,
+        "end": 168.93
+      },
+      "basis": "末次犬吠贴着最后一组连音，起声比前两轮更紧。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

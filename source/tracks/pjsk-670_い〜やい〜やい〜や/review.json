@@ -1,0 +1,18 @@
+{
+  "draftSha256": "07364a758c5e85dcb55baa5e352c01e98d357f1cd51db6312578c2c79ce5c9f6",
+  "changes": [
+    {
+      "at": 185.471,
+      "kind": "hit",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流",
+        "end": 190.96
+      },
+      "basis": "题名拖音结束后只剩和弦回响，随余音放下。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

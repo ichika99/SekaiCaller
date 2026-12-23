@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-47",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=825736",
+  "lyrics": "https://music.163.com/api/song/lyric?id=825736&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-47_メルト.m4a",
+      "note": "钢琴引子先抬，吉他接入后正拍前挥，首次告白拖长处减速。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-47_メルト.m4a",
+      "note": "桥段等长音放完再跟独奏，末轮「なんてね」让给主唱。器乐里跳按本录音编排，88.946–98.126 秒 14 声。"
+    }
+  ]
+}

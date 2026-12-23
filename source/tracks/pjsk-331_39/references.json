@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-331",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1841019659",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1841019659&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-331_39.m4a",
+      "note": "开头先等音量抬起，题名用片假名读音，领句让给初音ミク。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-331_39.m4a",
+      "note": "两次「声に出して」后接サンキュー，末句感谢后跟吉他进入尾奏。器乐里跳按本录音编排，66.536–76.816 秒 16 声、187.216–197.496 秒 16 声。"
+    }
+  ]
+}

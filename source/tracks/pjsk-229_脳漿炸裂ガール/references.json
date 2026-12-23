@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-229",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=26136782",
+  "lyrics": "https://lrclib.net/api/get/30154306",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-229_脳漿炸裂ガール.m4a",
+      "note": "开头跟吉他，不补广播对白。"
+    },
+    {
+      "id": "guide",
+      "url": "https://lrclib.net/api/get/4155637",
+      "note": "借用翻唱文本比对分行，按双人原曲核对歌词与电话采样，省去录音中没有的片头对白。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-229_脳漿炸裂ガール.m4a",
+      "note": "两轮主歌中间的电话提示反复七次，原有分词仅作底本，尾奏最后鼓花留白。器乐里跳按本录音编排，6.916–16.981 秒 14 声、175.671–185.741 秒 14 声。"
+    }
+  ]
+}

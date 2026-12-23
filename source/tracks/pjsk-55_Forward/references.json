@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-55",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1W341177zC/?p=5",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1856968528&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-55_Forward.m4a",
+      "note": "片头第一记键盘起挥，第一轮合声落在「進んで行けるよ」之后。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-55_Forward.m4a",
+      "note": "末轮「止まないミュージック」多出一句，最后跟合成器收束。器乐里跳按本录音编排，88.476–97.911 秒 12 声。"
+    }
+  ]
+}

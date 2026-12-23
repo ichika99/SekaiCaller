@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-216",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=28844024",
+  "lyrics": "https://music.163.com/api/song/lyric?id=28844024&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-216_ルカルカ★ナイトフィーバー.m4a",
+      "note": "开场和前三次收句核对欢呼采样，最后一句只有尾响。"
+    },
+    {
+      "id": "guide",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/35.html",
+      "note": "查「ダメダメよ」接喊和副歌前口令，只保留混音能辨认的轮次。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-216_ルカルカ★ナイトフィーバー.m4a",
+      "note": "四次カモーン都在副歌前，最后一轮紧接前段，不在尾句追加欢呼。器乐里跳按本录音编排，2.626–12.381 秒 14 声、74.626–84.376 秒 14 声、134.626–144.376 秒 14 声、206.621–217.891 秒 16 声。"
+    }
+  ]
+}

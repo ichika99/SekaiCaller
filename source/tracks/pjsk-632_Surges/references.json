@@ -1,0 +1,35 @@
+{
+  "songId": "pjsk-632",
+  "date": "2026-12-24",
+  "recording": "https://www.bilibili.com/video/BV1etHL6RERF/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1872393298&lv=-1",
+  "draft": [
+    {
+      "id": "cast",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-6th-2",
+      "note": "核对 6th 感谢祭 DAY 2 的演唱阵容。"
+    },
+    {
+      "id": "mix",
+      "url": "assets/pjsk-632_Surges.m4a",
+      "note": "用现场开头的合成器、招呼与起唱分别定位，第二轮并排写入叠唱。"
+    },
+    {
+      "id": "text",
+      "url": "https://lrclib.net/api/get/31014888",
+      "note": "对读第二段主声部，按现场叠唱合并同起的歌词。"
+    },
+    {
+      "id": "stage",
+      "url": "https://www.bilibili.com/video/BV1etHL6RERF/",
+      "note": "以实际舞台演唱复核底本文字、现场加词和段落，按这份全曲重新校时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-632_Surges.m4a",
+      "note": "尾奏后拍间距约 0.876 秒，和间奏对照可辨相同掌声。间奏只取鼓组加密前的八掌。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-212",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2051253534",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2051253534&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-212_星空のメロディー.m4a",
+      "note": "开头两次 NeverEnd 之后才跟 Wow，主歌压低到后拍。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-212_星空のメロディー.m4a",
+      "note": "第二轮「星が」对照末轮的「星に」，结尾回到开头声部。"
+    }
+  ]
+}

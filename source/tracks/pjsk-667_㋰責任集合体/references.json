@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-667",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1cMeAzLEJb/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2157873494&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-667_㋰責任集合体.m4a",
+      "note": "按重音テト录音从片头数拍，接龙段回到后拍。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-667_㋰責任集合体.m4a",
+      "note": "尾声两次题名后回到开头的自白，末句留空。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "draftSha256": "f0a42f8c7668764407c87881ec5dd8481524c9afb770b3056c7c962ba21f0f07",
+  "changes": [
+    {
+      "at": 1.705,
+      "kind": "raise",
+      "set": {
+        "at": 18.83,
+        "line": 18.74
+      },
+      "basis": "钟摆和钟声留白，随高音长声进入。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

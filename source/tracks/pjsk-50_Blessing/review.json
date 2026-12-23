@@ -1,0 +1,16 @@
+{
+  "draftSha256": "ce0cb4d593f3cee85436073dbce5f64e27e03933bc3f2b1f476d8a92a3e015db",
+  "changes": [
+    {
+      "at": 74.48,
+      "kind": "sing",
+      "set": {
+        "at": 74.62
+      },
+      "basis": "第一声 Hip 在手势正拍后，延至合唱起音。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "sections": [
+    {
+      "at": 0.13,
+      "name": "序唱"
+    },
+    {
+      "at": 8.75,
+      "name": "过门"
+    },
+    {
+      "at": 18.29,
+      "name": "主歌 A1"
+    },
+    {
+      "at": 35.59,
+      "name": "预副歌 B1"
+    },
+    {
+      "at": 56.74,
+      "name": "副歌 C1"
+    },
+    {
+      "at": 74.7,
+      "name": "副歌 C1 后半"
+    },
+    {
+      "at": 82.932,
+      "name": "间奏 1"
+    },
+    {
+      "at": 92.17,
+      "name": "主歌 A2"
+    },
+    {
+      "at": 109.76,
+      "name": "预副歌 B2"
+    },
+    {
+      "at": 130.96,
+      "name": "副歌 C2"
+    },
+    {
+      "at": 148.68,
+      "name": "副歌 C2 后半"
+    },
+    {
+      "at": 160.67,
+      "name": "桥段"
+    },
+    {
+      "at": 194.45,
+      "name": "弱副歌"
+    },
+    {
+      "at": 229.08,
+      "name": "末副歌"
+    },
+    {
+      "at": 246.78,
+      "name": "尾声合唱"
+    }
+  ],
+  "cues": [
+    {
+      "line": 0.13,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 0.263,
+      "end": 8.948
+    },
+    {
+      "line": 8.75,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 8.996,
+      "end": 17.676
+    },
+    {
+      "line": 18.29,
+      "kind": "hit",
+      "label": "里打",
+      "at": 17.726,
+      "end": 35.13
+    },
+    {
+      "line": 35.59,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 35.156,
+      "end": 52.585
+    },
+    {
+      "line": 52.63,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 52.627,
+      "end": 56.948
+    },
+    {
+      "line": 56.74,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 56.976,
+      "end": 74.403
+    },
+    {
+      "line": 74.7,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 74.436,
+      "end": 83.13
+    },
+    {
+      "line": 74.7,
+      "kind": "sing",
+      "label": "Hip hip HOORAY",
+      "at": 74.48,
+      "end": 76.58
+    },
+    {
+      "line": 78.85,
+      "kind": "sing",
+      "label": "Hip hip HOORAY",
+      "at": 78.86,
+      "end": 80.99
+    },
+    {
+      "line": 82.932,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 83.156,
+      "end": 91.857
+    },
+    {
+      "line": 92.17,
+      "kind": "hit",
+      "label": "里打",
+      "at": 91.911,
+      "end": 109.312
+    },
+    {
+      "line": 109.76,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 109.341,
+      "end": 126.766
+    },
+    {
+      "line": 126.81,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 126.808,
+      "end": 131.13
+    },
+    {
+      "line": 130.96,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 131.181,
+      "end": 148.585
+    },
+    {
+      "line": 148.68,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 148.636,
+      "end": 157.354
+    },
+    {
+      "line": 148.68,
+      "kind": "sing",
+      "label": "Hip hip HOORAY",
+      "at": 148.72,
+      "end": 150.82
+    },
+    {
+      "line": 153.2,
+      "kind": "sing",
+      "label": "Hip hip HOORAY",
+      "at": 153.09,
+      "end": 155.17
+    },
+    {
+      "line": 160.67,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 160.646,
+      "end": 163.899
+    },
+    {
+      "line": 169.19,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 169.366,
+      "end": 177.494
+    },
+    {
+      "line": 177.35,
+      "kind": "hit",
+      "label": "里打",
+      "at": 177.546,
+      "end": 194.403
+    },
+    {
+      "line": 194.45,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 194.445,
+      "end": 212.948
+    },
+    {
+      "line": 212.91,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 212.976,
+      "end": 229.312
+    },
+    {
+      "line": 229.08,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 229.346,
+      "end": 246.766
+    },
+    {
+      "line": 246.78,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 246.796,
+      "end": 266.172
+    },
+    {
+      "line": 246.78,
+      "kind": "sing",
+      "label": "Hip hip HOORAY",
+      "at": 246.91,
+      "end": 248.98
+    },
+    {
+      "line": 251.3,
+      "kind": "sing",
+      "label": "Hip hip HOORAY",
+      "at": 251.25,
+      "end": 253.31
+    },
+    {
+      "line": 255.62,
+      "kind": "sing",
+      "label": "Hip hip HOORAY",
+      "at": 255.61,
+      "end": 257.67
+    },
+    {
+      "line": 260.03,
+      "kind": "sing",
+      "label": "Hip hip HOORAY",
+      "at": 259.98,
+      "end": 262.08
+    },
+    {
+      "line": 264.24,
+      "kind": "sing",
+      "label": "Hip hip HOORAY",
+      "at": 264.35,
+      "end": 266.54
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "draftSha256": "6e5b737e2dbdfd4a16dd6825248e04d5b6b5554c9ef21a692e32e774497c492c",
+  "changes": [
+    {
+      "at": 1.435,
+      "kind": "raise",
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      },
+      "basis": "开头键盘音型整齐，先跟正拍，第一段人声进来再放轻。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

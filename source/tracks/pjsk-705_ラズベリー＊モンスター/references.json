@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-705",
+  "date": "2026-12-24",
+  "recording": "https://music.163.com/song?id=3466543157",
+  "lyrics": "https://music.163.com/api/song/lyric?id=3466543157&lv=-1",
+  "draft": [
+    {
+      "id": "cast",
+      "url": "https://www.pashplus.jp/report/500117/",
+      "note": "现场报道与场次曲单均记咲希、愛莉，校正音源标题误植的瑞希。"
+    },
+    {
+      "id": "mix",
+      "url": "assets/pjsk-705_ラズベリー＊モンスター.m4a",
+      "note": "开头数拍后接短句，首段长音之后按吉他和节奏组划分后拍。"
+    },
+    {
+      "id": "text",
+      "url": "https://lrclib.net/api/get/32700520",
+      "note": "核对日文用字和重复轮次，四声 Wow 依现场另标。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-705_ラズベリー＊モンスター.m4a",
+      "note": "后段连唱四次 Wow，约每 2.5 秒一次。收住最后一声，给下一句留换气。"
+    }
+  ]
+}

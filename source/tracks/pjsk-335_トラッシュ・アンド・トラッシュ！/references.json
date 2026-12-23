@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-335",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=484730497",
+  "lyrics": "https://music.163.com/api/song/lyric?id=484730497&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-335_トラッシュ・アンド・トラッシュ！.m4a",
+      "note": "先按半速听低音，标题处连续的鼓组才加快。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-335_トラッシュ・アンド・トラッシュ！.m4a",
+      "note": "后半反问句收回前挥，最后一声「いらない」单独抬棒。器乐里跳按本录音编排，57.571–64.666 秒 14 声、103.411–110.486 秒 14 声。"
+    }
+  ]
+}

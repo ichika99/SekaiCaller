@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-665",
+  "date": "2026-12-24",
+  "recording": "https://www.bilibili.com/video/BV1isHL6oEtF/",
+  "lyrics": "https://music.163.com/api/song/lyric?id=452804933&lv=-1",
+  "draft": [
+    {
+      "id": "cast",
+      "url": "https://prsk3usi9s.vercel.app/lives/anv-thanks-fes-6th-2",
+      "note": "核对 6th 感谢祭 DAY 2 的演唱阵容。"
+    },
+    {
+      "id": "mix",
+      "url": "assets/pjsk-665_ロケットサイダー.m4a",
+      "note": "开场从合成器过渡到角色招呼，按现场声定位两处带喊。"
+    },
+    {
+      "id": "stage",
+      "url": "https://www.bilibili.com/video/BV1isHL6oEtF/",
+      "note": "以实际舞台演唱复核底本文字、现场加词和段落，按这份全曲重新校时。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-665_ロケットサイダー.m4a",
+      "note": "在「拝啓」和「乱反射」之前结束上击，末句延长后再接尾奏。"
+    }
+  ]
+}

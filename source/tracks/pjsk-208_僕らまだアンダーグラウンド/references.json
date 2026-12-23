@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-208",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122283430",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122283430&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-208_僕らまだアンダーグラウンド.m4a",
+      "note": "吉他由轻到重，鼓组进来才跟喊，第二轮主歌比第一轮短。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-208_僕らまだアンダーグラウンド.m4a",
+      "note": "后段先随「ダーリン」抬棒，鼓与贝斯回齐才加速，尾音留白。器乐里跳按本录音编排，13.981–24.541 秒 14 声。"
+    }
+  ]
+}

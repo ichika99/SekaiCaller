@@ -1,0 +1,33 @@
+{
+  "draftSha256": "fe5cf00ee94123090a6d47b10b2c9be6a54ecb5bc84fa6d8a086c645a573d5dc",
+  "changes": [
+    {
+      "at": 5.021,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "合成器上行时缓抬，等节拍成形再起跳。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "5628487a-e652-4503-9aad-2d7c1514d9b9",
+      "cue": {
+        "line": 250.83,
+        "kind": "tap",
+        "label": "前挥",
+        "at": 250.95,
+        "end": 256.71
+      },
+      "basis": "最后一组里跳后吉他又走两句，前挥接至尾句对白前。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

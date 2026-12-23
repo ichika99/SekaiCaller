@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-177",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=4888609",
+  "lyrics": "https://lrclib.net/api/get/29394444",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-177_右肩の蝶.m4a",
+      "note": "选鏡音レン独唱，滤波人声从片头就有歌词，第一段题名后才到「悪い夢」。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-177_右肩の蝶.m4a",
+      "note": "间奏后旋律改写，末段回到题名，电子切尾前收手。"
+    }
+  ]
+}

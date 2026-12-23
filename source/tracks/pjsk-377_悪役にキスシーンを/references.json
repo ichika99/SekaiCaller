@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-377",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2713560376",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2713560376&lv=-1",
+  "draft": [
+    {
+      "id": "mix",
+      "url": "assets/pjsk-377_悪役にキスシーンを.m4a",
+      "note": "主歌随摇摆重音里打，第一次告别后才跟逐拍推进。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-377_悪役にキスシーンを.m4a",
+      "note": "桥段在暗转处留白，最后一句「幕が降りる」放慢收势。"
+    }
+  ]
+}
