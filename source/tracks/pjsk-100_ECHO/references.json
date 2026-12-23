@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-100",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Y5411D7iG/?p=7",
+  "lyrics": "https://lrclib.net/api/get/27154409",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10499/",
+      "note": "SEKAI ALBUM vol.1 第 6 轨，采用四人与巡音ルカ合唱的全英文版。"
+    },
+    {
+      "id": "vocal",
+      "url": "https://pjsekai.com/?ECHO=",
+      "note": "核对游戏常规 SEKAI 版演唱阵容和拍速。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-100_ECHO.m4a",
+      "note": "首轮只跟单独拖长的 Echo。中段钢琴后的两轮低鼓按 140 BPM 编里跳，第一组 14 声后停四拍，第二组 16 声，接哨音即收。说唱按变词分行，末轮镜子一句后没有独立 Echo，尾奏从 206.516 秒起十六声，余响放下。"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-424",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2624606569",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2624606569&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10806/",
+      "note": "确认《インテグラル/レグルス》第一轨，采用含初音ミク的 Leo/need 演唱版。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/14095632",
+      "note": "复查前奏合声和两轮预副歌的回声，结尾按实际分声改记。"
+    },
+    {
+      "id": "live",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/62.html",
+      "note": "民间谱提示「宝物なんだ」后的三句合唱，未外推至前奏。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-424_インテグラル.m4a",
+      "note": "在钢琴首音起挥，独唱前和「僕らのセカイを歌おう」留白。声道差分可分出尾声三轮ラ，按本版起声跟唱。最后的「初めまして」在钢琴过渡后单列。"
+    }
+  ]
+}

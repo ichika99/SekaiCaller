@@ -1,0 +1,35 @@
+{
+  "songId": "pjsk-213",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122283419",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122283419&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10753/",
+      "note": "确认 MORE MORE JUMP！《SEKAI ALBUM vol.2》五人版，未用其他组合演唱版。"
+    },
+    {
+      "id": "live",
+      "url": "https://corocoro-news.jp/news/355114/",
+      "note": "2nd 现场报道记载演唱者带练 Hey，具体落点回到录音判断。"
+    },
+    {
+      "id": "response",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/70.html",
+      "note": "用民间整理对比「あたし」与「きみも」两轮的接声。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-213_ヴァンパイア.m4a",
+      "note": "开头和第二轮减配的「あたし」没有同样的接喊。两段完整副歌各四声，尾声三声。两处器乐里跳各十四、六次，均为练习安排。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/kamitukayoriko/entry-12973204270.html",
+      "note": "分声整理提示尾声另有三次 Hey，按左右声道差分核对。"
+    }
+  ]
+}

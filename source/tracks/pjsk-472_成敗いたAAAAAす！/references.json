@@ -1,0 +1,35 @@
+{
+  "songId": "pjsk-472",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2684514778",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2684514778&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10883/",
+      "note": "核对第十张单曲第二轨，选用四人和巡音ルカ合唱的完整版。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12861379499.html",
+      "note": "据分声表区分开场的两组短喊、齐声的「天誅」「世直し」和角色对白。"
+    },
+    {
+      "id": "live",
+      "url": "https://note.com/whiterose07/n/nda5b0754a486",
+      "note": "4th 观众手记提到「ぱっ」「かっ」的背景提示。只按两轮短答练习，不把全部角色台词写成观众喊词。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/25866998",
+      "note": "交叉核对五人版开场的英语短句、两轮报幕、问答与副歌末句。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-472_成敗いたAAAAAす！.m4a",
+      "note": "开场两组「はっ」按每拍一声，每组四、四、三后第一轮接「天誅」两声，第二轮让出「口上いくぞ」。桥段只接四轮「そーんそーん」，保留后面的对话停顿。首轮短笑在 68.221、68.444 秒，后两轮约隔一拍，末轮随短笑恢复隔拍，随结句抬棒，到末击收势。"
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "sections": [
+    {
+      "at": 0.477,
+      "name": "前奏"
+    },
+    {
+      "at": 5.633,
+      "name": "前奏后半"
+    },
+    {
+      "at": 19.78,
+      "name": "开场合唱"
+    },
+    {
+      "at": 35.41,
+      "name": "主歌 A1"
+    },
+    {
+      "at": 65.85,
+      "name": "预副歌 B1"
+    },
+    {
+      "at": 79.62,
+      "name": "副歌 C1"
+    },
+    {
+      "at": 94.7,
+      "name": "副歌 C1 后半"
+    },
+    {
+      "at": 112.27,
+      "name": "过门合唱"
+    },
+    {
+      "at": 125.57,
+      "name": "主歌 A2"
+    },
+    {
+      "at": 155.58,
+      "name": "预副歌 B2"
+    },
+    {
+      "at": 169.61,
+      "name": "副歌 C2"
+    },
+    {
+      "at": 184.59,
+      "name": "副歌 C2 后半"
+    },
+    {
+      "at": 200.633,
+      "name": "间奏"
+    },
+    {
+      "at": 215.75,
+      "name": "桥段"
+    },
+    {
+      "at": 233.32,
+      "name": "末副歌前半"
+    },
+    {
+      "at": 248.41,
+      "name": "末副歌后半"
+    },
+    {
+      "at": 266.36,
+      "name": "尾声合唱"
+    }
+  ],
+  "cues": [
+    {
+      "line": 5.633,
+      "kind": "jump",
+      "label": "里跳",
+      "at": 6.102,
+      "end": 19.649,
+      "hits": [
+        6.102,
+        7.039,
+        7.977,
+        8.914,
+        9.852,
+        10.789,
+        11.727,
+        12.664,
+        13.602,
+        14.539,
+        15.477,
+        16.414,
+        17.352,
+        18.289,
+        19.227
+      ]
+    },
+    {
+      "line": 19.78,
+      "kind": "sing",
+      "label": "Just be friends",
+      "at": 19.93,
+      "end": 21.055
+    },
+    {
+      "line": 19.78,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 20.633,
+      "end": 31.883
+    },
+    {
+      "line": 22.11,
+      "kind": "sing",
+      "label": "just be friends",
+      "at": 23.68,
+      "end": 24.805
+    },
+    {
+      "line": 27.48,
+      "kind": "sing",
+      "label": "Just be friends",
+      "at": 27.43,
+      "end": 28.555
+    },
+    {
+      "line": 29.69,
+      "kind": "sing",
+      "label": "just be friends",
+      "at": 31.18,
+      "end": 32.281
+    },
+    {
+      "line": 32.37,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 32.352,
+      "end": 35.399
+    },
+    {
+      "line": 32.37,
+      "kind": "sing",
+      "label": "Just be friends, just be friends",
+      "at": 32.586,
+      "end": 34.321
+    },
+    {
+      "line": 35.41,
+      "kind": "hit",
+      "label": "里打",
+      "at": 36.102,
+      "end": 65.633
+    },
+    {
+      "line": 65.85,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 65.633,
+      "end": 78.758
+    },
+    {
+      "line": 79.62,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 80.633,
+      "end": 110.633
+    },
+    {
+      "line": 112.27,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 110.633,
+      "end": 125.633
+    },
+    {
+      "line": 112.27,
+      "kind": "sing",
+      "label": "just be friends",
+      "at": 113.68,
+      "end": 114.805
+    },
+    {
+      "line": 115.45,
+      "kind": "sing",
+      "label": "just be friends",
+      "at": 117.43,
+      "end": 118.555
+    },
+    {
+      "line": 119.49,
+      "kind": "sing",
+      "label": "just be friends",
+      "at": 121.18,
+      "end": 122.305
+    },
+    {
+      "line": 122.33,
+      "kind": "sing",
+      "label": "Just be friends, just be friends",
+      "at": 122.586,
+      "end": 124.321
+    },
+    {
+      "line": 125.57,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 125.633,
+      "end": 132.664
+    },
+    {
+      "line": 132.95,
+      "kind": "hit",
+      "label": "里打",
+      "at": 133.602,
+      "end": 155.399
+    },
+    {
+      "line": 155.58,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 155.633,
+      "end": 168.758
+    },
+    {
+      "line": 169.61,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 170.633,
+      "end": 200.633
+    },
+    {
+      "line": 200.633,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 202.508,
+      "end": 214.227
+    },
+    {
+      "line": 215.75,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 215.633,
+      "end": 222.664
+    },
+    {
+      "line": 223.2,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 223.133,
+      "end": 230.633
+    },
+    {
+      "line": 226.49,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 230.633,
+      "end": 232.977
+    },
+    {
+      "line": 233.32,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 234.383,
+      "end": 264.383
+    },
+    {
+      "line": 266.36,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 264.383,
+      "end": 275.633
+    },
+    {
+      "line": 269.54,
+      "kind": "sing",
+      "label": "just be friends",
+      "at": 271.18,
+      "end": 272.305
+    },
+    {
+      "line": 273.21,
+      "kind": "sing",
+      "label": "just be friends",
+      "at": 274.93,
+      "end": 276.055
+    },
+    {
+      "line": 278.6,
+      "kind": "sing",
+      "label": "Just be friends",
+      "at": 278.68,
+      "end": 279.805
+    },
+    {
+      "line": 278.6,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 279.383,
+      "end": 294.383
+    },
+    {
+      "line": 280.88,
+      "kind": "sing",
+      "label": "just be friends",
+      "at": 282.43,
+      "end": 283.555
+    },
+    {
+      "line": 286.28,
+      "kind": "sing",
+      "label": "Just be friends",
+      "at": 286.18,
+      "end": 287.305
+    },
+    {
+      "line": 288.44,
+      "kind": "sing",
+      "label": "just be friends",
+      "at": 289.93,
+      "end": 291.055
+    },
+    {
+      "line": 291.94,
+      "kind": "sing",
+      "label": "just be friends",
+      "at": 293.68,
+      "end": 294.805
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-111",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1935704610",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1935704610&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10495/",
+      "note": "核对 SEKAI ALBUM vol.1 第 11 轨，采用宵崎奏、朝比奈まふゆ和初音ミク的合唱。"
+    },
+    {
+      "id": "words",
+      "url": "https://www.uta-net.com/song/316961/",
+      "note": "对照第二轮主歌和三轮副歌的差词，按录音补回「誰かの暮らし」的助词。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-111_カトラリー.m4a",
+      "note": "以 9.84 秒处的短掌为参照。前奏七掌后停一拍，鼓组进入就恢复挥棒。第二轮主歌在 107.62 秒起拍七掌，跳过 115.40 秒，116.51 秒起再拍四掌。末段在钢琴与人声收细时停手，器皿声不作节拍。"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-494",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2713560380",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2713560380&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10897/",
+      "note": "核对 MORE MORE JUMP！《SEKAI ALBUM vol.3》与鏡音リン合唱的版本。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12910991675.html",
+      "note": "按全曲分声核对两次宴会前的对白、Dance 和 Smile 的短答及优胜后的齐声。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-494_ポッピンキャンディ☆フィーバー！.m4a",
+      "note": "「いくよ」后里跳十四声，副歌间奏分别在「ふわふわ」前后排五声和七声。独奏后排十四声，收在末轮领词之前。四组ちゃちゃちゃ是跟声练习，不换成拍手。最后的「もういいかい」后不照搬前轮的よいしょ。"
+    }
+  ]
+}

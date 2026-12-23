@@ -518,7 +518,10 @@ onBeforeUnmount(() => {
         </div>
       </section>
 
-      <p v-if="audioError || notice || saveError" class="notice" :class="{ warning: audioError || saveError }" role="status">{{ audioError ? words.audioError : saveError || notice }}</p>
+      <p v-if="audioError" class="notice warning" role="status">
+        {{ audioError }} <button @click="load(base + '/' + sheet.id + '/audio')">{{ words.retry }}</button>
+      </p>
+      <p v-if="notice || saveError" class="notice" :class="{ warning: saveError }" role="status">{{ saveError || notice }}</p>
       <section v-if="activeIssues.length" class="panel issues" role="status">
         <strong>{{ words.fixIssues }}</strong>
         <button v-for="(issue, i) in activeIssues.slice(0, 6)" :key="i" @click="revealIssue(issue)">{{ issue.id ? clock(rows.find(r => r.id === issue.id)?.cue.at ?? 0) + ' · ' : '' }}{{ issue.message }}</button>

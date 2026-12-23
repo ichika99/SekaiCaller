@@ -14,7 +14,7 @@
   "speed": "播放速度",
   "volume": "录音音量",
   "clicks": "提示音",
-  "audioError": "无法播放录音，请检查本地 M4A。",
+  "audioError": "无法播放录音，请检查本地 M4A 或网络连接。",
   "waveError": "波形不可用，仍可播放和编辑。",
   "overview": "全曲总览",
   "timeline": "Call 时间轴",

@@ -1,0 +1,17 @@
+{
+  "draftSha256": "fd727ae75b3a1ca9bf8c89c17e6c7296d0d180fa1b17bef21f423c83a5c364db",
+  "changes": [
+    {
+      "kind": "fast",
+      "at": 248.365,
+      "set": {
+        "at": 248.365,
+        "end": 258.278
+      },
+      "basis": "尾奏最后一个重击后收棒，余响留白。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

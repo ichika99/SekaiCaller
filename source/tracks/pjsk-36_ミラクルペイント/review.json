@@ -1,0 +1,16 @@
+{
+  "draftSha256": "20c39b177a6177a0c2fdc3185c56fa84e76ce62139e315e60b07402f46d06aee",
+  "changes": [
+    {
+      "at": 0.389,
+      "kind": "tap",
+      "set": {
+        "at": 0.667
+      },
+      "basis": "开头先有轻擦声，第一声合唱再挥出。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

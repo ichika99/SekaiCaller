@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-385",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2702706953",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2702706953&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10893/",
+      "note": "对照 SEKAI ALBUM vol.3 第 3 轨与合唱阵容，保留开头钟声、耳语和中段说唱。"
+    },
+    {
+      "id": "chant",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/104.html",
+      "note": "民间整理用于定位三个反复段中「風」的三加二分组，回到五人合唱逐声量取。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-385_神っぽいな.m4a",
+      "note": "三轮「風」都跟喊 Fu，三声后隔开「ぽいじゃん」，再喊两声。92 秒处的说唱改按每分钟 103 拍，Do you know 前停手。末轮的五声比套用前两轮晚半拍，已按该轮鼓点和短促起声重定。"
+    }
+  ]
+}

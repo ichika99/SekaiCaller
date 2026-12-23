@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-259",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2075573999",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2075573999&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10682/",
+      "note": "核实第 6 张单曲第二轨为 Leo/need 与初音ミク的合唱。保留片头渐强与全长吉他尾奏。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-259_the WALL.m4a",
+      "note": "前奏先等反向渐强，鼓组进来后编排二十一声，留出主歌前的切分。第一间奏避开「唄」的拖声，第二间奏把变调独奏留给吉他。尾奏主唱收声后安排十二声，再随密集鼓点快挥，末次齐击收棒。"
+    }
+  ]
+}

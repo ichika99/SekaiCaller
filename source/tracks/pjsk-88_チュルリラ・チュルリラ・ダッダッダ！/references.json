@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-88",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1919134564",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1919134564&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10491/",
+      "note": "核对 SEKAI ALBUM vol.1 的四人版，保留桥段问答及尾奏。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12758071027.html",
+      "note": "补齐同步词遗漏的整段问答，核对两次「はい」和桥段末句五连音。"
+    },
+    {
+      "id": "live",
+      "url": "https://note.com/whiterose07/n/nda5b0754a486",
+      "note": "4th 夜场手记提到一起喊「さーさー密告だ」，以这句为副歌跟唱入口。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-88_チュルリラ・チュルリラ・ダッダッダ！.m4a",
+      "note": "前奏 2.362 秒起里跳 23 次，短间奏 7 次，尾奏 16 次，均为本站编排。问答处先让えむ和寧々领唱，跟司、類的两轮答句。末组「ダ」在 140.634 至 141.725 秒连击五次，尾奏切分前停手。"
+    }
+  ]
+}

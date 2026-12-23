@@ -1,0 +1,35 @@
+{
+  "songId": "pjsk-246",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2111993049",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2111993049&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10751/",
+      "note": "核对 SEKAI ALBUM vol.2 的翻唱版，采用鳳えむ、草薙寧々与初音ミク的版本。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12842252146.html",
+      "note": "核对两次句尾的分声与写法。第一次只跟「スキ」，末回「好き」唱得更长。"
+    },
+    {
+      "id": "live",
+      "url": "https://note.com/dark_cloud960/n/nf0ede852eef4",
+      "note": "3rd 手记提到首轮副歌前的舞台口令和背景拍手。手记未定位掌数与拍位，保留原曲过门。"
+    },
+    {
+      "id": "mv",
+      "url": "https://otoiro.co.jp/works/prsk-alien/",
+      "note": "制作方说明核对三人演唱及画面里的ネネロボ，画面提示不单独作为换手依据。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-246_エイリアンエイリアン.m4a",
+      "note": "首个动机按 152 BPM 前挥，鼓组在 7.049 秒加入。前奏、间奏、尾奏分别编排 15、11、9 声里跳。首轮和末轮均等「スキ」「好き」的延音退下再上击。弱副歌首四小节低音撤出，先随独唱抬棒，留出转回全奏前的鼓花。"
+    }
+  ]
+}

@@ -2,13 +2,15 @@
 
 [项目首页](../README.md) · [站点配置](../source/site.json) · [来源示例](../source/tracks/pjsk-368_アイムマイン/references.json)
 
-当前实现使用 Vue 3、TypeScript 和 Vite。线上只需静态托管，支持相对地址和哈希路由，可放在域名子目录。浏览器只在进入练习页时载入该曲时间轴和录音。
+站点使用 Vue 3、TypeScript 和 Vite。Cloudflare Pages 托管静态包和音频读取函数，R2 存储全曲。浏览器只在进入练习页时载入该曲时间轴和录音。
 
 ## 开发与构建
 
-推荐使用 Node.js 24，首次安装依赖运行 `npm ci`。用 `npm run dev` 或 `npm start` 启动 Vite 开发服务，默认端口 4174。开发时公开 JSON 保存在内存中，已登记的素材按请求从 `assets/` 读取，音频支持分段请求。开发服务不读写 `.generated/`。
+推荐使用 Node.js 24，首次安装依赖运行 `npm ci`。用 `npm run dev` 或 `npm start` 启动 Vite 开发服务，默认端口 4174。开发时公开 JSON 保存在内存中，封面和提示音按请求从 `assets/` 读取。开发服务不读写 `.generated/`。
 
-修改 `source/` 或 `assets/` 后，开发服务合并 200 毫秒内的变动，更新曲库并刷新页面。单曲目录变动只重编对应谱面。默认语言的 `calls` 参与谱面校验，修改它会重编全部谱面。编译失败时保留上次成功的数据，修正并保存后一起重试。开发时只检查随站录音的文件大小，完整的 SHA-256 和时长校验在正式构建时执行。
+开发站和构建预览复用[本地音频服务](../tools/local-audio.mjs)。只处理清单里匹配文件名和摘要的 `/audio/` 请求。优先读取 `assets/` 中的全曲，缺少时向 `https://sekaicaller.pages.dev` 请求对应版本并转发字节范围。可用 `R2_PUBLIC_URL` 指定其他 HTTPS 根地址。播放器无需任何凭证，切歌或拖动进度会取消不再需要的传输。
+
+修改 `source/` 或 `assets/` 后，开发服务合并 200 毫秒内的变动，更新曲库并刷新页面。单曲目录变动只重编对应谱面。默认语言的 `calls` 参与谱面校验，修改它会重编全部谱面。编译失败时保留上次成功的数据，修正并保存后一起重试。开发时检查本机录音类型和大小，正式构建还核验 SHA-256 和时长。已有文件与清单冲突时应核对版本，避免播放错误的录音。
 
 - [src/views/](../src/views/) 维护四个页面，[src/components/](../src/components/) 维护共享组件。路由和弹窗在 [App.vue](../src/App.vue)，样式在 [site.css](../src/site.css)。
 - [player.ts](../src/player.ts) 管理播放和时间同步，[useCueSfx.ts](../src/useCueSfx.ts) 根据媒体时间调度动作音效。
@@ -35,7 +37,7 @@ Call 本歌词栏的「罗马音」默认关闭，开关状态保存在本机的
 
 ## 手工调谱
 
-运行 `npm run editor`，打开 [127.0.0.1:4175](http://127.0.0.1:4175/)。它读取 `source/site.json` 已登记曲目的练习 M4A、歌词和当前修订谱面。
+运行 `npm run editor`，打开 [127.0.0.1:4175](http://127.0.0.1:4175/)。它读取 `source/site.json` 已登记曲目的练习 M4A、歌词和当前修订谱面。缺少本地录音时，调谱台自动下载所选全曲，核对字节数、时长和 SHA-256，再保存到 `assets/<编号_原题>.m4a`。试听和波形只触发一次下载。切歌或重启后直接读取本机文件，无需点击「保存修订」。
 
 1. 点全曲波形、段落或歌词跳转。用 2–32 秒范围放大局部，可降到 0.5 倍播放。点选 Call 后按「循环试听」，或在两处播放位置分别按「设 A」「设 B」，再开启循环。可打开提示音听移动后的落点。
 2. 拖色块平移整段，选中后拖两侧手柄调起点或收尾。前挥、快挥、里打和上升气流在「动作区间」面板调节，无圆点或逐拍提示音。里跳、拍手等可拖小圆点移动单个落点。可输入精确到毫秒的秒数，用方向键或加减按钮微调。「对齐播放头」把所选位置移到当前时间。
@@ -49,7 +51,7 @@ Call 本歌词栏的「罗马音」默认关闭，开关状态保存在本机的
 
 | 修改对象 | 唯一维护位置 | 字段和约定 |
 | --- | --- | --- |
-| 站名、默认歌曲、分页、语言、演唱团队、演出系列、媒体地址、录音清单 | [source/site.json](../source/site.json) | `defaultTrack`、`pageSize`、`locales`、`teams`、`series`、`tracks`、`mediaBaseUrl` |
+| 站名、默认歌曲、分页、语言、演唱团队、演出系列、录音清单 | [source/site.json](../source/site.json) | `defaultTrack`、`pageSize`、`locales`、`teams`、`series`、`tracks` |
 | 曲库与演出 | [source/catalog.json](../source/catalog.json) | 歌曲 ID 稳定，别名只用于搜索。每场绑定独立 ID、系列、届次、城市、日期、场别和有序条目。曲单出处保留在演出详情 |
 | 标题、按钮、辅助标签、场别、教学和动作解释 | [简中](../source/locales/zh-CN.json) · [英文](../source/locales/en.json) | 新语言复制一份同名键，加入配置里的语言列表。默认简中。新增段落需补齐其他语言的段名，并通过构建校验。原题、日语歌词和喊词不翻译 |
 | 单曲 | [source/tracks/pjsk-368_アイムマイン/](../source/tracks/pjsk-368_アイムマイン/) | 每首歌的全曲文件、封面和谱面目录共用「编号_原题」，详见[命名规则](03-assets.md) |
@@ -121,23 +123,27 @@ Call 本歌词栏的「罗马音」默认关闭，开关状态保存在本机的
 | 页面源码、构建工具、模板、规则和文档 | 提交 | 只发布运行所需 HTML、CSS、JS | 同一仓库管理 |
 | 站点 JSON、曲目、语言、LRC、初稿、参考和修订 | 提交 | 仅生成面向浏览器的数据 | 参考记录跟随对应曲目版本 |
 | 站点标记与封面 | 提交 | 发布 | 322 张游戏封面和 38 张演出封面合计约 27.6 MB，去重复用并延迟加载 |
-| 播放用全曲 M4A | 提交 | 默认包含 | 正式音轨放入 `assets/` 根目录。只复制登记在配置中的全曲，使用相对路径播放 |
+| 播放用全曲 M4A | 忽略 | 不包含 | 本机放在 `assets/` 根目录，正式版本按摘要存放在私有 R2 桶 |
+| `functions/audio/` 与根 `wrangler.jsonc` | 提交 | 由 Wrangler 编译 | 仅 Cloudflare Pages 部署时绑定正式桶，浏览器从同域播放 |
+| `cloud/` 下的 Worker 和配置 | 提交源码 | 不进入静态包 | 由管理员单独部署，密钥不入库 |
 | 原始母带、伴奏、多轨、演出录像、分析缓存 | 忽略 | 不发布 | 放在项目外的私有文件库或已忽略的 `media/`，参考表只记档案号、时间范围和观察结果 |
 | `.generated/`、`dist/`、压缩包、工作草稿 | 忽略 | 只部署 `dist/` 内容 | 构建目录可按源文件重建 |
 
-每个录音版本只保留一份正式播放文件，替换时一并更新配置的时长、字节数和摘要。旧版本通过 Git 追溯。
+每个录音版本只保留一份正式播放文件，替换时一并更新配置的时长、字节数和摘要。Git 追溯清单和谱面，R2 按摘要区分录音版本。
 
 ### 换电脑
 
-克隆仓库后依次运行 `npm ci` 和 `npm run dev` 启动开发服务。构建会按[配置](../source/site.json)校验录音的字节数和 SHA-256。若旧工作副本已有同名未跟踪音轨，先备份到仓库外，再执行 `git pull --ff-only`。
+首次可用 `git clone --depth 1` 克隆最新版本，避免下载迁移前的音频历史。运行 `npm ci` 和 `npm run dev` 即可在线练习。需要离线全曲时运行 `npm run assets:pull -- pjsk-368`，省略编号可补齐全库。
+
+从仍跟踪 M4A 的旧工作副本更新时，Git 会移除旧提交中的已跟踪文件。若想保留本机全曲，先在仓库外备份，更新后恢复到 `assets/` 并用 `npm run assets:status` 核对。
 
 ### 部署
 
-提交改动默认直接推送 `main`，由 GitHub Actions 发布网站。用户明确指定其他分支或暂不发布时，按当次要求执行。
+[发布工作流](../.github/workflows/pages.yml) 只从 `main` 发布到 Cloudflare Pages。推送后自动运行，也可以在 [Actions](https://github.com/ichika99/SekaiCaller/actions/workflows/pages.yml) 选择 `Run workflow`，指定 `main`。部署环境和操作命令见[录音同步与 R2 发布](08-media.md)。
 
-1. GitHub Pages 的发布来源设为 GitHub Actions，详见 [GitHub 官方工作流说明](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。[发布工作流](../.github/workflows/pages.yml) 在推送到 `main` 后自动运行。也可在 [Actions](https://github.com/ichika99/SekaiCaller/actions/workflows/pages.yml) 选择 `Run workflow`，指定 `main` 手动发布。
-2. 工作流执行 `npm ci` 安装锁定的依赖，再运行 `npm test`。默认配置会把登记的音频复制到 `dist/assets/`，校验每首歌的相对路径、字节数和 SHA-256。缺音频、录音不符、谱面校验失败或混入非发布文件都会阻止上传。上一次成功部署的版本仍可访问。
-3. 仅上传 `dist/` 内容，保留同目录结构。不要将仓库根目录、`source/` 或 `.generated/` 直接设为发布根目录。构建会重建输出目录，不要手动存放其他文件。
-4. 默认直接推送到 `main` 触发发布，推送成功即可交付，无需等待或检查部署状态。无需打开线上站点、下载线上文件比对或重测播放器。只有用户明确要求或反馈线上故障时才排查线上环境。
+1. 新增或换源时，核对最终 M4A 和谱面，运行 `npm test` 后用 `assets:publish`（管理员）或 `assets:push`（成员）按编号上传对应版本。只改谱面、封面或页面可跳过上传。
+2. 提交清单、封面、谱面和代码。默认直接推送 `main`，用户明确指定其他分支或暂不发布时遵循当次要求。不要提交录音或上传凭证。
+3. 工作流执行 `npm ci` 和 `npm test`，再按清单检查正式桶，从暂存桶补齐缺失版本，校验音频响应。清单首次校验、缓存失效和手动勾选 `full` 时整库回读，平时只对新增、换源和补传录音做完整回读。失败时停止发布。
+4. 由 Wrangler 发布 `dist/` 和 `functions/audio/`。静态文件仅取自 `dist/`，仓库根目录、`source/` 和 `.generated/` 均不能设为发布根目录。清单以外的录音不会自动删除。
 
-**可选外部音源**　保留 `source/site.json` 的 `mediaBaseUrl` 为空即可随站发布。将来若迁移至对象存储，可填写支持按字节范围读取的 HTTPS 媒体目录，或在运行构建的环境中显式设置优先级更高的 `MEDIA_BASE_URL`。此时 `dist/` 引用外部地址，需另行检查文件可达性。地址会公开，不能包含密钥。当前 Pages 工作流不读取同名仓库变量。
+推送成功即可交付，无需等待或检查部署状态。只有用户明确要求或反馈线上故障时才排查线上环境。

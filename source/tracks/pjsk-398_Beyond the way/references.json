@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-398",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2630255369",
+  "lyrics": "https://lrclib.net/api/get/13535386",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10807/",
+      "note": "Vivid BAD SQUAD 第九张单曲第一轨，使用与初音ミク合唱的录音。"
+    },
+    {
+      "id": "vocal",
+      "url": "https://www.youtube.com/watch?v=UAzw5B-35kI",
+      "note": "按官方 MV 标题与简介确认合唱阵容。"
+    },
+    {
+      "id": "sync",
+      "url": "https://music.163.com/api/song/lyric?id=2630255369&lv=-1",
+      "note": "对照完整录音的副歌、后半说唱和最后的短句。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-398_Beyond the way.m4a",
+      "note": "开头独立的掌声从 2.236 秒隔 0.96 秒拍十三次。第二次开头改为隔 1.92 秒拍四次，125.596 秒收手，后面的短击回到鼓组。两处 mellow 只跟声，第二次的短采样不要求模仿手势。末尾让出口白，跟重音收棒。"
+    }
+  ]
+}

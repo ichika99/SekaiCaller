@@ -1,4 +1,5 @@
 import { onBeforeUnmount, onMounted, ref, shallowRef, watch, type ComputedRef, type Ref } from 'vue'
+import words from '../../source/locales/editor/zh-CN.json'
 
 export type Loop = { a: number | null; b: number | null; enabled: boolean }
 export type Click = { at: number; voice: boolean; accent: boolean }
@@ -16,7 +17,7 @@ export function useAudio(duration: Ref<number>, loop: Ref<Loop>, points: Compute
   audio.hidden = true
   audio.dataset.editorAudio = ''
   const position = ref(0), playing = ref(false), rate = ref(1), volume = ref(0.85), clicks = ref(false)
-  const audioError = ref(false), waveError = ref(false), peaks = shallowRef<Float32Array>()
+  const audioError = ref(''), waveError = ref(false), peaks = shallowRef<Float32Array>()
   let frame = 0, pending: number | null = null, waveJob: AbortController | undefined
   let ctx: AudioContext | undefined, nextClick = 0, last = 0
   const scheduled = new Set<OscillatorNode>()
@@ -84,9 +85,8 @@ export function useAudio(duration: Ref<number>, loop: Ref<Loop>, points: Compute
     const { a, b, enabled } = loop.value
     if (enabled && a !== null && b !== null && (position.value < a || position.value >= b)) seek(a)
     arm()
-    audioError.value = false
     try { await audio.play() }
-    catch (e) { if (!(e instanceof DOMException && e.name === 'AbortError')) audioError.value = true }
+    catch (e) { if (!(e instanceof DOMException && e.name === 'AbortError')) audioError.value ||= words.audioError }
   }
   const toggle = () => { if (audio.paused) void play(); else audio.pause() }
   function toggleClicks() {
@@ -99,7 +99,7 @@ export function useAudio(duration: Ref<number>, loop: Ref<Loop>, points: Compute
     waveJob = job
     audio.pause()
     playing.value = false
-    audioError.value = false
+    audioError.value = ''
     waveError.value = false
     peaks.value = undefined
     position.value = 0
@@ -109,7 +109,11 @@ export function useAudio(duration: Ref<number>, loop: Ref<Loop>, points: Compute
     audio.playbackRate = rate.value
     try {
       const response = await fetch(src, { signal: job.signal })
-      if (!response.ok) throw new Error(String(response.status))
+      if (!response.ok) {
+        const result = await response.json().catch(() => null)
+        if (!job.signal.aborted) audioError.value = result?.error || words.audioError
+        return
+      }
       const data = await response.arrayBuffer()
       if (job.signal.aborted) return
       const decoded = await new OfflineAudioContext(1, 1, 44100).decodeAudioData(data)
@@ -139,6 +143,7 @@ export function useAudio(duration: Ref<number>, loop: Ref<Loop>, points: Compute
     }
   }
   audio.onplay = () => {
+    audioError.value = ''
     playing.value = true
     cancelAnimationFrame(frame)
     reset()
@@ -156,7 +161,7 @@ export function useAudio(duration: Ref<number>, loop: Ref<Loop>, points: Compute
       void play()
     } else position.value = duration.value
   }
-  audio.onerror = () => { audioError.value = true; playing.value = false }
+  audio.onerror = () => { audioError.value ||= words.audioError; playing.value = false }
   watch(rate, value => { audio.playbackRate = value; reset() })
   watch(volume, value => { audio.volume = value })
   watch([points, clicks, loop], () => reset())

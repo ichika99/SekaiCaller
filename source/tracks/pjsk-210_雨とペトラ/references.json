@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-210",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Zx4y1k72Q/?p=4",
+  "lyrics": "https://lrclib.net/api/get/6587175",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10755/",
+      "note": "SEKAI ALBUM vol.2 第 4 轨，采用東雲彰人、青柳冬弥与鏡音レン合唱版。"
+    },
+    {
+      "id": "artists",
+      "url": "https://songbpm.com/%40vivid-bad-squad/yu-topetora-feat--dong-yun-zhang-ren-qing-liu-dong-mi-jing-yin-ren-QH4rH7EhKY",
+      "note": "核对三人版署名与时长。平台给出半速估计，最终录音从头尾反推为 195 BPM。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-210_雨とペトラ.m4a",
+      "note": "从 0.841 秒的短引句起挥，吉他主旋律响起后按 195 BPM 的二、四拍编排里跳。前奏 30 次、第一间奏 14 次都在主歌前收声，第二间奏跟滚奏换快挥。两句弱唱分开抬棒，尾奏只到节奏组收束前的第 28 声，留出吉他尾句。"
+    }
+  ]
+}

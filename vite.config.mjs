@@ -1,10 +1,12 @@
 import { defineConfig, normalizePath } from 'vite'
 import vue from '@vitejs/plugin-vue'
+import { readFileSync } from 'node:fs'
 import { extname, resolve } from 'node:path'
 import { buildContent, compileContent } from './tools/build.mjs'
 import { stream } from './tools/stream.mjs'
+import { localAudio } from './tools/local-audio.mjs'
 
-const types = { '.m4a': 'audio/mp4', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.wav': 'audio/wav' }
+const types = { '.webp': 'image/webp', '.svg': 'image/svg+xml', '.wav': 'audio/wav' }
 
 function configureServer(server) {
   let content = compileContent({ dev: true })
@@ -31,6 +33,7 @@ function configureServer(server) {
   })
   server.httpServer?.once('close', () => clearTimeout(rebuild))
 
+  server.middlewares.use(localAudio(() => content.tracks))
   server.middlewares.use((req, res, next) => {
     if (!/^\/(data|assets)\//.test(req.url)) return next()
     if (!['GET', 'HEAD'].includes(req.method)) return res.writeHead(405).end()
@@ -50,6 +53,11 @@ function configureServer(server) {
   })
 }
 
+function configurePreviewServer(server) {
+  const { tracks } = JSON.parse(readFileSync('source/site.json', 'utf8'))
+  server.middlewares.use(localAudio(() => tracks))
+}
+
 export default defineConfig(({ command }) => {
   const build = command === 'build'
   if (build) buildContent()
@@ -59,7 +67,7 @@ export default defineConfig(({ command }) => {
     publicDir: build ? '../.generated' : false,
     plugins: [
       vue({ template: { transformAssetUrls: false } }),
-      { name: 'sekaicaller-content', configureServer },
+      { name: 'sekaicaller-content', configureServer, configurePreviewServer },
     ],
     server: {
       host: '127.0.0.1',

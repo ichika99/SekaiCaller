@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-188",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122283418",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122283418&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10753/",
+      "note": "核对 MORE MORE JUMP！《SEKAI ALBUM vol.2》的五人版，采用含初音ミク的人声。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12758437180.html",
+      "note": "按全曲分声核「夢惑う」和「この夜を」的轮换，保留歌手之间的接唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-188_心予報.m4a",
+      "note": "前奏、尾奏保留切分采样，按器乐律动挥棒。首轮副歌后在短击前收势，等环境声过去。弱副歌两次缓抬，末轮按逐拍低鼓加密，未另配接喊。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/11653457",
+      "note": "核对末轮「伝えてしまえ」与「相まって」后的延声。"
+    }
+  ]
+}

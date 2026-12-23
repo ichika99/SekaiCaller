@@ -1,0 +1,35 @@
+{
+  "songId": "pjsk-405",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2633204063",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2633204063&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10808/",
+      "note": "确认第九张单曲首轨《MOTTO!!!》，采用含初音ミク的五人演唱。"
+    },
+    {
+      "id": "parts",
+      "url": "https://lrclib.net/api/get/15065476",
+      "note": "补上前奏与结尾的 Papapara，按后一次不同的收尾分行。"
+    },
+    {
+      "id": "chant",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc",
+      "note": "区分两轮主副歌与「みんな」另起的一组短答，和声起止按专辑重定。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-405_MOTTO!!!.m4a",
+      "note": "两轮ハイ都在句尾，未按整拍提前。桥段三声愛逐拍回应，接 Jump 后减轻手势，尾声再跟唱拟声句。开场的短和声不单列接词，铜管间奏的十四次里跳为本站安排。"
+    },
+    {
+      "id": "live",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/72.html",
+      "note": "补核「愛 愛 愛」及「Jump」，「ハイタッチ」按唱词保留。"
+    }
+  ]
+}

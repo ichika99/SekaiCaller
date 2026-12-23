@@ -1,0 +1,27 @@
+{
+  "draftSha256": "1cd6f3518d9b5effbbfbc9390a31a43f30f159f56e5746be3eae5bf341adbf3d",
+  "changes": [
+    {
+      "at": 101.201,
+      "kind": "fast",
+      "set": {
+        "end": 109.968
+      },
+      "basis": "「けど」拉长后伴奏断开，在吸气前收手。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 113.201,
+      "kind": "fast",
+      "set": {
+        "at": 111.31
+      },
+      "basis": "先让出「そんな」的弱起，到鼓组齐落时重新快挥。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

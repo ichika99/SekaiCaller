@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-27",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Y5411D7iG/?p=5",
+  "lyrics": "https://lrclib.net/api/get/3339673",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10499/",
+      "note": "SEKAI ALBUM vol.1 第 4 轨，采用小豆沢こはね、白石杏与巡音ルカ合唱版。"
+    },
+    {
+      "id": "vocal",
+      "url": "https://pjsekai.com/?46500dfeae=",
+      "note": "核对游戏常规 SEKAI 版演唱阵容和拍速。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-27_Just Be Friends.m4a",
+      "note": "先听引擎声和鼓引子，再按二、四拍试十五声里跳。前两次英文合唱都连着重复标题两遍，第二轮主歌先抬棒。末段从「これでおしまいさ」后只跟主线标题，不叠唱插入的和声，最后一句落在 294 秒附近。"
+    }
+  ]
+}

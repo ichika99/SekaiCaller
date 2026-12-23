@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-159",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=76",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2057797336&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10626/",
+      "note": "核对第 4 张单曲第一轨与伴奏版的区别。采用 Leo/need 与鏡音レン合唱的完整 2DMV，保留开头的静默。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-159_STAGE OF SEKAI.m4a",
+      "note": "片头按人声把「君が」定位到 2.66 秒。过门先等吉他短停，再编排 15 声里跳。第二轮预副歌在「けど」后短收。末段让出「君に届けよう」的延音，尾奏再跟 15 声，最后的齐奏收棒。"
+    }
+  ]
+}

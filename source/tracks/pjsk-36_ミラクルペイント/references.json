@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-36",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1919134558",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1919134558&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10491/",
+      "note": "核对 SEKAI ALBUM vol.1 收录的四人和初音ミク合唱版本。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12758062934.html",
+      "note": "依分声表区分四人标题句及全体合唱的尾句。序唱、两段即兴拟声和收尾用 ♪ 定位。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-36_ミラクルペイント.m4a",
+      "note": "开头从拟声起句轻挥，乐队进入后按摇摆节奏的弱拍换里打。第一轮副歌与第二段之间保留钢琴、拟声、管乐和短停顿。桥段配器减薄时缓抬，结尾只跟合唱的 I love you，最后一串无伴奏拟声留空。"
+    }
+  ]
+}

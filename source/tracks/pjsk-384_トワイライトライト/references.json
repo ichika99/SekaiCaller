@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-384",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2620091496",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2620091496&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10805/",
+      "note": "核实第 9 张单曲第一轨，采用 25時、ナイトコードで。与初音ミク五人版。"
+    },
+    {
+      "id": "live",
+      "url": "https://note.com/107wonder39/n/n3b75a40b3e30",
+      "note": "从昼场观众手记定位末副歌后的交替独唱，保留给角色演唱。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-384_トワイライトライト.m4a",
+      "note": "起句按钢琴与独唱抬棒。「ここにいるよ」两次都在问句之间松手，副歌按较宽的两拍挥。弱副歌低鼓回来时已有前句延音，等「その想い」起句再恢复前挥。最后三次「笑って」顺长音抬棒，合奏切断时收。"
+    }
+  ]
+}

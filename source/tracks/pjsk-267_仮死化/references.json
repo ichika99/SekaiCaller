@@ -1,0 +1,35 @@
+{
+  "songId": "pjsk-267",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2071225244",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2071225244&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10681/",
+      "note": "Vivid BAD SQUAD 第六张单曲《虚ろを扇ぐ/仮死化》第二轨。"
+    },
+    {
+      "id": "vocal",
+      "url": "https://www.youtube.com/watch?v=Mj38FoEYVGA",
+      "note": "按官方 MV 标题与简介确认合唱阵容。"
+    },
+    {
+      "id": "oh",
+      "url": "https://lrclib.net/api/get/11171018",
+      "note": "按同版分句补足三轮 Whoa，第一声接在各段末字延音上。"
+    },
+    {
+      "id": "calls",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/82.html",
+      "note": "民间谱提到开头与结尾合唱，录音中第一轮副歌后也有相同旋律，三处均按同拍跟唱编排。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-267_仮死化.m4a",
+      "note": "开头先抬棒，第二次「息が」已有鼓组，直接快挥。三处合唱第一音在 22.058、108.145、216.405 秒，下一句从强拍前一拍半进入，尾句留给鼓花。中段弦乐只抬棒，末轮不额外加喊。"
+    }
+  ]
+}

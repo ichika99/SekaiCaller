@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-411",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2639623646",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2639623646&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10809/",
+      "note": "核实第九张单曲的第一首，使用初音ミク与四人合唱、含桥段和延长末副歌的版本。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12844884423.html",
+      "note": "据首轮分声区分ミク独唱、两组对唱及全体的「はじまる」。"
+    },
+    {
+      "id": "live",
+      "url": "https://note.com/nagi_sky/n/ne8fb09bf5e90",
+      "note": "4th 观众记录提及弱副歌的缓慢抬手，用来定位上升气流，未照搬舞步。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-411_世界を照らすテトラッド.m4a",
+      "note": "序唱从 0.657 秒的重拍起挥。前奏与间奏在鼓花前分别收住 7、10 声里跳。三个短句「はじまる」「一緒に」「いくよ」按每轮弱起单独跟唱，手部等下一拍。末轮先隔拍挥，低鼓持续加密后换快挥，最后长音抬棒，鼓花过后随全奏收势。"
+    }
+  ]
+}

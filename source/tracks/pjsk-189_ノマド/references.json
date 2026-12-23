@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-189",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1hy4y1B7S4/?p=22",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2051254512&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10653/",
+      "note": "对照第 5 张单曲第一轨与伴奏版，采用含鏡音リン的完整合唱，片头从渐入的合成器起算。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-189_ノマド.m4a",
+      "note": "首轮与末轮副歌前各有两下独立掌声，首对在 55.99 和 56.32 秒，前面的低鼓不拍。第二轮同处改用贝斯衔接，仍然前挥。两次「それだけだ」留出换气，尾奏跟合奏到打散的收句。"
+    }
+  ]
+}

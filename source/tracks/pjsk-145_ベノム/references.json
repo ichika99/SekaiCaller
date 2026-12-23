@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-145",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1935704601",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1935704601&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10495/",
+      "note": "核对 SEKAI ALBUM vol.1 第 12 轨，采用東雲絵名、暁山瑞希双人版。"
+    },
+    {
+      "id": "words",
+      "url": "https://www.uta-net.com/song/316960/",
+      "note": "核对三轮末句和最后一次的三连重复，接声只取末尾短字。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-145_ベノム.m4a",
+      "note": "三次句末按录音跟「めっ！」，第二次前面换成「滅べ」。前奏编排十五声，长短两段间奏各取开头十四声，长间奏后半的吉他独奏改前挥。尾奏十四声后以鼓花和落音收束。"
+    }
+  ]
+}

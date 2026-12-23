@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-441",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2720977464",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2720977464&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10901/",
+      "note": "SEKAI ALBUM vol.3 第 7 轨，采用四人与 MEIKO 合唱版。"
+    },
+    {
+      "id": "vocal",
+      "url": "https://pjsekai.com/?a23842bcf0=",
+      "note": "核对游戏常规 SEKAI 版演唱阵容和拍速。"
+    },
+    {
+      "id": "sync",
+      "url": "https://lrclib.net/api/get/23096609",
+      "note": "对照两轮副歌的词差，将首轮收尾的「だから」分开。末段无词拟声以 ♪ 定位。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-441_酔いどれ知らず.m4a",
+      "note": "贝斯与短击交替时在二、四拍里打，前奏的停顿在间奏没有照搬。两轮让开「そして」「それは」，只编同拍跟唱两组双字重音。118.343 秒起的拟声不接，在 130.865 秒换回正拍跟低音收尾。"
+    }
+  ]
+}

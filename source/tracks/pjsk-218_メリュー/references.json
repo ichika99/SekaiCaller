@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-218",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2111988590",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2111988590&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10749/",
+      "note": "核对 SEKAI ALBUM vol.2 第 5 轨的宵崎奏、朝比奈まふゆ与初音ミク版，第一句从人声弱起。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-218_メリュー.m4a",
+      "note": "开头先让出「夕」的弱起，跟第一下吉他。第一间奏保留旋律线，第二间奏等独奏抽空再随鼓组恢复。末段「ままで」后停到齐奏回归，最后一句唱到中间撤下伴奏，留出独唱和最后的齐击。"
+    }
+  ]
+}

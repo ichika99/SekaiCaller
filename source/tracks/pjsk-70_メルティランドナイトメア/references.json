@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-70",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1924741052",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1924741052&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10493/",
+      "note": "核对 MORE MORE JUMP！《SEKAI ALBUM vol.1》收录的五人版。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12730491837.html",
+      "note": "检查「わんつーさんはい」由みのり和愛莉唱，不加独立接喊。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-70_メルティランドナイトメア.m4a",
+      "note": "前奏从吉他进入，首轮副歌前留出断拍。间奏低音下滑处分两组里跳各七声，位置及次数为本站编排。最后一轮「ゼロになって」只随人声缓抬。"
+    },
+    {
+      "id": "lyrics",
+      "url": "https://www.uta-net.com/song/315080/",
+      "note": "复查两轮「スターリーナイト」和「ディナータイム」的不同唱词。"
+    }
+  ]
+}

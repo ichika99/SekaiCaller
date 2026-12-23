@@ -1,13 +1,16 @@
 import assert from 'node:assert/strict'
 import { createHash, randomUUID } from 'node:crypto'
 import { once } from 'node:events'
-import { mkdtempSync, mkdirSync, readFileSync, rmdirSync, unlinkSync, writeFileSync } from 'node:fs'
+import { mkdtempSync, mkdirSync, readdirSync, readFileSync, rmdirSync, unlinkSync, writeFileSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
+import { Readable, Writable } from 'node:stream'
+import { finished } from 'node:stream/promises'
 import { test } from 'node:test'
 import { pathToFileURL } from 'node:url'
 import { editorApi } from './editor.mjs'
+import { DEFAULT_MEDIA_ORIGIN, recordingInfo } from './recordings.mjs'
 import { sheetIssues, alertLabel, cuePoints, isIntervalKind, regularKinds } from '../src/editor/sheet-rules.mjs'
 import { cueRanges, cueRuns } from '../src/cueRuns.mjs'
 import { compileTrack } from './sheets.mjs'
@@ -23,12 +26,14 @@ test('特别说明渲染 Markdown，只允许 HTTP(S) 链接，禁用原始 HTML
 
 const { calls } = JSON.parse(readFileSync(new URL('../source/locales/zh-CN.json', import.meta.url)))
 
-async function editorFixture(t, cues, review) {
+async function editorFixture(t, cues, review, fetcher = () => assert.fail('不应读取远端录音')) {
   const folder = mkdtempSync(join(tmpdir(), 'sekaicaller-editor-'))
   const root = pathToFileURL(folder + '/')
-  const dirs = ['source', 'source/locales', 'source/tracks', 'source/tracks/pjsk-1_Fixture']
+  const assets = join(folder, 'assets')
+  const dirs = ['assets', 'source', 'source/locales', 'source/tracks', 'source/tracks/pjsk-1_Fixture']
   const written = []
   t.after(() => {
+    for (const name of readdirSync(assets)) unlinkSync(join(assets, name))
     for (const file of written.reverse()) unlinkSync(file)
     for (const dir of dirs.toReversed()) rmdirSync(new URL(dir, root))
     rmdirSync(root)
@@ -40,9 +45,16 @@ async function editorFixture(t, cues, review) {
     written.push(file)
     return file
   }
-  const track = { id: 'pjsk-1', file: 'pjsk-1_Fixture.m4a', duration: 12 }
+  const recording = Buffer.alloc(128)
+  for (const [at, length, type] of [[0,20,'ftyp'], [20,36,'moov'], [28,28,'mvhd'], [56,72,'mdat']]) {
+    recording.writeUInt32BE(length, at)
+    recording.write(type, at + 4)
+  }
+  recording.writeUInt32BE(1000, 48)
+  recording.writeUInt32BE(12000, 52)
+  const track = { id: 'pjsk-1', file: 'pjsk-1_Fixture.m4a', ...recordingInfo(recording) }
   write('source/site.json', { defaultTrack: track.id, defaultLocale: 'zh-CN', tracks: [track] })
-  write('source/catalog.json', { songs: [{ id: track.id, title: 'Fixture' }] })
+  write('source/catalog.json', { songs: [{ id: track.id, gameId: 1, title: 'Fixture' }] })
   write('source/locales/zh-CN.json', { calls })
   const dir = dirs.at(-1) + '/'
   const raw = JSON.stringify({ sections: [{ at: 0, name: '起段' }], cues }) + '\n'
@@ -56,28 +68,150 @@ async function editorFixture(t, cues, review) {
   const reviewFile = write(dir + 'review.json', { draftSha256, ...review })
 
   let handler
-  editorApi(root).configureServer({ middlewares: { use(fn) { handler = fn } } })
+  function restart() {
+    editorApi(root, { fetcher, env: {} }).configureServer({ middlewares: { use(fn) { handler = fn } } })
+  }
+  restart()
   const server = createServer((req, res) => handler(req, res, () => res.writeHead(404).end()))
   t.after(() => server.close())
   server.listen(0, '127.0.0.1')
   await once(server, 'listening')
-  const url = 'http://127.0.0.1:' + server.address().port + '/__editor/tracks/' + track.id
-  const put = (revision, rows, specialNote) => fetch(url, {
+  const host = '127.0.0.1:' + server.address().port
+  const path = '/__editor/tracks/' + track.id
+  let offline = false
+  async function request(options = {}) {
+    if (!offline) {
+      try {
+        return await fetch('http://' + host + path, options)
+      } catch (error) {
+        if (error.cause?.syscall !== 'connect' || error.cause.code !== 'EACCES') throw error
+        t.diagnostic('当前环境禁止本机回环连接，改用进程内调谱中间件')
+        offline = true
+      }
+    }
+    return invoke(path, options)
+  }
+  // Exercise both JSON responses and streamed files without requiring loopback access.
+  async function invoke(url, options = {}) {
+    const req = Readable.from(options.body ? [Buffer.from(options.body)] : [])
+    req.url = url
+    req.method = options.method ?? 'GET'
+    req.headers = { host, ...Object.fromEntries(new Headers(options.headers)) }
+    const chunks = []
+    const res = new Writable({ write(chunk, _, done) { chunks.push(chunk); done() } })
+    let init
+    res.writeHead = (status, headers) => {
+      init = { status, headers }
+      return res
+    }
+    await handler(req, res, () => assert.fail('未匹配调谱接口'))
+    await finished(res)
+    return new Response(chunks.length ? Buffer.concat(chunks) : null, init)
+  }
+  const put = (revision, rows, specialNote) => request({
     method: 'PUT', headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ revision, rows, note: '对准鼓声', specialNote }),
   })
-  return { root, track, raw, blindFile, draftSha256, reviewFile, url, put }
+  const audio = options => invoke(path + '/audio', options)
+  const file = join(assets, track.file)
+  return { root, track, raw, blindFile, draftSha256, reviewFile, request, put, audio, recording, assets, file, restart }
 }
 
+test('调谱台并发试听和波形只下载一次，校验后保存，重启后复用本地录音', async t => {
+  const urls = []
+  const { track, recording, request, audio, assets, file, restart } = await editorFixture(t, [], { changes: [] }, async url => {
+    urls.push(url)
+    return new Response(recording, { headers: { 'Content-Type': 'audio/mp4' } })
+  })
+  assert.equal((await request()).status, 200)
+  assert.equal(urls.length, 0)
+  const [wave, playback] = await Promise.all([audio(), audio({ headers: { Range: 'bytes=-12' } })])
+  assert.equal(wave.status, 200)
+  assert.deepEqual(Buffer.from(await wave.arrayBuffer()), recording)
+  assert.equal(playback.status, 206)
+  assert.equal(playback.headers.get('content-range'), 'bytes 116-127/128')
+  assert.deepEqual(Buffer.from(await playback.arrayBuffer()), recording.subarray(-12))
+  assert.deepEqual(readdirSync(assets), [track.file])
+  assert.deepEqual(readFileSync(file), recording)
+  restart()
+  assert.deepEqual(Buffer.from(await (await audio()).arrayBuffer()), recording)
+  assert.equal((await audio({ method: 'HEAD' })).headers.get('content-length'), '128')
+  assert.equal((await audio({ headers: { Range: 'bytes=128-' } })).status, 416)
+  assert.deepEqual(urls, [DEFAULT_MEDIA_ORIGIN + '/audio/' + track.sha256 + '/' + track.file])
+})
+
+test('调谱台拒绝跨站触发下载，已有本地文件大小错误时停止读取且不覆盖', async t => {
+  let downloads = 0
+  const { track, audio, assets, file } = await editorFixture(t, [], { changes: [] }, async () => {
+    downloads++
+    return new Response(null, { status: 404 })
+  })
+  assert.equal((await audio({ headers: { 'sec-fetch-site': 'cross-site' } })).status, 403)
+  assert.deepEqual(readdirSync(assets), [])
+  writeFileSync(file, 'local', { flag: 'wx' })
+  assert.equal((await audio()).status, 409)
+  assert.equal(readFileSync(file, 'utf8'), 'local')
+  assert.deepEqual(readdirSync(assets), [track.file])
+  assert.equal(downloads, 0)
+})
+
+test('调谱台拒绝损坏的线上录音，不留临时文件，仍可保存修订并重试下载', async t => {
+  let attempts = 0
+  const cues = [{ kind: 'reply', label: 'ハイ', line: 4, at: 4, end: 4.5 }]
+  const { track, recording, request, audio, put, assets, file } = await editorFixture(t, cues, { changes: [] }, async () => {
+    const bytes = Buffer.from(recording)
+    if (++attempts === 1) bytes[100]++
+    return new Response(bytes, { headers: { 'Content-Type': 'audio/mp4' } })
+  })
+  const failed = await audio()
+  assert.equal(failed.status, 502)
+  assert.match((await failed.json()).error, /校验失败/)
+  assert.deepEqual(readdirSync(assets), [])
+  const { revision, rows } = await (await request()).json()
+  assert.equal((await put(revision, rows, '备注')).status, 200)
+  assert.equal(attempts, 1)
+  assert.deepEqual(Buffer.from(await (await audio()).arrayBuffer()), recording)
+  assert.equal(attempts, 2)
+  assert.deepEqual(readdirSync(assets), [track.file])
+  assert.deepEqual(readFileSync(file), recording)
+})
+
+test('调谱台下载期间出现同名不同内容的录音，保留并发写入的版本且清理临时文件', async t => {
+  const { track, recording, audio, assets, file } = await editorFixture(t, [], { changes: [] }, async () => {
+    writeFileSync(file, concurrent, { flag: 'wx' })
+    return new Response(recording, { headers: { 'Content-Type': 'audio/mp4' } })
+  })
+  const concurrent = Buffer.from(recording)
+  concurrent[100]++
+  const result = await audio()
+  assert([409, 502].includes(result.status), '录音内容冲突时应停止此次读取')
+  assert.deepEqual(readFileSync(file), concurrent)
+  assert.deepEqual(readdirSync(assets), [track.file])
+})
+
+test('调谱台下载期间清单已换音源，拒绝将旧版本写入本地', async t => {
+  const { root, recording, audio, assets } = await editorFixture(t, [], { changes: [] }, async () => {
+    const manifest = new URL('source/site.json', root)
+    const site = JSON.parse(readFileSync(manifest, 'utf8'))
+    const replacement = Buffer.from(recording)
+    replacement[100]++
+    site.tracks[0].sha256 = recordingInfo(replacement).sha256
+    writeFileSync(manifest, JSON.stringify(site))
+    return new Response(recording, { headers: { 'Content-Type': 'audio/mp4' } })
+  })
+  assert.equal((await audio()).status, 409)
+  assert.deepEqual(readdirSync(assets), [])
+})
+
 test('手工保存沿用冻结锚点和原引用，新增事件可编译，冲突不覆盖文件', async t => {
-  const { root, track, raw, blindFile, draftSha256, reviewFile, url, put } = await editorFixture(t, [
+  const { root, track, raw, blindFile, draftSha256, reviewFile, request, put } = await editorFixture(t, [
     { kind: 'wave', label: '雨刷 ×2', line: 0, at: 1, end: 3, hits: [1, 2] },
     { kind: 'reply', label: 'ハイ', line: 4, at: 4, end: 4.5 },
   ], {
     sections: [{ at: 0, name: '序唱' }, { at: 4, name: '主歌 A1' }],
     changes: [{ at: 1, kind: 'wave', hits: [1, 2.1], basis: '原复核依据', refs: ['known'] }],
   })
-  const initial = await (await fetch(url)).json()
+  const initial = await (await request()).json()
   assert.equal(initial.references.check[0].id, 'known')
   assert.equal(initial.review.changes[0].basis, '原复核依据')
   assert.deepEqual(initial.sections.map(s => s.name), ['序唱', '主歌 A1'])
@@ -113,7 +247,7 @@ test('手工保存沿用冻结锚点和原引用，新增事件可编译，冲�
   const updated = await (await put(revision, rows, specialNote)).json()
   assert.deepEqual(updated.review, { ...review, specialNote })
   assert.equal((await put(revision, rows, '')).status, 409)
-  const reopened = await (await fetch(url)).json()
+  const reopened = await (await request()).json()
   assert.deepEqual(reopened.review, updated.review)
   assert.deepEqual(reopened.references, initial.references)
   const published = compileTrack(track, 'pjsk-1_Fixture', calls, root)
@@ -132,7 +266,7 @@ test('手工保存沿用冻结锚点和原引用，新增事件可编译，冲�
 
 test('调谱和发布只显示区间，旧稿改里跳仍继承落点，移动区间只修订选中行', async t => {
   const refs = ['known']
-  const { root, track, raw, blindFile, url, put } = await editorFixture(t, [
+  const { root, track, raw, blindFile, request, put } = await editorFixture(t, [
     { kind: 'hit', label: '里打 ×2', line: 0, at: 1, end: 3, hits: [1, 2] },
     { kind: 'tap', label: '前挥 ×2', line: 4, at: 4, end: 6, hits: [4, 5] },
     { kind: 'raise', label: '上升气流', line: 8, at: 8, end: 10 },
@@ -144,7 +278,7 @@ test('调谱和发布只显示区间，旧稿改里跳仍继承落点，移动�
     additions: [{ id: randomUUID(), basis: '补前挥', refs,
       cue: { kind: 'tap', label: '前挥 ×2', line: 4, at: 6.5, end: 7.9, hits: [6.5, 7.5] } }],
   })
-  const open = async () => (await fetch(url)).json()
+  const open = async () => (await request()).json()
   const compile = () => compileTrack(track, 'pjsk-1_Fixture', calls, root)
   const initial = await open()
   const { draft, reviewed } = compile()

@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-154",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1924741071",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1924741071&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10493/",
+      "note": "核对 MORE MORE JUMP！首张 SEKAI ALBUM 收录曲，以桐谷遥、日野森雫与巡音ルカ合唱版定时。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/2145051",
+      "note": "校对过门前的人声尾句和末轮「遠回り」等词。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-154_地球最後の告白を.m4a",
+      "note": "序唱独立跟长句抬棒，鼓组进入后才按 190 BPM 排过门。独奏不加喊，末轮给「言えたよ」留空。尾奏仅前半里跳，后半改逐拍快挥。上击与次数均为本站安排。"
+    }
+  ]
+}

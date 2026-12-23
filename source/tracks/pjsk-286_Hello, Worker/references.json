@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-286",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122283435",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122283435&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10757/",
+      "note": "核对 Leo/need《SEKAI ALBUM vol.2》与巡音ルカ合唱的完整录音。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12802664108.html",
+      "note": "对照四位成员与ルカ的分声，主歌分句保留给演唱者。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-286_Hello, Worker.m4a",
+      "note": "开头木质短音随鼓组变化，未当作拍手。前奏和过门各排十四、十声里跳，间奏的吉他主旋律用前挥。尾声先留给独唱，后半再起，吉他短击处收棒。"
+    },
+    {
+      "id": "words",
+      "url": "https://www.uta-net.com/song/351524/",
+      "note": "复核最后两轮不同的「今日だけ」和「僕らの物」，末句后另按实声记拖腔。"
+    }
+  ]
+}

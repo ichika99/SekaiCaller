@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-291",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Zx4y1k72Q/?p=9",
+  "lyrics": "https://lrclib.net/api/get/10690795",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10755/",
+      "note": "SEKAI ALBUM vol.2 第 9 轨，采用小豆沢こはね、白石杏、初音ミク与 MEIKO 四人版。"
+    },
+    {
+      "id": "vocal",
+      "url": "https://pjsekai.com/?%E3%83%95%E3%82%A7%E3%83%AC%E3%82%B9=",
+      "note": "核对游戏常规 SEKAI 版演唱阵容和拍速。"
+    },
+    {
+      "id": "text",
+      "url": "https://www.uta-net.com/song/351509/?target=tieup",
+      "note": "核对两轮 Rumor go 的分句、后续接词与末副歌换词。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-291_フェレス.m4a",
+      "note": "前奏让过唱片噪声，按 110 BPM 的大拍跟贝斯。两轮副歌后各跟唱四次成对的 Rumor go，手部维持大拍，后面的英语与日语换人留给原唱。第二轮先让出「本当の私の価値は」，尾奏在最后三次合奏重击前收棒。"
+    }
+  ]
+}

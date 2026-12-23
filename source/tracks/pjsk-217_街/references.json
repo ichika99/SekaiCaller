@@ -1,0 +1,35 @@
+{
+  "songId": "pjsk-217",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2051253533",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2051253533&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10654/",
+      "note": "Vivid BAD SQUAD 第五张单曲《月光/街》第二轨。"
+    },
+    {
+      "id": "vocal",
+      "url": "https://www.youtube.com/watch?v=ue_BSaV1ry4",
+      "note": "按官方 MV 标题与简介确认合唱阵容。"
+    },
+    {
+      "id": "chants",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/13.html",
+      "note": "民间清单将《街》列为有应援的曲目，只作线索。两次 Oh 的分句以录音为准，补入同步词未列的和声。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-217_街.m4a",
+      "note": "序唱先随长句抬棒。两次吉他过门按 128 BPM 的二、四拍编里跳，首轮 15 声给稀疏主歌让位，第二轮 16 声接连续鼓组。两轮主歌后只跟 Oh。尾奏逐拍拆听，208.309 至 213.934 秒共七掌，最后两击给乐队。"
+    },
+    {
+      "id": "vocals",
+      "url": "https://lrclib.net/api/get/22319888",
+      "note": "对照同版歌词中两处 Whoa 的位置。分开回听前一拍后，按第一声清晰的 Oh 定位。"
+    }
+  ]
+}

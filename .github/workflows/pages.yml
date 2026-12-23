@@ -1,8 +1,13 @@
-name: Publish static site
+name: Publish Cloudflare Pages
 on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      full:
+        description: Download and verify every recording in full
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -13,6 +18,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
@@ -24,20 +30,75 @@ jobs:
       - run: npm ci
       - name: Build and verify the site and recordings
         run: npm test
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
+          name: cloudflare-dist
           path: dist
+          if-no-files-found: error
+          retention-days: 1
 
-  deploy:
+  # Only this job receives the recording credential. It uses Node builtins
+  # and a fresh checkout of the tested commit, with no npm lifecycle scripts.
+  recordings:
     needs: build
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    environment: media-production
+    timeout-minutes: 25
+    env:
+      R2_PUBLIC_URL: https://sekaicaller.pages.dev
     steps:
-      - name: Publish
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      # Only a successful recordings job saves a baseline. Never trust the previous
+      # push as proof of verification, since that run may have failed or been skipped.
+      - uses: actions/cache@v5
+        with:
+          path: ${{ runner.temp }}/verified-recordings.json
+          key: verified-recordings-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: verified-recordings-v1-
+      - name: Publish missing recordings and verify the public CDN
+        env:
+          R2_VERIFIED_TRACKS: ${{ runner.temp }}/verified-recordings.json
+          R2_WORKER_URL: ${{ vars.R2_WORKER_URL }}
+          R2_PUBLISH_TOKEN: ${{ secrets.R2_PUBLISH_TOKEN }}
+        run: node tools/assets.mjs publish ${{ inputs.full && '--full' || '' }}
+      - name: Save only verified public recording metadata
+        run: jq '.tracks | map({id, file, bytes, duration, sha256})' source/site.json > "$RUNNER_TEMP/verified-recordings.json"
+
+  cloudflare:
+    needs: [build, recordings]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: media-production
+      url: https://sekaicaller.pages.dev
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /wrangler.jsonc
+            /functions/
+            /cloud/recording-route.mjs
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: cloudflare-dist
+          path: dist
+      - name: Install Wrangler before exposing the deployment credentials
+        run: npx --yes wrangler@4.177.0 --version
+      - name: Publish the verified build and audio function
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --offline --yes wrangler@4.177.0 pages deploy dist --project-name sekaicaller --branch main

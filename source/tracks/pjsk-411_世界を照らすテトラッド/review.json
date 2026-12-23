@@ -1,0 +1,17 @@
+{
+  "draftSha256": "4b1732e9cfcaf28263eff4a00febbd263b488d04d20d8af4c96abf6dc1893b9d",
+  "changes": [
+    {
+      "at": 257.689,
+      "kind": "tap",
+      "set": {
+        "at": 258.853,
+        "end": 259.71
+      },
+      "basis": "前面两下是鼓花，等全奏落下再挥最后一次。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

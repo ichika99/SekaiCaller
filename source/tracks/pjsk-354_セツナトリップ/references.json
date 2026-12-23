@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-354",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2122283423",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2122283423&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10753/",
+      "note": "核对《SEKAI ALBUM vol.2》中みのり、愛莉与鏡音リン的三人版。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12803556901.html",
+      "note": "核对数字开场为愛莉唱词，不当成观众的领喊。"
+    },
+    {
+      "id": "words",
+      "url": "https://lrclib.net/api/get/21401130",
+      "note": "校对数词、酩酊和末段的歌词，去掉同词的重复注音。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-354_セツナトリップ.m4a",
+      "note": "弦乐开头缓抬，乐队进入再排十四声里跳。第一轮「未来」延长，等尾音散开再排十二声。桥段留给「ギターッ」接独奏，尾奏按主旋律前挥，快速收束后不追最后的延音。"
+    }
+  ]
+}

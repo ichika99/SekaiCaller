@@ -1,0 +1,25 @@
+{
+  "songId": "pjsk-69",
+  "date": "2026-12-23",
+  "recording": "https://www.bilibili.com/video/BV1Y5411D7iG/?p=2",
+  "lyrics": "https://lrclib.net/api/get/18768757",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10499/",
+      "note": "SEKAI ALBUM vol.1 第 1 轨，采用東雲彰人、青柳冬弥双人版。"
+    },
+    {
+      "id": "vocal",
+      "url": "https://pjsekai.com/?%E3%83%95%E3%83%A9%E3%82%B8%E3%83%BC%E3%83%AB=",
+      "note": "核对游戏常规 SEKAI 版演唱阵容和拍速。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-69_フラジール.m4a",
+      "note": "开头四拍的短击随伴奏滤去，逐渐收棒，不额外要求拍掌。32.876 和 108.467 秒起各试十五声里跳，末声后让出起唱。第二轮「触れなかったんだ」处低鼓抽走，先停手。键盘与吉他独奏分别快挥、前挥，末句留给二人合唱。"
+    }
+  ]
+}

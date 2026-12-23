@@ -1,14 +1,13 @@
 import assert from 'node:assert/strict'
 import {readFileSync,existsSync,readdirSync} from 'node:fs'
-import {createHash} from 'node:crypto'
 import {assetStem} from './asset-name.mjs'
+import {playbackSource} from './recordings.mjs'
 import {renderSpecialNote} from '../src/editor/special-note.mjs'
 import {cuePoints, isIntervalKind, regularKinds, usesHands} from '../src/editor/sheet-rules.mjs'
 import {cueRanges, cueRuns} from '../src/cueRuns.mjs'
 const local=f=>new URL('../'+f,import.meta.url)
 const read=f=>readFileSync(local(f),'utf8')
 const config=JSON.parse(read('source/site.json'))
-const media=(process.env.MEDIA_BASE_URL?.trim()||config.mediaBaseUrl.trim()).replace(/\/+$/,'')
 const catalog=JSON.parse(read('dist/data/catalog.json'))
 const {shows,songs,site,dictionaries,available}=catalog
 assert.deepEqual(available,config.tracks.map(t=>t.id))
@@ -159,16 +158,8 @@ for(const id of available){
   }
   assert(!/"(?:basis|refs|notes|evidence|draftSha256|references|review|specialNote)"\s*:|iOFCa8N7eZY/.test(read('dist/'+f)))
   const recording=config.tracks.find(t=>t.id===id)
-  if(media){
-    assert.equal(deployed,media+'/'+recording.file)
-  }else{
-    assert.equal(deployed,'assets/'+recording.file,id+' 发布版必须使用相对音频地址')
-    const bytes=readFileSync(local('dist/'+deployed))
-    assert.equal(bytes.toString('ascii',4,8),'ftyp')
-    assert.equal(bytes.length,recording.bytes,id+' 发布音频大小有误')
-    assert.equal(createHash('sha256').update(bytes).digest('hex'),recording.sha256,id+' 发布音频校验失败')
-    files.push(deployed)
-  }
+  assert.equal(deployed,playbackSource(recording),id+' 发布音频地址不符')
+  assert.equal(duration,recording.duration,id+' 发布音频时长不符')
 }
 const deployedFiles=readdirSync(local('dist/'),{recursive:true,withFileTypes:true})
 assert(!deployedFiles.some(f=>f.isSymbolicLink()))

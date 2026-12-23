@@ -1,0 +1,12 @@
+{
+  "name": "sekaicaller-media",
+  "main": "media-worker.mjs",
+  "compatibility_date": "2026-06-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "r2_buckets": [
+    { "binding": "PUBLIC", "bucket_name": "sekaicaller-audio" },
+    { "binding": "STAGING", "bucket_name": "sekaicaller-inbox" }
+  ]
+}

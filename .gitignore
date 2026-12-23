@@ -2,7 +2,7 @@
 node_modules/
 assets/song-tmp/
 *.m4a
-!/assets/*.m4a
+/assets/*.m4a.*.tmp
 media/
 *.mp3
 *.wav
@@ -17,6 +17,8 @@ media/
 *.zip
 *.log
 .env*
+.dev.vars*
+.wrangler/
 /.generated/
 /dist/
 .DS_Store

@@ -12,7 +12,15 @@
     "typecheck": "vue-tsc --noEmit",
     "build": "npm run typecheck && vite build",
     "preview": "vite preview",
-    "test": "npm run build && node tools/verify.mjs && node --test tools/editor-check.mjs"
+    "test": "npm run build && node tools/verify.mjs && node --test tools/editor-check.mjs tools/recordings-check.mjs tools/media-http-check.mjs tools/assets-check.mjs cloud/media-worker-check.mjs tools/pages-audio-check.mjs",
+    "assets:status": "node tools/assets.mjs status",
+    "assets:info": "node tools/assets.mjs info",
+    "assets:verify": "node tools/assets.mjs verify",
+    "assets:pull": "node tools/assets.mjs pull",
+    "assets:push": "node tools/assets.mjs push",
+    "assets:publish": "node tools/assets.mjs publish",
+    "assets:sync": "node tools/assets.mjs sync",
+    "assets:check-remote": "node tools/assets.mjs check-remote"
   },
   "dependencies": {
     "vue": "^3.5.48"

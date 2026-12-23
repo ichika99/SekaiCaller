@@ -1,0 +1,313 @@
+{
+  "sections": [
+    {
+      "at": 0.937,
+      "name": "序唱"
+    },
+    {
+      "at": 22.058,
+      "name": "开场合唱"
+    },
+    {
+      "at": 43.037,
+      "name": "主歌 A1"
+    },
+    {
+      "at": 66.137,
+      "name": "预副歌 B1"
+    },
+    {
+      "at": 86.827,
+      "name": "副歌 C1"
+    },
+    {
+      "at": 108.145,
+      "name": "间奏合唱"
+    },
+    {
+      "at": 129.014,
+      "name": "间奏"
+    },
+    {
+      "at": 150.287,
+      "name": "桥段"
+    },
+    {
+      "at": 170.753,
+      "name": "过门"
+    },
+    {
+      "at": 174.457,
+      "name": "桥段后半"
+    },
+    {
+      "at": 195.017,
+      "name": "末副歌"
+    },
+    {
+      "at": 216.405,
+      "name": "尾声合唱"
+    }
+  ],
+  "cues": [
+    {
+      "line": 0.937,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 1.188,
+      "end": 11.623
+    },
+    {
+      "line": 11.417,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 11.623,
+      "end": 16.84
+    },
+    {
+      "line": 16.597,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 16.84,
+      "end": 21.731
+    },
+    {
+      "line": 22.058,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 22.058,
+      "end": 42.764
+    },
+    {
+      "line": 22.058,
+      "kind": "sing",
+      "label": "Whoa",
+      "at": 22.058,
+      "end": 24.079
+    },
+    {
+      "line": 24.177,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh",
+      "at": 24.177,
+      "end": 26.704
+    },
+    {
+      "line": 26.786,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh",
+      "at": 26.786,
+      "end": 29.313
+    },
+    {
+      "line": 29.395,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh! Whoa",
+      "at": 29.395,
+      "end": 32.411
+    },
+    {
+      "line": 32.492,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh",
+      "at": 32.492,
+      "end": 34.53
+    },
+    {
+      "line": 34.612,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh",
+      "at": 34.612,
+      "end": 37.139
+    },
+    {
+      "line": 37.221,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh! Whoa",
+      "at": 37.221,
+      "end": 41.704
+    },
+    {
+      "line": 43.037,
+      "kind": "hit",
+      "label": "里打",
+      "at": 43.253,
+      "end": 63.145
+    },
+    {
+      "line": 60.937,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 63.797,
+      "end": 65.753
+    },
+    {
+      "line": 66.137,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 66.405,
+      "end": 76.84
+    },
+    {
+      "line": 76.677,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 76.84,
+      "end": 86.786
+    },
+    {
+      "line": 86.827,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 87.275,
+      "end": 107.818
+    },
+    {
+      "line": 108.145,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 108.145,
+      "end": 128.851
+    },
+    {
+      "line": 108.145,
+      "kind": "sing",
+      "label": "Whoa",
+      "at": 108.145,
+      "end": 110.166
+    },
+    {
+      "line": 110.264,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh",
+      "at": 110.264,
+      "end": 112.791
+    },
+    {
+      "line": 112.873,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh",
+      "at": 112.873,
+      "end": 115.4
+    },
+    {
+      "line": 115.481,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh! Whoa",
+      "at": 115.481,
+      "end": 118.498
+    },
+    {
+      "line": 118.579,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh",
+      "at": 118.579,
+      "end": 120.617
+    },
+    {
+      "line": 120.699,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh",
+      "at": 120.699,
+      "end": 123.226
+    },
+    {
+      "line": 123.308,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh! Whoa",
+      "at": 123.308,
+      "end": 127.791
+    },
+    {
+      "line": 129.014,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 131.623,
+      "end": 148.905
+    },
+    {
+      "line": 150.287,
+      "kind": "raise",
+      "label": "上升气流",
+      "at": 149.884,
+      "end": 169.938
+    },
+    {
+      "line": 170.753,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 172.058,
+      "end": 174.014
+    },
+    {
+      "line": 174.457,
+      "kind": "fast",
+      "label": "快挥",
+      "at": 174.666,
+      "end": 194.884
+    },
+    {
+      "line": 195.017,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 195.536,
+      "end": 216.405
+    },
+    {
+      "line": 216.405,
+      "kind": "tap",
+      "label": "前挥",
+      "at": 216.405,
+      "end": 237.112
+    },
+    {
+      "line": 216.405,
+      "kind": "sing",
+      "label": "Whoa",
+      "at": 216.405,
+      "end": 218.427
+    },
+    {
+      "line": 218.525,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh",
+      "at": 218.525,
+      "end": 221.052
+    },
+    {
+      "line": 221.134,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh",
+      "at": 221.134,
+      "end": 223.661
+    },
+    {
+      "line": 223.742,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh! Whoa",
+      "at": 223.742,
+      "end": 226.759
+    },
+    {
+      "line": 226.84,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh",
+      "at": 226.84,
+      "end": 228.878
+    },
+    {
+      "line": 228.96,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh",
+      "at": 228.96,
+      "end": 231.487
+    },
+    {
+      "line": 231.568,
+      "kind": "sing",
+      "label": "Whoa-oh-oh-oh! Whoa",
+      "at": 231.568,
+      "end": 236.052
+    }
+  ]
+}

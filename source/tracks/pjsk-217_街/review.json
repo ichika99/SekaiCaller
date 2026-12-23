@@ -1,0 +1,27 @@
+{
+  "draftSha256": "97bfaa37d678dc7c935c699520bdf25b05cf6c9ce1eb079473bbf9224b281111",
+  "changes": [
+    {
+      "at": 43.309,
+      "kind": "sing",
+      "set": {
+        "label": "Whoa Oh oh oh oh oh oh"
+      },
+      "basis": "拆听前一拍，先有上一句尾音和伴奏，Oh 从下一拍才清晰可辨。",
+      "refs": [
+        "audio"
+      ]
+    },
+    {
+      "at": 144.559,
+      "kind": "sing",
+      "set": {
+        "label": "Whoa Oh oh oh oh oh oh"
+      },
+      "basis": "拆听前一拍，先有上一句尾音和伴奏，Oh 从下一拍才清晰可辨。",
+      "refs": [
+        "audio"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-404",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=2630255370",
+  "lyrics": "https://music.163.com/api/song/lyric?id=2630255370&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10807/",
+      "note": "Vivid BAD SQUAD 第九张单曲第二轨，使用与 MEIKO 合唱的录音。"
+    },
+    {
+      "id": "vocal",
+      "url": "https://pjsekai.com/?blender=",
+      "note": "核对游戏常规 SEKAI 版演唱阵容和拍速。"
+    },
+    {
+      "id": "sync",
+      "url": "https://lrclib.net/api/get/16244427",
+      "note": "对照三处括号分声与尾声唱词，「現在」实际读作「いま」。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-404_blender.m4a",
+      "note": "等人声弱起后和弦落下再抬棒。前段三处括号词是成员轮唱。副歌随逐拍鼓组推到「共に行こう」前的断拍，尾声三次长句以低鼓带回前挥，最后和弦消散前收手。"
+    }
+  ]
+}

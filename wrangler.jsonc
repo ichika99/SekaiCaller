@@ -1,0 +1,8 @@
+{
+  "name": "sekaicaller",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-06-01",
+  "r2_buckets": [
+    { "binding": "AUDIO", "bucket_name": "sekaicaller-audio" }
+  ]
+}

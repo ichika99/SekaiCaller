@@ -203,7 +203,7 @@ function visibleMarkers(track) {
     await p.goto(url)
     await p.waitForSelector('#count');await click('nav '+defaultLink)
     await p.waitForFunction(duration=>Math.abs(document.querySelector('audio').duration-duration)<.1,defaultAudio.duration)
-    assert.equal(await p.locator('audio').getAttribute('src'),'assets/'+defaultAudio.file)
+    assert.equal(await p.locator('audio').getAttribute('src'),first.source)
     await click('#toggle');await p.waitForFunction(()=>document.querySelector('audio').currentTime>.1)
     await click('#toggle')
     assert(await p.locator('#fileHint').isHidden())

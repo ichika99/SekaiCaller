@@ -1,0 +1,20 @@
+{
+  "songId": "pjsk-130",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1996825230",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1996825230&lv=-1",
+  "draft": [
+    {
+      "id": "disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10582/",
+      "note": "以第 3 张单曲第一轨核实录音和曲序。采用初音ミク参与的 Leo/need 版。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-130_フロムトーキョー.m4a",
+      "note": "首个乐器重音早于「不安」。第二轮「結んだ指」让出人声，钢琴间奏前承接「いいさ」长音。末次器乐短句后再接开头旋律，跟乐队最后一击收，不延至混响。"
+    }
+  ]
+}

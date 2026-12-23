@@ -1,0 +1,30 @@
+{
+  "songId": "pjsk-91",
+  "date": "2026-12-23",
+  "recording": "https://music.163.com/song?id=1946819286",
+  "lyrics": "https://music.163.com/api/song/lyric?id=1946819286&lv=-1",
+  "draft": [
+    {
+      "id": "release",
+      "url": "https://bushiroad-music.com/musics/brmm-10497/",
+      "note": "核对 Leo/need 的《SEKAI ALBUM vol.1》录音，区别星乃一歌的 Another Vocal。"
+    },
+    {
+      "id": "parts",
+      "url": "https://ameblo.jp/prsk-utwr/entry-12741078474.html",
+      "note": "确认星乃一歌和初音ミク分句及齐唱，「YES YES」保留给演唱者。"
+    }
+  ],
+  "check": [
+    {
+      "id": "audio",
+      "url": "assets/pjsk-91_ドラマツルギー.m4a",
+      "note": "先顺吉他前挥，鼓花结束后在 2、4 拍上击，前奏和短间奏分别排十四、七声。第二轮主歌先减幅，末副歌晚两小节加速。「その目に映るのは」两次都收手听人声。"
+    },
+    {
+      "id": "lyrics",
+      "url": "https://www.uta-net.com/song/318345/",
+      "note": "核对第二轮不同的「前線上」等词及「ドットヒート」的写法。"
+    }
+  ]
+}

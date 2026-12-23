@@ -1,8 +1,11 @@
 import { stream } from './stream.mjs'
-import { readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs'
+import { lstatSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import { randomUUID } from 'node:crypto'
 import { isDeepStrictEqual } from 'node:util'
 import { assetStem } from './asset-name.mjs'
+import { installRecording, mediaSource, validateTrack } from './recordings.mjs'
+import { download } from './media-http.mjs'
 import { practiceCue, publicCue, readTrackSheet, resolveReview } from './sheets.mjs'
 import { sheetIssues } from '../src/editor/sheet-rules.mjs'
 
@@ -19,7 +22,7 @@ function catalog(root) {
     const song = songs.get(track.id)
     const stem = assetStem(song)
     if (track.file !== stem + '.m4a') throw new Error(track.id + ' 全曲名称不匹配')
-    return { ...track, title: song.title, stem }
+    return { ...track, song, stem }
   })
   return { tracks, defaultId: site.defaultTrack, calls: json('locales/' + site.defaultLocale).calls }
 }
@@ -93,7 +96,28 @@ function revised(data, rows, note) {
   return { ...rest, changes: [...changes.values()], ...(additions.length ? { additions } : {}) }
 }
 
-export function editorApi(root = new URL('../', import.meta.url)) {
+export function editorApi(root = new URL('../', import.meta.url), { fetcher, env } = {}) {
+  // Playback and waveform decoding share only in-flight work, even across a
+  // rapid song change. Completed requests read directly from the local file.
+  const pending = new Map()
+  async function fetchRecording(track, file) {
+    let bytes
+    try {
+      bytes = await download(track, mediaSource(track, env), fetcher)
+    } catch (error) {
+      throw reject(502, '本地缺少录音，无法读取线上版本。' + error.message.split('\n')[0])
+    }
+    const current = catalog(root).tracks.find(t => t.id === track.id)
+    if (!current || ['file', 'sha256', 'bytes', 'duration'].some(k => current[k] !== track[k])) {
+      throw reject(409, '下载期间录音清单已变化，请重新打开歌曲。')
+    }
+    try {
+      installRecording(file, bytes)
+    } catch (error) {
+      if (error.code === 'EEXIST') throw reject(409, '下载期间本地出现同名录音，已保留原文件，请核对后重试。')
+      throw reject(500, '无法保存全曲到 assets/，请检查磁盘空间、写入权限和文件系统是否支持硬链接。')
+    }
+  }
   return {
     name: 'sekaicaller-local-editor',
     configureServer(server) {
@@ -106,13 +130,30 @@ export function editorApi(root = new URL('../', import.meta.url)) {
           if (!match) throw reject(404, '没有这个调谱地址')
           const [, id, media] = match
           const { tracks, defaultId, calls } = catalog(root)
-          if (!id && req.method === 'GET') return send(res, 200, { defaultId, calls, tracks: tracks.map(({ id, title }) => ({ id, title })) })
+          if (!id && req.method === 'GET') return send(res, 200, { defaultId, calls, tracks: tracks.map(({ id, song }) => ({ id, title: song.title })) })
           const track = tracks.find(t => t.id === id)
           if (!track) throw reject(404, '曲目未登记练习录音')
           if (media && ['GET', 'HEAD'].includes(req.method)) {
-            const audio = media === 'audio'
-            const asset = new URL('assets/' + (audio ? encodeURIComponent(track.file) : 'covers/' + encodeURIComponent(track.stem) + '.webp'), root)
-            return stream(req, res, asset, audio ? 'audio/mp4' : 'image/webp')
+            if (media === 'cover') return stream(req, res, new URL('assets/covers/' + encodeURIComponent(track.stem) + '.webp', root), 'image/webp')
+            if ((req.headers.origin && req.headers.origin !== 'http://' + req.headers.host) ||
+                ['cross-site', 'same-site'].includes(req.headers['sec-fetch-site'])) {
+              throw reject(403, '请在本机调谱台读取录音。')
+            }
+            validateTrack(track, track.song)
+            const file = fileURLToPath(new URL('assets/' + encodeURIComponent(track.file), root))
+            const local = lstatSync(file, { throwIfNoEntry: false })
+            if (local && (!local.isFile() || local.size !== track.bytes)) {
+              throw reject(409, '本地录音类型或大小与清单不符，请先备份并核对文件。')
+            }
+            if (!local) {
+              const key = JSON.stringify([track.file, track.sha256, track.bytes, track.duration])
+              if (!pending.has(key)) {
+                pending.set(key, fetchRecording(track, file).finally(() => pending.delete(key)))
+              }
+              await pending.get(key)
+            }
+            if (!res.destroyed) return stream(req, res, file, 'audio/mp4')
+            return
           }
           if (media || !['GET', 'PUT'].includes(req.method)) throw reject(405, '不支持此操作')
           const saving = req.method === 'PUT'
