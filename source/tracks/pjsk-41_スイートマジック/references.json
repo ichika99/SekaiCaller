@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-41",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "recording": "https://www.bilibili.com/video/BV1Qk4y1H7h5/?p=2",
   "lyrics": "https://lrclib.net/api/get/5178541",
   "draft": [
@@ -20,6 +20,16 @@
       "id": "mix",
       "url": "assets/pjsk-41_スイートマジック.m4a",
       "note": "起手等开头鼓花结束，123 BPM 的副歌短喊按原混音逐声定位。末副歌前两句暂缓，162.754 秒才接回第一声。间奏第四句收短，尾声八句到最后一对 yeah 收势。"
+    },
+    {
+      "id": "mos901",
+      "url": "temp/%23CALLBOOK%20COLLECTION%23%202010-2018%20%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF%E6%BC%94%E5%94%B1%E4%BC%9A%E6%9B%B2%E7%9B%AE%E5%BA%94%E6%8F%B4%E6%89%8B%E5%86%8C%20Ver9.01.pdf#page=130",
+      "note": "【MIKUPA応援団】H.Mos 9.01，PDF 第 130 页起。对照第一轮主歌前半平敲的拍位，只取词段。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2020-expo-europe/1",
+      "note": "核对 2020 欧洲 EXPO 主歌平敲与第 10 页两处 P，每次只覆盖前三句，下一句恢复前挥。"
     }
   ]
 }

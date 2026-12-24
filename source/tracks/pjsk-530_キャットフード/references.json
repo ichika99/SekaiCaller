@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-530",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "recording": "https://music.163.com/song?id=2713559580",
   "lyrics": "https://music.163.com/api/song/lyric?id=2713559580&lv=-1",
   "draft": [
@@ -14,7 +14,17 @@
     {
       "id": "audio",
       "url": "assets/pjsk-530_キャットフード.m4a",
-      "note": "尾声三次英文领句各自接猫叫，最后一句仍留给主唱。"
+      "note": "按本版日文起声将两次英文词尾与接句分行，首轮 54.474 秒、第二轮 131.718 秒。尾声三次英文领句各自接猫叫，最后一句仍留给主唱。"
+    },
+    {
+      "id": "mos901",
+      "url": "temp/%23CALLBOOK%20COLLECTION%23%202010-2018%20%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF%E6%BC%94%E5%94%B1%E4%BC%9A%E6%9B%B2%E7%9B%AE%E5%BA%94%E6%8F%B4%E6%89%8B%E5%86%8C%20Ver9.01.pdf#page=108",
+      "note": "第 108 页把两次日文接句单列为前挥，其后均接快挥。对照录音确认 P 各六轮、前挥各两小节。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2025-japan-tour/24",
+      "note": "2025 日本巡演第 40 页把日文接句也列入 P。本站两次英文句尾均转断奏，按 H.Mos 提前收住，下一句按两册共同的快挥换势。"
     }
   ]
 }

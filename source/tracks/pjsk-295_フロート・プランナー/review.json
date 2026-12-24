@@ -25,5 +25,151 @@
         "audio"
       ]
     }
+  ],
+  "additions": [
+    {
+      "id": "5eb2efdf-28d4-47dc-82a0-4b8b89b39ee0",
+      "cue": {
+        "line": 67.76,
+        "kind": "reply",
+        "label": "Melody",
+        "at": 69.416,
+        "end": 70.306,
+        "hits": [
+          69.416
+        ]
+      },
+      "basis": "首轮「フロートする」后按ひび的粗体同拍喊 Melody。按主唱词首起声，在下一词前收。",
+      "refs": [
+        "guide",
+        "audio"
+      ]
+    },
+    {
+      "id": "ea89aacf-48bf-46f8-a361-4a8c2a89a94e",
+      "cue": {
+        "line": 67.76,
+        "kind": "reply",
+        "label": "Melody",
+        "at": 71.155,
+        "end": 72.011,
+        "hits": [
+          71.155
+        ]
+      },
+      "basis": "首轮「届け」后按ひび的粗体同拍喊 Melody。按主唱词首起声，在下一词前收。",
+      "refs": [
+        "guide",
+        "audio"
+      ]
+    },
+    {
+      "id": "fc7fed56-1a18-4b99-a7cb-b64e656900ab",
+      "cue": {
+        "line": 82.29,
+        "kind": "reply",
+        "label": "Melody",
+        "at": 83.326,
+        "end": 84.222,
+        "hits": [
+          83.326
+        ]
+      },
+      "basis": "首轮「会いたい」后按ひび的粗体同拍喊 Melody。按主唱词首起声，在下一词前收。",
+      "refs": [
+        "guide",
+        "audio"
+      ]
+    },
+    {
+      "id": "5efec864-cfdc-4189-8f28-054dd2994da6",
+      "cue": {
+        "line": 82.29,
+        "kind": "reply",
+        "label": "Melody",
+        "at": 85.065,
+        "end": 85.953,
+        "hits": [
+          85.065
+        ]
+      },
+      "basis": "首轮「踊る」后按ひび的粗体同拍喊 Melody。按主唱词首起声，在下一词前收。",
+      "refs": [
+        "guide",
+        "audio"
+      ]
+    },
+    {
+      "id": "8382c11f-4d44-4309-a2b3-b649f5404fa4",
+      "cue": {
+        "line": 174.028,
+        "kind": "reply",
+        "label": "Melody",
+        "at": 175.5,
+        "end": 176.306,
+        "hits": [
+          175.5
+        ]
+      },
+      "basis": "末轮「フロートする」后按ひび的粗体同拍喊 Melody。按主唱词首起声，尾音高声部仍留给台上。",
+      "refs": [
+        "guide",
+        "audio"
+      ]
+    },
+    {
+      "id": "171cd7aa-a4ee-40ab-a583-1565e1bc3aff",
+      "cue": {
+        "line": 174.028,
+        "kind": "reply",
+        "label": "Melody",
+        "at": 177.234,
+        "end": 178.094,
+        "hits": [
+          177.234
+        ]
+      },
+      "basis": "末轮「届け」后按ひび的粗体同拍喊 Melody。按主唱词首起声，尾音高声部仍留给台上。",
+      "refs": [
+        "guide",
+        "audio"
+      ]
+    },
+    {
+      "id": "e6a21417-e641-45b7-b598-fd375ab3bdb2",
+      "cue": {
+        "line": 188.46,
+        "kind": "reply",
+        "label": "Melody",
+        "at": 189.41,
+        "end": 190.28,
+        "hits": [
+          189.41
+        ]
+      },
+      "basis": "末轮「会いたい」后按ひび的粗体同拍喊 Melody。按主唱词首起声，尾音高声部仍留给台上。",
+      "refs": [
+        "guide",
+        "audio"
+      ]
+    },
+    {
+      "id": "bec89669-1dfe-4ba5-9f47-b9384a2c72a7",
+      "cue": {
+        "line": 188.46,
+        "kind": "reply",
+        "label": "Melody",
+        "at": 191.146,
+        "end": 192.025,
+        "hits": [
+          191.146
+        ]
+      },
+      "basis": "末轮「踊る」后按ひび的粗体同拍喊 Melody。按主唱词首起声，尾音高声部仍留给台上。",
+      "refs": [
+        "guide",
+        "audio"
+      ]
+    }
   ]
 }

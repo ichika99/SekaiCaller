@@ -1,4 +1,88 @@
 {
   "draftSha256": "6a5457f6b2a7b1d1a50d776986e33d5dbffcb4d0e818129b0f5fa8c7fde7bf40",
-  "changes": []
+  "changes": [
+    {
+      "at": 45.545,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 46.014,
+        "hits": null,
+        "end": 60.48
+      },
+      "basis": "首轮预副歌前四句两册都为 ↕。从 45.545 秒和弦起数，第二拍约 46.014 秒，短促高频在后拍更突出，末句前收住。",
+      "refs": [
+        "audio",
+        "mos901",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 64.764,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "at": 64.295,
+        "hits": null
+      },
+      "basis": "第一轮副歌两谱均为 ↔。128 BPM 每拍约 0.469 秒，低鼓每拍都在，后拍另有高频重音。提前一拍从强拍开始快挥，跟唱及收势不变。",
+      "refs": [
+        "audio",
+        "mos901",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 128.514,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "at": 128.045,
+        "hits": null
+      },
+      "basis": "第二轮副歌两谱均为 ↔。128 BPM 每拍约 0.469 秒，低鼓每拍都在，后拍另有高频重音。提前一拍从强拍开始快挥，跟唱及收势不变。",
+      "refs": [
+        "audio",
+        "mos901",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 190.389,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "at": 189.92,
+        "hits": null
+      },
+      "basis": "末轮副歌两谱均为 ↔。128 BPM 每拍约 0.469 秒，低鼓每拍都在，后拍另有高频重音。提前一拍从强拍开始快挥，跟唱及收势不变。",
+      "refs": [
+        "audio",
+        "mos901",
+        "mikuouen"
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "4bd91b1c-53dd-5d88-b821-77cc5d6801b8",
+      "cue": {
+        "line": 60.25,
+        "kind": "tap",
+        "label": "前挥",
+        "at": 60.545,
+        "end": 62.42
+      },
+      "basis": "两册对这句的手势分歧，保留原前挥，仍在切分前停手。",
+      "refs": [
+        "audio",
+        "mos901",
+        "mikuouen"
+      ]
+    }
+  ]
 }

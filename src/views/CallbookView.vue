@@ -2,7 +2,7 @@
 import { computed, nextTick, onMounted, onBeforeUnmount, ref, watch } from 'vue'
 import { calls, format, fmtShow, L, loadPref, pref, showInfo, teams, time } from '../catalog'
 import { current, failed, gotoSection, playing, position, section, seek, seekRevision, song } from '../player'
-import { isIntervalKind, regularKinds, usesHands, vocalKinds } from '../editor/sheet-rules.mjs'
+import { isIntervalKind, ppphRounds, regularKinds, usesHands, vocalKinds } from '../editor/sheet-rules.mjs'
 import { cueRanges, cueRuns } from '../cueRuns.mjs'
 import type { Cue, Line, Sheet, Show, Track } from '../types'
 import Icon from '../components/Icon.vue'
@@ -103,9 +103,9 @@ const hand = computed(() => {
 const count = computed(() => {
   if (!hand.value || !counted(hand.value) || !hand.value.label.match(/ ×\d+$/)) return ''
   const steps = hand.value.hits ?? []
-  const size = hand.value.kind === 'ppph' ? 4 : 1
   const done = steps.filter((h) => h <= position.value).length
-  return Math.floor(done / size) + '/' + steps.length / size
+  if (hand.value.kind === 'ppph') return ppphRounds(done) + '/' + ppphRounds(steps.length)
+  return done + '/' + steps.length
 })
 function behavior(instant: boolean): ScrollBehavior {
   return instant || matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'

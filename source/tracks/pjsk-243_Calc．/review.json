@@ -26,6 +26,38 @@
       "refs": [
         "audio"
       ]
+    },
+    {
+      "at": 33.774,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 34.121,
+        "hits": null
+      },
+      "basis": "第一轮预副歌两册都是 ↕。录音约 173 BPM，低频与较亮的后拍交替，原前挥首点落在强拍。推后一拍从后拍击出，末端为进副歌留空。",
+      "refs": [
+        "audio",
+        "mos901",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 89.265,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 89.612,
+        "hits": null
+      },
+      "basis": "第二轮预副歌两册都是 ↕。录音约 173 BPM，低频与较亮的后拍交替，原前挥首点落在强拍。推后一拍从后拍击出，末端为进副歌留空。",
+      "refs": [
+        "audio",
+        "mos901",
+        "mikuouen"
+      ]
     }
   ],
   "additions": [

@@ -145,7 +145,7 @@ export const hits = computed(() =>
       cuePoints(c).map((t, i, times) => ({
         t, kind: c.kind, index: i,
         spacing: Math.min(t - (times[i - 1] ?? -Infinity), (times[i + 1] ?? Infinity) - t),
-        span: (times[i + (c.kind === 'ppph' && i % 4 === 0 ? 3 : 1)] ?? c.end) - t,
+        span: (times[i + 1] ?? c.end) - t,
       })),
     )
     .sort((a, b) => a.t - b.t),

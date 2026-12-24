@@ -1,4 +1,21 @@
 {
   "draftSha256": "9d6e37c16d638ed4f2d86890e3947fc950458f6e64009ba0e0752bfc17eeb74a",
-  "changes": []
+  "changes": [
+    {
+      "at": 95.47,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 95.865,
+        "hits": null
+      },
+      "basis": "两版图表的第二轮主歌均为 ↕。核对 95.47 秒起的 152 BPM 脉冲，第二拍及随后的后拍有持续高频重击，接下半段原有里打。",
+      "refs": [
+        "audio",
+        "mos901",
+        "mikuouen"
+      ]
+    }
+  ]
 }

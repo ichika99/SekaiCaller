@@ -1,4 +1,37 @@
 {
   "draftSha256": "afbca4ff73a4968406f64deb46049a1bb573ca400c5d29c903d74ee9ffe49b8e",
-  "changes": []
+  "changes": [
+    {
+      "at": 46.378,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流",
+        "at": 46.378,
+        "hits": null
+      },
+      "basis": "第一轮预副歌两行对应两个长乐句，手册均用 ↖。以 168 BPM 和声转换重新起势，随延音缓抬，在副歌重入前落下。",
+      "refs": [
+        "audio",
+        "mos901",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 101.021,
+      "kind": "hit",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流",
+        "at": 100.664,
+        "hits": null
+      },
+      "basis": "第二轮预副歌两行对应两个长乐句，手册均用 ↖。以 168 BPM 和声转换重新起势，随延音缓抬，在副歌重入前落下。",
+      "refs": [
+        "audio",
+        "mos901",
+        "mikuouen"
+      ]
+    }
+  ]
 }

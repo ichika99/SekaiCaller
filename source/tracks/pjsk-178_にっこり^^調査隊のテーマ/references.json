@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-178",
-  "date": "2026-12-22",
+  "date": "2026-12-24",
   "recording": "https://music.163.com/song?id=2038895929",
   "lyrics": "https://music.163.com/api/song/lyric?id=2038895929&lv=-1",
   "draft": [
@@ -19,7 +19,17 @@
     {
       "id": "audio",
       "url": "assets/pjsk-178_にっこり^^調査隊のテーマ.m4a",
-      "note": "三轮「にっこり」起句都有逐拍低鼓，接词后回到隔拍。两轮道具检查分开核词，「good！」之后 88.901 至 97.568 秒按 180 BPM 上击 14 次，到「はい注目」前收。"
+      "note": "三轮「にっこり」起句都有逐拍低鼓，接词后回到隔拍。两轮道具检查分开核词，「good！」之后 88.901 至 97.568 秒按 180 BPM 上击 14 次，到「はい注目」前收。逐轮复听三次英文短答的四个起音和第二轮「ダナー」的复诵，保留同时的前挥。"
+    },
+    {
+      "id": "hibi",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc#dd16a470-1d0b-485e-bd79-1a995fcc830e",
+      "note": "按原文粗体核对三轮副歌的英文回应和第二轮主歌的复诵，四处均有同版录音对应。"
+    },
+    {
+      "id": "wiki",
+      "url": "https://w.atwiki.jp/purosekalivechant/pages/92.html",
+      "note": "核对三次英文短答的领句、前后换词及道具检查，民间口号表未指明换手。"
     }
   ]
 }

@@ -8,6 +8,10 @@ export function cuePoints(cue) {
 }
 export const usesHands = kind => kind !== 'sing' && kind !== 'reply'
 export const alertLabel = 'Hai Se-no Hai-Hai-HaiHaiHaiHai'
+// A round is complete only when the upward Hai lands.
+export const ppphWord = index => index % 2 === 0 ? 'wu' : 'hai'
+export const ppphRounds = points => Math.floor(points / 2)
+export const ppphLabel = points => points && points % 2 === 0 ? 'PPPH ×' + ppphRounds(points) : 'PPPH'
 const timestamp = n => Number.isFinite(n) && n === Math.round(n * 1000) / 1000
 
 export function sheetIssues({ sections, cues }, lines, duration, calls, { historical = false, allowLegacyHits = false } = {}) {
@@ -53,8 +57,10 @@ export function sheetIssues({ sections, cues }, lines, duration, calls, { histor
         continue
       }
       if (!hits.length || hits[0] !== c.at) fail('手部动作的第一个落点必须等于起点')
-      if (c.kind === 'ppph' && !(count && +count[1] * 4 === hits.length)) fail('PPPH 每轮要有三掌和一次上击，标记末尾写「 ×轮数」')
-      if (c.kind !== 'ppph' && count && +count[1] !== hits.length) fail('标记上的次数与落点数量不符')
+      if (c.kind === 'ppph') {
+        if (!hits.length || hits.length % 2) fail('PPPH 每轮两个落点，先收棒拖长 Wu，再上击喊 Hai')
+        else if (label !== ppphLabel(hits.length)) fail('按落点数，标记应为「' + ppphLabel(hits.length) + '」')
+      } else if (count && +count[1] !== hits.length) fail('标记上的次数与落点数量不符')
     }
     if (c.kind === 'alert' && (label !== alertLabel || hits.length !== 8 || hits[0] !== c.at))
       fail('警报须从起点开始标八个落点，喊词为 ' + alertLabel)

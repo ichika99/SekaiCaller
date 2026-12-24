@@ -126,8 +126,9 @@ button.play-button:not(:disabled):hover { background: #c3cfff; }
 .handle::after { content: ""; display: block; width: 5px; height: 19px; border-radius: 2px; border: 1px solid #111522; background: currentColor; }
 .hit { width: 17px; height: 23px; bottom: 2px; }
 .hit::after { content: ""; width: 7px; height: 7px; display: block; border-radius: 50%; border: 1px solid #19213a; background: currentColor; }
-.hit.accent::after { transform: rotate(45deg); border-radius: 1px; }
 .hit.selected::after { width: 9px; height: 9px; }
+.hit.wu::after { width: 13px; height: 5px; border-radius: 2px; }
+.hit.hai::after { transform: rotate(45deg); border-radius: 1px; }
 .handle.aimed::after, .hit.aimed::after { outline: 1px solid #fff; outline-offset: 2px; }
 .hand :is(.hit,.handle) { color: #b8caff; }
 .voice :is(.hit,.handle) { color: #ffb9d8; }
@@ -168,6 +169,9 @@ button.play-button:not(:disabled):hover { background: #c3cfff; }
 .hit-list label { display: flex; gap: 4px; align-items: center; min-width: 0; }
 .hit-list label span { flex: 0 0 14px; color: #aab5d4; text-align: center; font-size: 11px; }
 .hit-list input { width: calc(100% - 18px); min-height: 28px; padding: 0 4px; font-size: 12px; }
+.hit-list.ppph { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.hit-list.ppph label span { flex-basis: 3.2em; white-space: nowrap; }
+.hit-list.ppph input { flex: 1; min-width: 0; }
 .nudge { margin-top: 8px; }
 .nudge button, .nudge select { min-height: 30px; }
 .muted { margin: 8px 0; color: var(--muted); font-size: 12px; }

@@ -6,7 +6,7 @@ import Glyph from './Glyph.vue'
 import Waveform from './Waveform.vue'
 import TrackRecords from './TrackRecords.vue'
 import type { References, Review } from './records'
-import { alertLabel, cuePoints, isIntervalKind, sheetIssues, usesHands, vocalKinds } from './sheet-rules.mjs'
+import { alertLabel, cuePoints, isIntervalKind, ppphLabel, ppphRounds, ppphWord, sheetIssues, usesHands, vocalKinds } from './sheet-rules.mjs'
 import { clamp, clock, roundTime, useAudio, type Loop } from './useAudio'
 
 type Row = { id: string; cue: Cue }
@@ -29,7 +29,7 @@ const duration = computed(() => sheet.value?.duration ?? 0)
 const currentTrack = computed(() => catalog.value?.tracks.find(t => t.id === sheet.value?.id))
 const ordered = computed(() => [...rows.value].sort((a, b) => a.cue.at - b.cue.at))
 const pointList = computed(() => ordered.value.flatMap(({ cue: c }) => cuePoints(c).map((at, i) => ({
-  at, voice: voices.has(c.kind), accent: c.kind === 'ppph' ? i % 4 === 3 : i === 0 || c.kind === 'jump',
+  at, voice: voices.has(c.kind), accent: c.kind === 'ppph' ? ppphWord(i) === 'hai' : i === 0 || c.kind === 'jump',
 }))).sort((a, b) => a.at - b.at))
 const loop = ref<Loop>({ a: null, b: null, enabled: false })
 const { position, playing, rate, volume, clicks, audioError, waveError, peaks, seek, play, toggle, toggleClicks, load } = useAudio(duration, loop, pointList)
@@ -79,6 +79,9 @@ const blockStyle = (a: number, b: number, origin = start.value, range = span.val
 })
 const cueDescription = (c: Cue) => c.label || catalog.value?.calls[c.kind]?.[0] || c.kind
 const cueLabel = (c: Cue) => cueDescription(c) + ' · ' + clock(c.at)
+const pointLabel = (c: Cue, i: number) => c.kind === 'ppph'
+  ? (ppphRounds(i) + 1) + ' ' + (ppphWord(i) === 'wu' ? 'Wu' : 'Hai')
+  : String(i + 1)
 const val = (e: Event) => (e.target as HTMLInputElement).value
 const kindName = (kind: string) => catalog.value?.calls[kind]?.[0] ?? kind
 const sec = (n: number) => n.toFixed(3)
@@ -216,7 +219,7 @@ function redo() {
   reconcile()
 }
 function countLabel(c: Cue, hits: number[]) {
-  if (c.kind === 'ppph') return hits.length % 4 ? c.label : c.label.replace(/ ×\d+$/, '') + ' ×' + hits.length / 4
+  if (c.kind === 'ppph') return ppphLabel(hits.length)
   return voices.has(c.kind) ? c.label : c.label.replace(/ ×\d+$/, '') + (hits.length > 1 ? ' ×' + hits.length : '')
 }
 function relative(c: Cue, part: Target, time: number): Cue {
@@ -494,8 +497,8 @@ onBeforeUnmount(() => {
               </template>
               <template v-for="row in lane.rows" :key="'points:' + row.id">
                 <template v-for="(at, i) in cuePoints(row.cue)" :key="i">
-                  <button v-if="onScreen(at)" class="hit" :class="{ selected: selectedId === row.id, aimed: selectedId === row.id && target === i, accent: row.cue.kind === 'ppph' && i % 4 === 3 }"
-                    :title="words.hits + ' ' + (i + 1) + ' · ' + clock(at)" :aria-label="cueDescription(row.cue) + ' · ' + words.hits + ' ' + (i + 1)"
+                  <button v-if="onScreen(at)" class="hit" :class="[{ selected: selectedId === row.id, aimed: selectedId === row.id && target === i }, row.cue.kind === 'ppph' && ppphWord(i)]"
+                    :title="words.hits + ' ' + pointLabel(row.cue, i) + ' · ' + clock(at)" :aria-label="cueDescription(row.cue) + ' · ' + words.hits + ' ' + pointLabel(row.cue, i)"
                     :tabindex="selectedId === row.id ? 0 : -1" :style="{ left: pct(at) }"
                     @pointerdown.stop="dragStart($event, row, row.cue.hits ? i : 'at')" @click.stop="choose(row.id, row.cue.hits ? i : 'at')"></button>
                 </template>
@@ -555,9 +558,10 @@ onBeforeUnmount(() => {
                 <input :key="selected.id" type="number" step="0.001" :value="sec(selected.cue[part])" :disabled="saving" @focus="target = part" @change="timeInput($event, part)" @keydown.enter="($event.target as HTMLInputElement).blur()" />
               </label>
             </div>
-            <div v-if="selected.cue.hits?.length" class="hit-list">
-              <label v-for="(hit, i) in selected.cue.hits" :key="selected.id + ':' + i" :class="{ aimed: target === i }"><span>{{ i + 1 }}</span>
-                <input type="number" step="0.001" :value="sec(hit)" :disabled="saving" :aria-label="words.hits + ' ' + (i + 1)" @focus="target = i" @change="timeInput($event, i)" @keydown.enter="($event.target as HTMLInputElement).blur()" />
+            <p v-if="selected.cue.kind === 'ppph'" class="muted">{{ words.ppphHint }}</p>
+            <div v-if="selected.cue.hits?.length" class="hit-list" :class="{ ppph: selected.cue.kind === 'ppph' }">
+              <label v-for="(hit, i) in selected.cue.hits" :key="selected.id + ':' + i" :class="{ aimed: target === i }"><span>{{ pointLabel(selected.cue, i) }}</span>
+                <input type="number" step="0.001" :value="sec(hit)" :disabled="saving" :aria-label="words.hits + ' ' + pointLabel(selected.cue, i)" @focus="target = i" @change="timeInput($event, i)" @keydown.enter="($event.target as HTMLInputElement).blur()" />
               </label>
             </div>
             <p v-else class="muted">{{ interval ? words.intervalHint : words.noHits }}</p>

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-286",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "recording": "https://music.163.com/song?id=2122283435",
   "lyrics": "https://music.163.com/api/song/lyric?id=2122283435&lv=-1",
   "draft": [
@@ -25,6 +25,16 @@
       "id": "words",
       "url": "https://www.uta-net.com/song/351524/",
       "note": "复核最后两轮不同的「今日だけ」和「僕らの物」，末句后另按实声记拖腔。"
+    },
+    {
+      "id": "mos901",
+      "url": "temp/%23CALLBOOK%20COLLECTION%23%202010-2018%20%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF%E6%BC%94%E5%94%B1%E4%BC%9A%E6%9B%B2%E7%9B%AE%E5%BA%94%E6%8F%B4%E6%89%8B%E5%86%8C%20Ver9.01.pdf#page=33",
+      "note": "【MIKUPA応援団】H.Mos 9.01，PDF 第 33 页起。对照两轮预副歌的缓抬范围，只取词段。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2023-magical-mirai/23",
+      "note": "核对《Hello, Worker》图页左栏与两轮预副歌的缓抬范围。民间参考，依本站录音另定起止。"
     }
   ]
 }

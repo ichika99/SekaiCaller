@@ -93,7 +93,7 @@ body[data-page=song]{overflow:hidden}
 #beat svg{vertical-align:-3px}
 #beat b{margin-left:3px}
 .cue em{font-style:normal}
-.cue.reply[data-state=beat]{background:var(--pink);color:var(--page)}
+.cue:is(.reply,.sing)[data-state=beat]{background:var(--pink);color:var(--page)}
 .cue .saying{text-decoration:underline 2px;text-underline-offset:3px}
 .jumpMenu{display:grid;grid-template-columns:1fr 1fr;gap:5px}
 .jumpMenu button{border-radius:6px;min-height:40px;display:flex;align-items:center;justify-content:space-between;padding:6px 9px;font-size:13px}
@@ -123,7 +123,7 @@ body[data-page=song]{overflow:hidden}
 .words rt{font:500 13px/1.25 Inter,"Segoe UI",sans-serif;letter-spacing:.01em;color:var(--muted);padding:0 2px 2px;text-align:center}
 .current .words rt{color:var(--teal);font-weight:600}
 .current .words,.current time{color:var(--teal);font-weight:700}
-.sung{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:#957af2a6}
+.sung{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:color-mix(in srgb,var(--pink) 65%,transparent)}
 .marks{display:flex;align-items:center;gap:5px;flex-wrap:wrap;justify-content:end;max-width:40%}
 .marks:empty{display:none}
 .cue{white-space:normal;overflow-wrap:anywhere;gap:5px;min-height:27px;padding:4px 9px;line-height:1.35;color:var(--cue-ink,var(--blue));background:var(--cue-bg,var(--lav));font-size:13px;border-radius:5px;font-weight:600}
@@ -372,6 +372,7 @@ dialog:has(.sfxPanel) .modalbody{padding-block:10px}
 .miniHit{position:absolute;left:0;box-shadow:0 0 0 1.5px var(--page);z-index:2;will-change:transform}
 .miniHit.past{opacity:.38}
 .miniHit.on{box-shadow:0 0 0 2.5px var(--mint),0 0 8px var(--teal);z-index:4}
+.miniHit.hold{z-index:1}
 .dock .player{position:relative;z-index:5}
 body[data-page=song] .songView{height:calc(100dvh - var(--header) - var(--dock) - 40px - env(safe-area-inset-bottom))}
 body[data-page=song] #toast{bottom:calc(var(--dock) + 56px)}
@@ -494,9 +495,7 @@ body[data-page=song] #toast{bottom:calc(var(--dock) + 56px)}
 .current .words{color:var(--ink);font-weight:820}
 .marks .cue,.cueOption .cue{border-radius:9px}
 .marks .cue{font-weight:750;padding:5px 10px}
-.cue.sing,.rail.sing{--cue-ink:var(--blue);--cue-bg:var(--lav);--cue-on:#7758d7}
-.current .cue.sing{background:#775ce0;color:white}
-.current .cue.reply{background:#ed437e;color:white}
+.current .cue:is(.reply,.sing){background:#ed437e;color:white}
 .player .play{color:#232656;background:var(--mint)}
 .transport .play svg{width:19px;height:19px}
 .filters .query{padding-inline:16px}

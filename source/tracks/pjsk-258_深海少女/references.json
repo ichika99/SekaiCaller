@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-258",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "recording": "https://music.163.com/song?id=2122283422",
   "lyrics": "https://music.163.com/api/song/lyric?id=2122283422&lv=-1",
   "draft": [
@@ -14,7 +14,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-258_深海少女.m4a",
-      "note": "低声转折留白，最后一次离海句唱完回到器乐。"
+      "note": "低声转折留白，最后一次离海句唱完回到器乐。对照两轮对应的低鼓、后拍及副歌前加花，按本版 137 BPM 各排八轮 PPPH，第四拍上击。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2025-japan-tour/31",
+      "note": "2025 日本巡演第 51 页在两轮预副歌各标两行 P，分别以两处「嘘つき」收句为界。"
     }
   ]
 }

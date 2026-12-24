@@ -5,7 +5,8 @@ import { regularKinds, usesHands } from './editor/sheet-rules.mjs'
 function continues(previous, cue) {
   if (!previous || previous.kind !== cue.kind) return false
   if (regularKinds.includes(cue.kind) && previous.line === cue.line) return true
-  if (cue.kind === 'alert') return false
+  // Keep each explicitly counted PPPH group aligned with its live counter.
+  if (cue.kind === 'alert' || cue.kind === 'ppph') return false
   if (['choreo', 'special'].includes(cue.kind) && previous.label !== cue.label) return false
   if (cue.at - previous.end <= 0.12) return true
   const hits = previous.hits

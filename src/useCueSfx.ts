@@ -3,6 +3,7 @@ import { clamp, cueSfx as cfg, loadPref, pref } from './catalog'
 import { audio, dragging, fullPlayer, hits, playing, rate, seekRevision } from './player'
 import { cueSettings } from './cueSettings'
 import { loadChants, chantBuffer, type Chant } from './chant'
+import { ppphWord } from './editor/sheet-rules.mjs'
 
 const def = cfg.defaults
 const vocalSet = new Set(cfg.vocalKinds)
@@ -158,11 +159,7 @@ function play(k: string, index: number, when: number, span: number) {
   const c = ctx
   if (!c || !audible(k)) return
   const baseT = Math.max(c.currentTime, when)
-  if (k === 'ppph') {
-    if (index % 4 === 0) chant(c, 'wu', baseT, span)
-    if (index % 4 === 3) chant(c, 'hai', baseT, span)
-    return
-  }
+  if (k === 'ppph') return chant(c, ppphWord(index), baseT, span)
   if (k === 'jump') return chant(c, 'hai', baseT, span)
   for (const l of cfg.voices[k] ?? []) {
     const t = baseT + (l.delay || 0), g = vol.value * l.gain
@@ -183,13 +180,13 @@ export async function testSfx(kind: string) {
   if (!fullPlayer.value || !audible(kind)) return
   const start = c.currentTime + 0.025
   const demo: Record<string, number[]> = {
-    ppph: [0, 0.8, 1, 1.2],
+    ppph: [0, 1.2],
     clap: [0, 0.14, 0.56],
     wave: [0, 0.44],
   }
   const times = demo[kind] ?? [0]
   times.forEach((t, i) => {
-    const next = times[kind === 'ppph' && !i ? 3 : i + 1]
+    const next = times[i + 1]
     play(kind, i, start + t, next === undefined ? 0.4 : next - t)
   })
 }

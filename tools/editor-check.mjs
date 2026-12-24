@@ -11,7 +11,7 @@ import { test } from 'node:test'
 import { pathToFileURL } from 'node:url'
 import { editorApi } from './editor.mjs'
 import { DEFAULT_MEDIA_ORIGIN, recordingInfo } from './recordings.mjs'
-import { sheetIssues, alertLabel, cuePoints, isIntervalKind, regularKinds } from '../src/editor/sheet-rules.mjs'
+import { sheetIssues, alertLabel, cuePoints, isIntervalKind, ppphLabel, ppphRounds, ppphWord, regularKinds } from '../src/editor/sheet-rules.mjs'
 import { cueRanges, cueRuns } from '../src/cueRuns.mjs'
 import { compileTrack } from './sheets.mjs'
 import { renderSpecialNote } from '../src/editor/special-note.mjs'
@@ -320,6 +320,29 @@ test('四种无声基础手势不产生提示点，里跳必须逐击，单声�
   assert.deepEqual(cuePoints({ ...timing, kind: 'reply', label: 'Yeah' }), [1])
 })
 
+test('PPPH 每轮只记拖声起点和上击 Hai，拒绝旧的四点一轮', () => {
+  const issues = (hits, label = 'PPPH ×1') => sheetIssues({
+    sections: [{ at: 0, name: 'B' }],
+    cues: [{ at: 1, end: 5, line: 0, kind: 'ppph', label, hits }],
+  }, [{ at: 0, text: '♪' }], 5, calls)
+  assert.deepEqual(issues([1, 2.5]), [])
+  assert.deepEqual(issues([1, 2.5, 3, 4.5], 'PPPH ×2'), [])
+  for (const hits of [[], [1], [1, 2.5, 3], [1, 2, 2.5, 3], [1.5, 2], [1, 1], [1, 5]])
+    assert(issues(hits).length)
+  assert(issues([1, 2.5], 'PPPH').length)
+  assert(issues([1, 2.5], 'PPPH ×2').length)
+})
+
+test('PPPH 上击后才计数，连续两条分别保留标记和轮数', () => {
+  assert.deepEqual([0, 1, 2, 3].map(ppphWord), ['wu', 'hai', 'wu', 'hai'])
+  assert.deepEqual([0, 1, 2, 3, 4].map(ppphRounds), [0, 0, 1, 1, 2])
+  assert.equal(ppphLabel(12), 'PPPH ×6')
+  const cues = [0, 2].map(at => ({
+    line: at, at, end: at + 2, label: 'PPPH ×1', kind: 'ppph', hits: [at, at + 1.5],
+  }))
+  assert.deepEqual(cueRuns(cues), cues)
+})
+
 test('完整警报含起喊、Se-no 和两长四短，逐声标八个落点', () => {
   const issues = (label, hits) => sheetIssues({
     sections: [{ at: 0, name: 'B' }],
@@ -342,7 +365,7 @@ test('同句常规动作互斥，警报同时占用手声两轨，跟唱和回�
       if (other === kind) continue
       const next = other === 'alert' ? alert : { kind: other, line: 0, at: 1, end: 6,
         label: calls[other][0] + (isIntervalKind(other) ? '' : ' ×1'),
-        hits: isIntervalKind(other) ? undefined : other === 'ppph' ? [1, 3, 3.5, 4] : [1] }
+        hits: isIntervalKind(other) ? undefined : other === 'ppph' ? [1, 4] : [1] }
       assert.match(issues(move, next)[0].message, /同一句/)
       assert.deepEqual(issues(move, { ...next, line: 1 }), [])
     }

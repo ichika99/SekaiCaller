@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-174",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=72",
   "lyrics": "https://music.163.com/api/song/lyric?id=2111988581&lv=-1",
   "draft": [
@@ -20,6 +20,16 @@
       "id": "audio",
       "url": "assets/pjsk-174_いーあるふぁんくらぶ.m4a",
       "note": "从锣声结束后的鼓拍起挥，间奏十四击里跳为练习编排。尾奏后多唱一句，待乐器切断后再接最后一声。"
+    },
+    {
+      "id": "mos901",
+      "url": "temp/%23CALLBOOK%20COLLECTION%23%202010-2018%20%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF%E6%BC%94%E5%94%B1%E4%BC%9A%E6%9B%B2%E7%9B%AE%E5%BA%94%E6%8F%B4%E6%89%8B%E5%86%8C%20Ver9.01.pdf#page=94",
+      "note": "【MIKUPA応援団】H.Mos 9.01，PDF 第 94 页起。对照两轮主歌前半的平敲，保留原编的后半段，只取词段。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2025-japan-tour/26",
+      "note": "核对《いーあるふぁんくらぶ》图页左栏与两轮主歌前半的平敲，保留原编的后半段。民间参考，依本站录音另定起止。"
     }
   ]
 }

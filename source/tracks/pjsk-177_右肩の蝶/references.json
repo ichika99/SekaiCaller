@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-177",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "recording": "https://music.163.com/song?id=4888609",
   "lyrics": "https://lrclib.net/api/get/29394444",
   "draft": [
@@ -14,7 +14,17 @@
     {
       "id": "audio",
       "url": "assets/pjsk-177_右肩の蝶.m4a",
-      "note": "间奏后旋律改写，末段回到题名，电子切尾前收手。"
+      "note": "间奏后旋律改写，末段回到题名，电子切尾前收手。逐句复听第一轮预副歌，「長いまつげ」约 68.950 秒起唱，「光るリップ」约 73.823 秒弱起。按两句间的三小节编排 PPPH。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2020-expo-europe/8",
+      "note": "2020 欧洲 EXPO 第 50 页只在首轮预副歌中间标 P，「光るリップ」另列前挥。"
+    },
+    {
+      "id": "mos901",
+      "url": "temp/%23CALLBOOK%20COLLECTION%23%202010-2018%20%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF%E6%BC%94%E5%94%B1%E4%BC%9A%E6%9B%B2%E7%9B%AE%E5%BA%94%E6%8F%B4%E6%89%8B%E5%86%8C%20Ver9.01.pdf#page=190",
+      "note": "H.Mos 第 190 页把整句合标为里打。欧洲册细分出三小节 P 和一句前挥，与本版两句起声和换势吻合，取后者。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-11",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "recording": "https://www.bilibili.com/video/BV1Ay4y1r7ZH/",
   "lyrics": "https://music.163.com/api/song/lyric?id=1924741051&lv=-1",
   "draft": [
@@ -14,7 +14,17 @@
     {
       "id": "audio",
       "url": "assets/pjsk-11_ビバハピ.m4a",
-      "note": "先听开场试麦再从「ミニスカート」进入反拍。十次标题和短答按本版齐唱定位，第二轮改接イェ，末轮断奏后才恢复。最后分出「ビビ」与「ビバ！」。"
+      "note": "先听开场试麦再从「ミニスカート」进入反拍。十次标题和短答按本版齐唱定位，第二轮改接イェ，末轮断奏后才恢复。最后分出「ビビ」与「ビバ！」。首轮「ハイ！どうぞ」在 58.612 秒另起一行，避开上一句的末次上击。"
+    },
+    {
+      "id": "mos901",
+      "url": "temp/%23CALLBOOK%20COLLECTION%23%202010-2018%20%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF%E6%BC%94%E5%94%B1%E4%BC%9A%E6%9B%B2%E7%9B%AE%E5%BA%94%E6%8F%B4%E6%89%8B%E5%86%8C%20Ver9.01.pdf#page=178",
+      "note": "【MIKUPA応援団】H.Mos 9.01，PDF 第 178 页起。对照第一轮试麦之后、拖声之前的平敲段，只取词段。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2019-expo/0",
+      "note": "核对 2019 EXPO 开场后平敲及两段 P，按本版 148 BPM 定出整小节，短答独立保留。"
     }
   ]
 }

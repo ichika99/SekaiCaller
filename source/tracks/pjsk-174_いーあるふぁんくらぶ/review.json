@@ -1,4 +1,37 @@
 {
   "draftSha256": "d6e69e1d27310c1ff9051d292b77c27aa3e6bdbb99985adc416e5759a1606341",
-  "changes": []
+  "changes": [
+    {
+      "at": 34.318,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 34.732,
+        "hits": null
+      },
+      "basis": "首轮主歌前半按两份图表的 ↕ 与后半连贯。按 145 BPM 核对第一组后拍及末组短击，与原后半相位相同。",
+      "refs": [
+        "audio",
+        "mos901",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 103.835,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 104.249,
+        "hits": null
+      },
+      "basis": "第二轮主歌前半按两份图表的 ↕ 与后半连贯。按 145 BPM 核对第一组后拍及末组短击，与原后半相位相同。",
+      "refs": [
+        "audio",
+        "mos901",
+        "mikuouen"
+      ]
+    }
+  ]
 }

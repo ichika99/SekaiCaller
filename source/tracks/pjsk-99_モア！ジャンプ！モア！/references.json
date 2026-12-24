@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-99",
-  "date": "2026-12-22",
+  "date": "2026-12-24",
   "recording": "https://www.bilibili.com/video/BV1NMUZYeEyM/",
   "lyrics": "https://lrclib.net/api/get/10949263",
   "draft": [
@@ -15,6 +15,16 @@
       "id": "audio",
       "url": "assets/pjsk-99_モア！ジャンプ！モア！.m4a",
       "note": "复听两轮「もっと」短答、弱副歌抽鼓和首尾器乐。前奏保留十五声里跳，尾奏按同相位编排 170.557 至 177.686 秒十三声，断奏留白。"
+    },
+    {
+      "id": "hibi",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc#6eca9e4c-e8be-46d7-87c0-a1f8be083fc5",
+      "note": "ひび将两轮预副歌标为オーイング，第二轮明确写出三组各四次。"
+    },
+    {
+      "id": "sunny5",
+      "url": "https://note.com/sunny__32_/n/nbdcb3b21d64f",
+      "note": "5th 个人手记在两轮预副歌标出オーイング，释义为每小节拖声接喊一次，未指定上击。"
     }
   ]
 }

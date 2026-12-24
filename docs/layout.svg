@@ -32,13 +32,8 @@ text{font-family:Arial,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#292
 <g id="jump" class="pen">
 <path d="M3 21l3-4m-2-2 8-11 4 3-8 11zM19 19V6m-3 3 3-3 3 3"/>
 </g>
-<g id="ppph">
-<path class="pen" d="M19 17V5m-4 4 4-4 4 4"/>
-<g fill="currentColor">
-<circle cx="2.5" cy="16" r="1.8"/>
-<circle cx="8.1" cy="16" r="1.8"/>
-<circle cx="12.7" cy="16" r="1.8"/>
-</g>
+<g id="ppph" class="pen">
+<path d="M3 17H17V5m-5 5 5-5 5 5"/>
 </g>
 <g id="alert" class="pen">
 <path d="M2 10v5h4l7 4V5L6 10zM6 15l2 6M17 9q3 3 0 6m3-9q5 6 0 12"/>

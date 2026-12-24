@@ -25,11 +25,15 @@
       "at": 5.71,
       "kind": "fast",
       "set": {
-        "kind": "tap",
-        "label": "前挥"
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
       },
-      "basis": "本段统一挥法，密集处仍跟原来的加密落点。",
-      "refs": []
+      "basis": "序唱换声部后底鼓仍逐拍敲响，延续快挥。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
     },
     {
       "at": 20.868,
@@ -75,42 +79,43 @@
       "at": 99.183,
       "kind": "raise",
       "set": {
-        "kind": "tap",
-        "label": "前挥",
-        "hits": [
-          99.183,
-          99.815,
-          100.447,
-          101.078
-        ]
+        "kind": "raise",
+        "label": "上升气流",
+        "hits": null
       },
-      "basis": "延续本段挥法，按相邻拍距补齐长句，保留原来的起音与收势。",
-      "refs": []
+      "basis": "桥段末句仍未恢复逐拍底鼓，延长缓抬到 101.710 秒合奏回来。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
     },
     {
       "at": 119.394,
       "kind": "fast",
       "set": {
-        "kind": "tap",
-        "label": "前挥"
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
       },
-      "basis": "本段统一挥法，密集处仍跟原来的加密落点。",
-      "refs": []
+      "basis": "进入尾声前的短句仍保留每拍低鼓，跟到下一句前。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
     },
     {
       "at": 132.025,
       "kind": "raise",
       "set": {
-        "kind": "tap",
-        "label": "前挥",
-        "hits": [
-          132.025,
-          132.657,
-          133.288
-        ]
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
       },
-      "basis": "延续本段挥法，按相邻拍距补齐长句，保留原来的起音与收势。",
-      "refs": []
+      "basis": "末句英文领词前的短段仍有逐拍底鼓，快挥收住后再等领词消退。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
     },
     {
       "at": 140.236,
@@ -129,6 +134,133 @@
         "audio"
       ],
       "remove": true
+    },
+    {
+      "at": 0.657,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "序唱从第一处底鼓就有均匀逐拍脉冲，跟鼓快挥。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
+    },
+    {
+      "at": 8.236,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "起唱提示词下低鼓没有倍减，承接前句快挥。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
+    },
+    {
+      "at": 10.762,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "序唱后半合奏加厚，底鼓仍按每拍推进到过门。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
+    },
+    {
+      "at": 61.289,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "首副歌从停顿后重新落下的底鼓起快挥，与序唱的同句对照。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
+    },
+    {
+      "at": 71.394,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "首副歌后半逐拍低鼓连续，保持快挥到间奏。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
+    },
+    {
+      "at": 91.604,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流",
+        "hits": null,
+        "end": 99.183
+      },
+      "basis": "报数处鼓组退出，只有开头的提示音，跟人声缓抬到下一句。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
+    },
+    {
+      "at": 101.71,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "桥段后底鼓与全乐队一起回归，逐拍快挥。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
+    },
+    {
+      "at": 111.815,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "末副歌后半与首副歌鼓型相同，逐拍推进。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
+    },
+    {
+      "at": 121.92,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "hits": null
+      },
+      "basis": "尾声领词变化，鼓组仍按原脉冲逐拍推进。",
+      "refs": [
+        "audio",
+        "mo-2024-mmm-002"
+      ]
     }
   ]
 }

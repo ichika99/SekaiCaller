@@ -3,7 +3,7 @@ import {readFileSync,existsSync,readdirSync} from 'node:fs'
 import {assetStem} from './asset-name.mjs'
 import {playbackSource} from './recordings.mjs'
 import {renderSpecialNote} from '../src/editor/special-note.mjs'
-import {cuePoints, isIntervalKind, regularKinds, usesHands} from '../src/editor/sheet-rules.mjs'
+import {cuePoints, isIntervalKind, ppphWord, regularKinds, usesHands} from '../src/editor/sheet-rules.mjs'
 import {cueRanges, cueRuns} from '../src/cueRuns.mjs'
 const local=f=>new URL('../'+f,import.meta.url)
 const read=f=>readFileSync(local(f),'utf8')
@@ -23,7 +23,7 @@ for(const kinds of Object.values(site.callGroups)){
 assert.deepEqual(Object.keys(settings), Object.keys(base.calls))
 assert.deepEqual(Object.keys(catalog.hitTimeline.kinds).sort(), Object.keys(settings).filter(k=>!isIntervalKind(k)).sort())
 const hitColor = kind => catalog.hitTimeline.kinds[kind].color ?? catalog.hitTimeline.defaultHit.color
-const groups = [['jump'], ['ppph','alert'], ['choreo','wave'], ['special']]
+const groups = [['jump'], ['ppph','alert'], ['choreo','wave'], ['special'], ['sing','reply']]
 for(const group of groups) assert.equal(new Set(group.map(hitColor)).size,1)
 assert.equal(new Set(groups.map(([kind])=>hitColor(kind))).size,groups.length)
 for (const [kind, value] of Object.entries(settings)) {
@@ -148,10 +148,10 @@ for(const id of available){
   const expectedGroups = Object.keys(site.callGroups).filter(key=>cues.some(c=>site.callGroups[key].includes(c.kind)))
   assert.deepEqual(songsById.get(id).callGroups,expectedGroups,id+' 应援大类与生效谱面不符')
   const builtIn = new Set(cues.flatMap(c => c.kind === 'jump' ? c.hits :
-    c.kind === 'ppph' ? c.hits.filter((_,i) => i % 4 === 3) : []))
+    c.kind === 'ppph' ? c.hits.filter((_,i) => ppphWord(i) === 'hai') : []))
   for (const c of cues.filter(c => c.kind === 'reply')) {
     c.label.split(' ').forEach((word,i) => {
-      if (/^(ハイ|Hai)[!！]?$/i.test(word)) assert(!builtIn.has(c.hits?.[i] ?? c.at), id+' 重复标注 Hai '+c.at)
+      if (/^(ハイ|はい|Hai)[!！]?$/i.test(word)) assert(!builtIn.has(c.hits?.[i] ?? c.at), id+' 重复标注 Hai '+c.at)
     })
   }
   if(id==='pjsk-368'){

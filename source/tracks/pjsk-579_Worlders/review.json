@@ -160,5 +160,187 @@
         "audio"
       ]
     }
+  ],
+  "additions": [
+    {
+      "id": "1801f779-84b7-4e47-9134-3b20b113e4f9",
+      "cue": {
+        "line": 182.567,
+        "kind": "sing",
+        "label": "Changing the world",
+        "at": 182.874,
+        "end": 184.161
+      },
+      "basis": "原混音与分离人声在 182.874 秒附近出现首辅音，world 后人声回落，另起的 ah ha 不跟。",
+      "refs": [
+        "hibi",
+        "audio"
+      ]
+    },
+    {
+      "id": "4d68ba8a-944f-412f-ac66-b13a1462fd71",
+      "cue": {
+        "line": 185.89,
+        "kind": "sing",
+        "label": "Singing loudly",
+        "at": 186.08,
+        "end": 188.171
+      },
+      "basis": "首轮从 186.080 秒附近的擦音开始跟，末尾的延音在下一声 Oh yeah 前收束。",
+      "refs": [
+        "hibi",
+        "audio"
+      ]
+    },
+    {
+      "id": "8a41930c-d4aa-4887-8ae9-ea7413b5bba3",
+      "cue": {
+        "line": 189.548,
+        "kind": "sing",
+        "label": "Turning the world",
+        "at": 189.882,
+        "end": 191.162
+      },
+      "basis": "首轮按 Turning 首辅音进，191.162 秒附近主声回落，后面另有两次起音，留给原唱。",
+      "refs": [
+        "hibi",
+        "audio"
+      ]
+    },
+    {
+      "id": "915e3ea7-ee4c-467f-a183-213936b75068",
+      "cue": {
+        "line": 192.88,
+        "kind": "sing",
+        "label": "Let's keep singing",
+        "at": 193.143,
+        "end": 195.043
+      },
+      "basis": "第一轮收句从 193.143 秒附近的重新起声开始，末音后留约 0.28 秒再接 Oh yeah。",
+      "refs": [
+        "hibi",
+        "audio"
+      ]
+    },
+    {
+      "id": "2613f0b2-f526-41b5-9291-8573967c019a",
+      "cue": {
+        "line": 196.444,
+        "kind": "sing",
+        "label": "Changing the world",
+        "at": 196.794,
+        "end": 198.034
+      },
+      "basis": "第二轮首辅音在 196.794 秒附近，world 后主声比首轮收得早，ah ha 前停。",
+      "refs": [
+        "hibi",
+        "audio"
+      ]
+    },
+    {
+      "id": "972b3bf0-898a-41d5-a1f5-f369cfcd2a7f",
+      "cue": {
+        "line": 199.735,
+        "kind": "sing",
+        "label": "Singing loudly",
+        "at": 200.041,
+        "end": 202.095
+      },
+      "basis": "第二轮起词前先有较弱的擦音，200.041 秒附近增强。按分离人声的回落在下一声 Oh yeah 前停。",
+      "refs": [
+        "hibi",
+        "audio"
+      ]
+    },
+    {
+      "id": "618cbe63-bc4d-4f4a-816b-bf24c2ca0436",
+      "cue": {
+        "line": 203.34,
+        "kind": "sing",
+        "label": "Turning the world",
+        "at": 203.854,
+        "end": 205.076
+      },
+      "basis": "按侧声部与主声先后进入的位置跟 Turning，205.076 秒附近两者回落，后面的 ah ha 不跟。",
+      "refs": [
+        "hibi",
+        "audio"
+      ]
+    },
+    {
+      "id": "75253bc2-ba5a-49d9-a27b-04444aa3e53b",
+      "cue": {
+        "line": 206.874,
+        "kind": "sing",
+        "label": "Let hear love song",
+        "at": 207.107,
+        "end": 209.087
+      },
+      "basis": "第二轮收句与第一轮不同。207.107 秒附近主声和侧声部一起增强，209.087 秒附近收住，留出紧接的日文句。",
+      "refs": [
+        "hibi",
+        "audio"
+      ]
+    },
+    {
+      "id": "30d627c3-3d39-441c-857f-65010c266ce6",
+      "cue": {
+        "line": 261.113,
+        "kind": "sing",
+        "label": "Changing the world",
+        "at": 261.406,
+        "end": 262.666
+      },
+      "basis": "尾声按 261.406 秒附近的首辅音跟唱，主声在 262.666 秒附近回落，不接 ah ha。",
+      "refs": [
+        "hibi",
+        "audio"
+      ]
+    },
+    {
+      "id": "80a2e6c9-8230-47b7-81e2-a1131523c02b",
+      "cue": {
+        "line": 264.383,
+        "kind": "sing",
+        "label": "Singing loudly",
+        "at": 264.612,
+        "end": 266.687
+      },
+      "basis": "尾声从 264.612 秒附近的擦音进入，直声在下一声 Oh yeah 前约 0.20 秒收住。",
+      "refs": [
+        "hibi",
+        "audio"
+      ]
+    },
+    {
+      "id": "7b1c9cb3-78dd-4975-bd03-1b4e968f6360",
+      "cue": {
+        "line": 268.013,
+        "kind": "sing",
+        "label": "Turning the world",
+        "at": 268.438,
+        "end": 269.618
+      },
+      "basis": "尾声 Turning 首辅音较弱，按主声和侧声部共同抬升处起唱，world 后短停，不跟 ah ha。",
+      "refs": [
+        "hibi",
+        "audio"
+      ]
+    },
+    {
+      "id": "919c200d-cbe3-4045-b02c-c3c2a030fd94",
+      "cue": {
+        "line": 271.425,
+        "kind": "sing",
+        "label": "Let's keep singing",
+        "at": 271.67,
+        "end": 273.649
+      },
+      "basis": "尾声回到第一轮收句。271.670 秒附近开始起声，273.649 秒附近主声落下，不拖到器乐段。",
+      "refs": [
+        "hibi",
+        "audio"
+      ]
+    }
   ]
 }

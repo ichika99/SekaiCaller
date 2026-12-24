@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-57",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "recording": "https://music.163.com/song?id=1854236014",
   "lyrics": "https://lrclib.net/api/get/24170478",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "fan",
       "url": "https://w.atwiki.jp/purosekalivechant/pages/64.html",
-      "note": "民间谱，核对两轮介绍、六连和末段换词。主歌及预副歌只列四声「ハイ」，三掌的拍位由本站另按录音编排。"
+      "note": "民间谱，核对两轮介绍、六连、桥段齐喊和末段换词。主歌及预副歌只列四声「ハイ」，按原声核对上击落点。"
     },
     {
       "id": "third",
@@ -29,7 +29,17 @@
     {
       "id": "signal",
       "url": "assets/pjsk-57_アイドル新鋭隊.m4a",
-      "note": "用最终录音和左右声道差分逐轮核对四处 PPPH，按 1、2&、3 拍的击声编排三掌，第 4 拍上击。另核两组六声里跳、点名回应、桥段里打及末句收势。里跳、警报和 PPPH 的提示人声取自此录音。"
+      "note": "用最终录音逐轮核对四处 PPPH，首拍收棒拖声，第 4 拍跟「ハイ」上击。另核两组六声里跳、点名回应、桥段里打及末句收势。桥段对照原混音和分离人声的中置、侧声道，分四句测齐喊的起止，末句不跟混响。里跳、警报和 PPPH 的提示人声取自此录音。"
+    },
+    {
+      "id": "hibi",
+      "url": "https://note.com/hibi_prsk/n/n6f79cd32c5bc#d9aa8985-2e00-4adf-b02a-192c878daab1",
+      "note": "ひび的民间整理将桥段两行合并加粗，覆盖本站四句齐喊。介绍段点名加粗，Jump 起词没有加粗。"
+    },
+    {
+      "id": "yuicom",
+      "url": "https://yuicom-callbook.hatenablog.com/entry/newly-edgy-idols",
+      "note": "ゆいこむ按原曲转录的彩色表，核对桥段整组红字、两次六连和四处 PPPH 各四轮。介绍段 Jump 起词与其他资料有分歧，暂不增标。"
     }
   ]
 }

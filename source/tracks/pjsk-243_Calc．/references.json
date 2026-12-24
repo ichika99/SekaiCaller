@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-243",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "recording": "https://music.163.com/song?id=2122283433",
   "lyrics": "https://music.163.com/api/song/lyric?id=2122283433&lv=-1",
   "draft": [
@@ -15,6 +15,16 @@
       "id": "audio",
       "url": "assets/pjsk-243_Calc．.m4a",
       "note": "前奏在短暂停顿前后分为七击和十二击，第一间奏十四击，最后一问唱完再接二十八击。尾部切分前停喊。"
+    },
+    {
+      "id": "mos901",
+      "url": "temp/%23CALLBOOK%20COLLECTION%23%202010-2018%20%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF%E6%BC%94%E5%94%B1%E4%BC%9A%E6%9B%B2%E7%9B%AE%E5%BA%94%E6%8F%B4%E6%89%8B%E5%86%8C%20Ver9.01.pdf#page=19",
+      "note": "【MIKUPA応援団】H.Mos 9.01，PDF 第 19 页起。对照两轮预副歌后拍平敲，只取词段。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2024-mmm/26",
+      "note": "核对《Calc.》图页左栏与两轮预副歌后拍平敲。民间参考，依本站录音另定起止。"
     }
   ]
 }
