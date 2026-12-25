@@ -1,40 +1,40 @@
 # SekaiCaller
 
-[SekaiCaller](https://sekaicaller.ichika.cc/) 是一个在线应援练习站，收录《世界计划》（Project SEKAI）部分歌曲的 Call 本，以演唱会曲目为主。播放歌曲时，页面同步显示歌词、应援动作和喊词。
-
-首页开场用 VIRTUAL SINGER 和五个原创团队的应援色组成六条光带。光带合拢后向两侧拉开，露出「みんなで Wonderhoy！」主视觉。按 Esc 可提前进入首页。
-
-点击团队 Logo 切换立绘与推荐歌曲，点「去选曲」进入[曲库](https://sekaicaller.ichika.cc/#catalog)。推荐练习下方的演唱会卡片可直达对应场次的曲单，点「全部演唱会」可浏览[所有场次](https://sekaicaller.ichika.cc/#live)。
-
-点左上角站标返回首页。站内返回、直接打开其他页面或系统已开启「减少动态效果」时，均跳过开场。导航和开场的站标、首页标题都跟随站内选定的明暗主题。
-
-在「应援教学」的「基础动作四拍示范」中，点「播放」跟着高亮列练习四拍动作，点「暂停」停在当前拍。
-
-Call 本里，「跟唱」和「回应」都用红色标识。看到音符就跟唱画下划线的歌词，看到回箭头就喊标出的回应词。
-
-曲库的 322 首游戏歌曲均已配齐 Call 本。其中 [16 首采用其他《世界计划》演唱阵容](docs/03-assets.md#现场演唱版与收录计划)，包括 10 首 CONNECT LIVE 跨团版和 6 首感谢祭声优现场版。
-
-[Sekai Symphony](docs/03-assets.md#sekai-symphony) 2021–2026 年的 20 场歌单收录 131 首游戏歌曲，[CONNECT LIVE](docs/03-assets.md#connect-live) 收录 212 首。各场共用站内全曲，现场的编曲、阵容和长度可能不同。
+[SekaiCaller](https://sekaicaller.ichika.cc/) 是《世界计划》（Project SEKAI）的在线应援练习站，播放歌曲时同步显示歌词、动作和喊词。
 
 ## 本地开发与调试
 
-项目使用 Vue 3、TypeScript 和 Vite。推荐使用 Node.js 24，在仓库根目录运行以下命令。
+推荐使用 Node.js 24。在仓库根目录首次运行 `npm ci` 安装依赖，再按需启动服务。
 
-```sh
-npm ci
-npm run dev
-```
+| 用途 | 命令 | 本地地址 |
+| --- | --- | --- |
+| 开发站点 | `npm run dev` | [首页](http://127.0.0.1:4174/) · [直接调试《アイムマイン》](http://127.0.0.1:4174/#song/pjsk-368) |
+| 修改已有谱面 | `npm run editor` | [调谱台](http://127.0.0.1:4175/) |
+| 预览构建产物 | `npm run preview` | [预览站](http://127.0.0.1:4184/)（先运行 `npm test`） |
 
-打开 [http://127.0.0.1:4174/](http://127.0.0.1:4174/) 调试。前端代码在 `src/`，曲库、谱面和语言配置在 `source/`。本地缺少录音时，开发站会按需在线读取，无需提前下载全曲。
+- Vue 3 + TypeScript 页面在 [src/views/](src/views/)，共享组件在 [src/components/](src/components/)，播放同步逻辑在 [src/player.ts](src/player.ts)。
+- 曲库、谱面和界面词条分别在 [source/catalog.json](source/catalog.json)、[source/tracks/](source/tracks/) 和 [source/locales/](source/locales/)。保存后开发站会自动刷新。编译失败时页面保留上次成功的数据，查看终端报错并修正后再保存。
+- 本机缺少录音时，开发站和预览站按需分段读取，调谱台会自动下载并校验所选全曲，保存到 `assets/`。
 
-运行 `npm test` 执行类型检查、生产构建和内容校验。通过后可用 `npm run preview` [预览构建结果](http://127.0.0.1:4184/)。
+## 修改已有谱面
 
-## 本地制谱台
+1. 运行 `npm run editor`，选曲后点击波形或歌词定位。选中事件，点「循环试听」，需要时降速。
+2. 拖动色块平移整段，拖两侧手柄调整起止时间，拖圆点微调单个落点。要新增事件，先定位播放头，再点「加手势」或「加喊词」。
+3. 填写修订说明，点「保存修订」。调谱台只写该曲的 `review.json`，保留初稿。另开终端运行 `npm run dev`，在 `/#song/pjsk-<游戏ID>` 复听改动处和前后衔接。
 
-运行 `npm run editor`，打开 [Call 调谱台](http://127.0.0.1:4175/)。选曲后可点击波形或歌词定位，降速或循环试听，添加手势和喊词，拖动调整起止时间和单个落点。
+更多操作见[手工调谱](docs/07-maintenance.md#手工调谱)。多人复核可用 [Excel 核验表](docs/Call本人工核验.xlsx)，详见[填写说明](docs/04-callbook.md#人工核验表)。
 
-如果本地缺少所选歌曲的录音，调谱台会自动下载并校验。点击「保存修订」只会更新该曲的 `review.json`，保留初稿。
+## 新曲制谱
 
-[制谱指南](docs/04-callbook.md) · [调谱台操作说明](docs/07-maintenance.md#手工调谱) · [录音同步](docs/08-media.md)
+先读[制谱规范](docs/04-callbook.md)，按[《アイムマイン》的目录结构](source/tracks/pjsk-368_アイムマイン/)准备源文件。
 
-本站的 **PPPH** 是收棒拖声，再上击喊 Hai。每轮记录起声和上击两个时间点。Vocaloid 应援手册中的 P 可用来定位乐段，具体拍点按本站录音核准。详见[带喊与动作](docs/04-callbook.md#先听带喊再选动作)。
+1. 在曲库登记 `pjsk-<游戏ID>`，按[素材规范](docs/03-assets.md)准备封面、最终全曲和同版歌词。录音放在 `assets/<编号_原题>.m4a`。
+2. 在 `source/tracks/<编号_原题>/` 编写逐行歌词 `lyrics.lrc` 和初稿 `blind.json`。对照最终 M4A 分别标定歌词和动作时间。
+3. 冻结初稿，将 UTF-8 文本的换行统一为 LF，计算 SHA-256 并填入 `review.json` 的 `draftSha256`。复核改动写入[修订单](docs/07-maintenance.md#单曲文件和来源)，来源按[模板](docs/templates/references.json)记入 `references.json`。
+4. 文件齐备后，用 `npm run assets:info -- pjsk-368`（替换为目标编号）读取录音信息。将编号、文件名、时长、字节数和 SHA-256 登记到 [source/site.json](source/site.json) 的 `tracks`，启用练习。
+
+## 提交前检查
+
+- 新谱或换源抽查首个动作、最复杂的段落和结尾。页面改动检查桌面和手机布局。
+- 每批改动运行一次 `npm test`，执行类型检查、静态构建、内容校验和自动化测试。
+- 新增或替换录音时，推送前按[录音同步说明](docs/08-media.md)核验并上传。不要提交 M4A，也不要手改 `.generated/` 或 `dist/`。
