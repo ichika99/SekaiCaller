@@ -23,8 +23,8 @@ const entries = computed(() => [
 </script>
 
 <template>
-  <section class="panel track-note">
-    <h2>{{ words.specialNote }}</h2>
+  <details class="panel track-note">
+    <summary>{{ words.specialNote }}<small v-if="specialNote.trim()">{{ words.activeNote }}</small></summary>
     <p class="muted">{{ words.publicHint }}</p>
     <div class="record-columns">
       <label>Markdown
@@ -35,7 +35,7 @@ const entries = computed(() => [
         <div v-else class="note-content muted">{{ words.emptyPreview }}</div>
       </div>
     </div>
-  </section>
+  </details>
 
   <p class="muted">{{ words.privateHint }}</p>
   <div class="record-columns">
@@ -82,8 +82,9 @@ const entries = computed(() => [
 </template>
 
 <style scoped>
-.track-note { margin-top: 16px; padding: 14px; }
-.track-note h2 { font-size: 16px; }
+.track-note { margin-top: 12px; }
+.track-note > p { margin: 0 14px 8px; }
+.track-note .record-columns { padding: 0 14px 14px; }
 .record-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; font-size: 13px; }
 .record-columns > * { min-width: 0; }
 textarea, .note-content {

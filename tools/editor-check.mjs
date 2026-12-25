@@ -10,8 +10,10 @@ import { finished } from 'node:stream/promises'
 import { test } from 'node:test'
 import { pathToFileURL } from 'node:url'
 import { editorApi } from './editor.mjs'
+import { fillJumpHits, jumpInterval } from '../src/editor/jump-hits.mjs'
+import { searchTracks, normalizeSearch } from '../src/editor/track-search.mjs'
 import { DEFAULT_MEDIA_ORIGIN, recordingInfo } from './recordings.mjs'
-import { sheetIssues, alertLabel, cuePoints, isIntervalKind, ppphLabel, ppphRounds, ppphWord, regularKinds } from '../src/editor/sheet-rules.mjs'
+import { sheetIssues, alertLabel, cuePoints, isIntervalKind, ppphLabel, ppphRounds, ppphWord, regularKinds, singCueForLine } from '../src/editor/sheet-rules.mjs'
 import { cueRanges, cueRuns } from '../src/cueRuns.mjs'
 import { compileTrack } from './sheets.mjs'
 import { renderSpecialNote } from '../src/editor/special-note.mjs'
@@ -53,9 +55,15 @@ async function editorFixture(t, cues, review, fetcher = () => assert.fail('不�
   recording.writeUInt32BE(1000, 48)
   recording.writeUInt32BE(12000, 52)
   const track = { id: 'pjsk-1', file: 'pjsk-1_Fixture.m4a', ...recordingInfo(recording) }
-  write('source/site.json', { defaultTrack: track.id, defaultLocale: 'zh-CN', tracks: [track] })
-  write('source/catalog.json', { songs: [{ id: track.id, gameId: 1, title: 'Fixture' }] })
-  write('source/locales/zh-CN.json', { calls })
+  write('source/site.json', {
+    defaultTrack: track.id, defaultLocale: 'zh-CN', tracks: [track],
+    teams: { ln: ['Leo/need', 'L/n'], other: ['Other', 'Other'] },
+  })
+  write('source/catalog.json', { songs: [
+    { id: track.id, gameId: 1, title: 'Fixture', artist: 'Test', aliases: ['测试'], units: ['ln', 'other'] },
+    { id: 'pjsk-2', gameId: 2, title: '待补', artist: 'Test', aliases: [], units: ['ln'] },
+  ] })
+  write('source/locales/zh-CN.json', { calls, other: '其他' })
   const dir = dirs.at(-1) + '/'
   const raw = JSON.stringify({ sections: [{ at: 0, name: '起段' }], cues }) + '\n'
   const blindFile = write(dir + 'blind.json', raw)
@@ -113,9 +121,41 @@ async function editorFixture(t, cues, review, fetcher = () => assert.fail('不�
     body: JSON.stringify({ revision, rows, note: '对准鼓声', specialNote }),
   })
   const audio = options => invoke(path + '/audio', options)
+  const list = () => invoke('/__editor/tracks')
   const file = join(assets, track.file)
-  return { root, track, raw, blindFile, draftSha256, reviewFile, request, put, audio, recording, assets, file, restart }
+  return { root, track, raw, blindFile, draftSha256, reviewFile, request, put, audio, list, recording, assets, file, restart }
 }
+
+test('调谱台仅列出已登记曲目，搜索使用曲库信息且不读取录音', async t => {
+  const { list, assets } = await editorFixture(t, [], { changes: [] })
+  const { defaultId, tracks } = await (await list()).json()
+  assert.equal(defaultId, 'pjsk-1')
+  assert.deepEqual(tracks.map(s => s.id), [defaultId])
+  assert.deepEqual(tracks[0].units, ['L/n', '其他'])
+  for (const query of ['Fixture', '测试 TEST', 'Leo Need', 'L/n', 'Leo / need 测试', '其他', 'ＰＪＳＫ－１']) {
+    assert.deepEqual(searchTracks(tracks, query), tracks, query)
+  }
+  assert.deepEqual(readdirSync(assets), [])
+})
+
+test('调谱台搜索兼容宽窄字符、假名与标点，编号与完整匹配优先，同级保留清单顺序', () => {
+  const song = { id: 'pjsk-368', title: 'アイムマイン', artist: 'halyosy', aliases: ['我是我的', 'I’m Mine'], teams: ['VIRTUAL SINGER'], units: ['VS'] }
+  const tracks = [
+    { ...song, id: 'pjsk-136', title: 'Xマイン', artist: 'Test', aliases: [] },
+    song,
+    { ...song, id: 'pjsk-36', title: 'マイン', artist: 'Test', aliases: [] },
+  ]
+  const ids = query => searchTracks(tracks, query).map(s => s.id)
+  assert.deepEqual(ids('  '), ['pjsk-136', 'pjsk-368', 'pjsk-36'])
+  assert.deepEqual(ids('３６'), ['pjsk-36', 'pjsk-368', 'pjsk-136'])
+  assert.deepEqual(ids('pjsk-36'), ['pjsk-36', 'pjsk-368'])
+  assert.deepEqual(ids('まいん'), ['pjsk-36', 'pjsk-136', 'pjsk-368'])
+  for (const query of ['ｱｲむﾏｲﾝ', "I'M MINE!", 'ＶＳ 我是', 'virtual  halyosy', 'pjsk-368 我']) {
+    assert.deepEqual(ids(query), [song.id], query)
+  }
+  for (const query of ['P', 'HALYOSY MMJ', '！！！']) assert.deepEqual(ids(query), [], query)
+  assert.equal(normalizeSearch(' ！ '), '!')
+})
 
 test('调谱台并发试听和波形只下载一次，校验后保存，重启后复用本地录音', async t => {
   const urls = []
@@ -264,6 +304,37 @@ test('手工保存沿用冻结锚点和原引用，新增事件可编译，冲�
   assert.equal(noteOnly.specialNoteHtml, published.specialNoteHtml)
 })
 
+test('整句跟唱保留原词和毫秒边界，跳过无词行，最后一句到曲终', () => {
+  const lines = [
+    { at: 1.125, text: '原词 (A B)！' },
+    { at: 4.237, text: '♪' },
+    { at: 5.19, text: '原词 (A B)！' },
+  ]
+  const sing = i => singCueForLine(lines, i, 8.753)
+  for (const i of [-1, 1, 3]) assert.equal(sing(i), undefined)
+  assert.equal(singCueForLine([{ at: 1, text: '  ' }], 0, 2), undefined)
+  assert.deepEqual(sing(0), { kind: 'sing', label: lines[0].text, line: 1.125, at: 1.125, end: 4.237 })
+  assert.deepEqual(sing(2), { kind: 'sing', label: lines[2].text, line: 5.19, at: 5.19, end: 8.753 })
+})
+
+test('整句跟唱可与手势共存，换型清除旧落点，重叠声部不能保存', async t => {
+  const { request, put, track, root } = await editorFixture(t, [
+    { kind: 'tap', label: '前挥', line: 0, at: 0, end: 6 },
+    { kind: 'reply', label: 'A B', line: 4, at: 4.5, end: 6, hits: [4.5, 5] },
+  ], { changes: [] })
+  const { revision, lines, rows, duration } = await (await request()).json()
+  const added = { id: 'added:' + randomUUID(), cue: singCueForLine(lines, 0, duration) }
+  const converted = { id: rows[1].id, cue: singCueForLine(lines, 1, duration) }
+  const conflict = await put(revision, [...rows, { ...added, cue: converted.cue }])
+  assert.equal(conflict.status, 422)
+  assert.match((await conflict.json()).issues[0].message, /同轨/)
+  const saved = await put(revision, [rows[0], added, converted])
+  assert.equal(saved.status, 200)
+  assert.equal((await saved.json()).review.changes[0].set.hits, null)
+  const compiled = compileTrack(track, 'pjsk-1_Fixture', calls, root)
+  assert.deepEqual(compiled.reviewed.cues, [rows[0].cue, added.cue, converted.cue])
+})
+
 test('调谱和发布只显示区间，旧稿改里跳仍继承落点，移动区间只修订选中行', async t => {
   const refs = ['known']
   const { root, track, raw, blindFile, request, put } = await editorFixture(t, [
@@ -301,6 +372,50 @@ test('调谱和发布只显示区间，旧稿改里跳仍继承落点，移动�
   assert.deepEqual(reopened.review.additions[0], initial.review.additions[0])
   assert.deepEqual(compile().reviewed.cues, rows.map(r => r.cue))
   assert.equal(readFileSync(blindFile, 'utf8'), raw)
+})
+
+test('里跳用选区波形估算间隔，首点定相位，半速与倍速均不越过收尾', () => {
+  const cue = { kind: 'jump', at: 2.025, end: 8.025, hits: [2.025] }
+  const peaks = new Float32Array(12 * 200 * 3)
+  for (let i = 0; i < 2400; i++) {
+    const inside = i >= 405 && i < 1605
+    if (inside ? (i - 405) % 60 === 0 : i % 80 === 0) peaks[i * 3 + 2] = inside ? 0.2 : 1
+  }
+  const interval = jumpInterval(cue, peaks, 12)
+  assert.equal(interval, 0.6)
+  assert.deepEqual(fillJumpHits(cue, interval * 2), [2.025, 3.225, 4.425, 5.625, 6.825])
+  assert.equal(fillJumpHits(cue, interval / 2).length, 20)
+  assert.deepEqual(cue.hits, [2.025])
+  // 每隔一个重音更强，最后一声到收尾还有半个慢速间隔。
+  for (let i = 405; i < 1605; i += 240) peaks[i * 3 + 2] = 1
+  assert.equal(jumpInterval({ ...cue, end: 7.425 }, peaks, 12), 1.2)
+})
+
+test('里跳补点优先保留手调时间，补齐整倍空档后沿用平均间隔，重复操作不加点', async t => {
+  const cue = { kind: 'jump', label: '里跳', line: 0, at: 1, end: 5.201, hits: [1, 1.701, 3.1] }
+  const { request, put, track, root } = await editorFixture(t, [cue], { changes: [] })
+  const { revision, rows } = await (await request()).json()
+  const hits = fillJumpHits(cue, jumpInterval(cue))
+  assert.deepEqual(hits, [1, 1.701, 2.401, 3.1, 3.8, 4.5, 5.2])
+  assert.deepEqual(cue.hits, [1, 1.701, 3.1])
+  const updated = { ...cue, hits, label: '里跳 ×7' }
+  assert.deepEqual(fillJumpHits(updated, jumpInterval(updated)), hits)
+  assert.equal((await put(revision, [{ id: rows[0].id, cue: updated }])).status, 200)
+  assert.deepEqual(compileTrack(track, 'pjsk-1_Fixture', calls, root).reviewed.cues, [updated])
+})
+
+test('波形缺失、静音、片段太短或手调节奏不稳时不猜拍，补点遵守保存上限', () => {
+  const cue = { kind: 'jump', at: 1, end: 8, hits: [1] }
+  assert.equal(jumpInterval(cue, undefined, 8), undefined)
+  const peaks = new Float32Array(8 * 200 * 3)
+  assert.equal(jumpInterval(cue, peaks, 8), undefined)
+  for (let i = 0; i < 1600; i += 80) peaks[i * 3 + 2] = 1
+  assert.equal(jumpInterval({ ...cue, end: 1.4 }, peaks, 8), undefined)
+  assert.equal(jumpInterval({ ...cue, hits: [1, 1.7, 2.65] }, peaks, 8), undefined)
+  assert.equal(jumpInterval({ ...cue, hits: [1, 2.2] }, peaks, 8).toFixed(3), '1.200')
+  assert.equal(fillJumpHits({ ...cue, kind: 'clap' }, 0.6), undefined)
+  assert.equal(fillJumpHits({ ...cue, end: 257 }, 0.5).length, 512)
+  assert.equal(fillJumpHits({ ...cue, end: 258 }, 0.5), undefined)
 })
 
 test('四种无声基础手势不产生提示点，里跳必须逐击，单声回应保留起点', () => {

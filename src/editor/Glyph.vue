@@ -18,6 +18,14 @@ const paths: Record<string, string> = {
   hand: 'M4 16h4l4-8 3 8h5',
   voice: 'M9 5v14m-4-9v4m8-11v18m4-14v10m4-7v4',
   waveform: 'M3 10v4m4-7v10m5-14v18m5-14v10m4-7v4',
+  search: 'M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0ZM15 15l6 6',
+  down: 'm6 9 6 6 6-6',
+  prev: 'm15 6-6 6 6 6',
+  next: 'm9 6 6 6-6 6',
+  check: 'm4 12 5 5L20 6',
+  muted: 'M4 9v6h4l5 4V5L8 9zm13 1 5 5m0-5-5 5',
+  lyrics: 'M4 6h16M4 12h12M4 18h9',
+  edit: 'm15 5 4 4M4 20l4.5-1L21 6.5 17.5 3 5 15.5z',
 }
 </script>
 

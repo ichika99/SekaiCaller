@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-19",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=1935705479",
   "lyrics": "https://music.163.com/api/song/lyric?id=1935705479&lv=-1",
   "draft": [
@@ -19,7 +19,27 @@
     {
       "id": "audio",
       "url": "assets/pjsk-19_シャルル.m4a",
-      "note": "最后一遍「否」后再唱两句，末句的告别独立收束。"
+      "note": "按本站双人版约 145 BPM 的鼓点核对两轮副歌前的空拍差异、末副歌重入和尾声两句，最后的告别单独抬棒。"
+    },
+    {
+      "id": "roselia",
+      "url": "https://www.bilibili.com/video/BV11B4y1U7mS/",
+      "note": "对照 Roselia 版画面、同一投稿的本地立体声原混音及左右声道差分，曲中未辨清可逐声定位的观众喊词，约 3:49.6 起的掌声在尾句收声后。"
+    },
+    {
+      "id": "roselia-disc",
+      "url": "https://bushiroad-music.com/musics/brmm-10512/",
+      "note": "按投稿简介的 BRMM-10512 BD 1 核对《Rausch und/and Craziness Ⅱ》蓝光第 14 曲，区分同曲的其他场次。"
+    },
+    {
+      "id": "roselia-live",
+      "url": "https://bang-dream.com/news/1157/",
+      "note": "官方报道确认《シャルル》是当晚 Roselia 的第四曲，其他曲目的拍手及谢幕掌声不作为这首歌的应援依据。"
+    },
+    {
+      "id": "roselia-rules",
+      "url": "https://bang-dream.com/events/ruc2/",
+      "note": "2021 年 2 月 22 日横滨 Arena 场请观众避免出声，场规只能说明当晚的限制，无法判断录音里是否有零星喊声。"
     }
   ]
 }

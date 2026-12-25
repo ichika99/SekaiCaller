@@ -7,6 +7,12 @@ export function cuePoints(cue) {
   return cue.hits?.length ? cue.hits : [cue.at]
 }
 export const usesHands = kind => kind !== 'sing' && kind !== 'reply'
+export function singCueForLine(lines, index, duration) {
+  const line = lines[index]
+  if (!line?.text.trim() || line.text.trim() === '♪') return
+  const end = lines[index + 1]?.at ?? duration
+  return { kind: 'sing', label: line.text, line: line.at, at: line.at, end }
+}
 export const alertLabel = 'Hai Se-no Hai-Hai-HaiHaiHaiHai'
 // A round is complete only when the upward Hai lands.
 export const ppphWord = index => index % 2 === 0 ? 'wu' : 'hai'

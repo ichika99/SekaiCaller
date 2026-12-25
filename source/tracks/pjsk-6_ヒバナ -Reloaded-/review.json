@@ -25,6 +25,172 @@
       "refs": [
         "audio"
       ]
+    },
+    {
+      "at": 17.37,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "end": 26.041
+      },
+      "basis": "手工调谱：修正常规应援，加aiya",
+      "refs": []
+    },
+    {
+      "at": 74.97,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "end": 83.817
+      },
+      "basis": "手工调谱：修正常规应援，加aiya",
+      "refs": []
+    },
+    {
+      "at": 122.67,
+      "kind": "raise",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "手工调谱：修正常规应援，加aiya",
+      "refs": []
+    },
+    {
+      "at": 155.07,
+      "kind": "tap",
+      "remove": true,
+      "basis": "手工调谱：修正常规应援，加aiya",
+      "refs": []
+    },
+    {
+      "at": 164.67,
+      "kind": "fast",
+      "set": {
+        "line": 154.95,
+        "at": 155.283
+      },
+      "basis": "手工调谱：修正常规应援，加aiya\n手工调谱：复听练习录音后调整。",
+      "refs": []
+    },
+    {
+      "at": 193.47,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "手工调谱：修正常规应援，加aiya",
+      "refs": []
+    },
+    {
+      "at": 143.07,
+      "kind": "fast",
+      "set": {
+        "end": 154.445
+      },
+      "basis": "手工调谱：复听练习录音后调整。",
+      "refs": []
+    }
+  ],
+  "additions": [
+    {
+      "id": "6a60d07c-bfac-45c8-92bc-cb1ec5f3ea97",
+      "cue": {
+        "line": 26.39,
+        "kind": "hit",
+        "label": "里打",
+        "at": 26.668,
+        "end": 35.609
+      },
+      "basis": "手工调谱：修正常规应援，加aiya",
+      "refs": []
+    },
+    {
+      "id": "9a24b165-8dd3-4f65-bea7-42d9943184e4",
+      "cue": {
+        "line": 36.51,
+        "kind": "sing",
+        "label": "嗚呼、厭",
+        "at": 36.51,
+        "end": 37.33
+      },
+      "basis": "手工调谱：修正常规应援，加aiya",
+      "refs": []
+    },
+    {
+      "id": "17582892-9654-4298-910f-58f7029f3f85",
+      "cue": {
+        "line": 38.86,
+        "kind": "sing",
+        "label": "嗚呼、厭",
+        "at": 38.86,
+        "end": 39.67
+      },
+      "basis": "手工调谱：修正常规应援，加aiya",
+      "refs": []
+    },
+    {
+      "id": "3c920acb-24d4-4707-ab91-3d5f419b0352",
+      "cue": {
+        "line": 84.09,
+        "kind": "hit",
+        "label": "里打",
+        "at": 84.505,
+        "end": 93.718
+      },
+      "basis": "手工调谱：修正常规应援，加aiya",
+      "refs": []
+    },
+    {
+      "id": "473b56f8-4cf6-4859-bd0b-84e1d73dbd53",
+      "cue": {
+        "line": 143.26,
+        "kind": "sing",
+        "label": "嗚呼、厭",
+        "at": 143.26,
+        "end": 144.03
+      },
+      "basis": "手工调谱：修正常规应援，加aiya",
+      "refs": []
+    },
+    {
+      "id": "ee46c4fa-ada9-41a6-a1b3-9a1ac1db7cb6",
+      "cue": {
+        "line": 145.64,
+        "kind": "sing",
+        "label": "嗚呼、厭",
+        "at": 145.64,
+        "end": 146.38
+      },
+      "basis": "手工调谱：修正常规应援，加aiya",
+      "refs": []
+    },
+    {
+      "id": "04e78ced-cc30-4149-b618-71cd7abb0974",
+      "cue": {
+        "line": 94.09,
+        "kind": "sing",
+        "label": "嗚呼、厭",
+        "at": 94.09,
+        "end": 94.86
+      },
+      "basis": "手工调谱：跟唱漏了",
+      "refs": []
+    },
+    {
+      "id": "e4ea3e3c-866e-418e-b197-9618c059eac3",
+      "cue": {
+        "line": 96.49,
+        "kind": "sing",
+        "label": "嗚呼、厭",
+        "at": 96.49,
+        "end": 97.18
+      },
+      "basis": "手工调谱：跟唱漏了",
+      "refs": []
     }
   ]
 }

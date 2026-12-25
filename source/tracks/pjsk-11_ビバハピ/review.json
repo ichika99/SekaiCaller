@@ -1,6 +1,119 @@
 {
   "draftSha256": "e4f37e6bb1daf58cfd014e1671d7866f3ab6845c45b4235293b3e24d6bd1ed55",
+  "sections": [
+    {
+      "at": 1.369,
+      "name": "对白"
+    },
+    {
+      "at": 6.72,
+      "name": "序唱"
+    },
+    {
+      "at": 19.693,
+      "name": "前奏"
+    },
+    {
+      "at": 32.94,
+      "name": "主歌 A1"
+    },
+    {
+      "at": 46.12,
+      "name": "预副歌 B1"
+    },
+    {
+      "at": 61.855,
+      "name": "副歌 C1"
+    },
+    {
+      "at": 87.801,
+      "name": "间奏"
+    },
+    {
+      "at": 101,
+      "name": "主歌 A2"
+    },
+    {
+      "at": 114.16,
+      "name": "预副歌 B2"
+    },
+    {
+      "at": 131.585,
+      "name": "副歌 C2"
+    },
+    {
+      "at": 158.97,
+      "name": "对白"
+    },
+    {
+      "at": 163.65,
+      "name": "说唱"
+    },
+    {
+      "at": 180.234,
+      "name": "弱副歌"
+    },
+    {
+      "at": 193.206,
+      "name": "末副歌"
+    },
+    {
+      "at": 203.29,
+      "name": "尾句"
+    }
+  ],
   "changes": [
+    {
+      "at": 8.119,
+      "kind": "reply",
+      "remove": true,
+      "basis": "手册开场这行只标里打，第一声「キュン」留给原唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 9.74,
+      "kind": "reply",
+      "remove": true,
+      "basis": "第二声「キュン」同样没有黑体接词，里打继续。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 15.031,
+      "kind": "reply",
+      "remove": true,
+      "basis": "「告って」句末的两声留在歌词里，按图上的 ↕ 继续里打。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 19.693,
+      "kind": "fast",
+      "set": {
+        "kind": "jump",
+        "label": "里跳",
+        "at": 20.098,
+        "end": 21.95,
+        "hits": [
+          20.098,
+          20.909,
+          21.72
+        ]
+      },
+      "basis": "第一段 H 从低鼓后的第二拍起跳。每两拍一声 Hai，遇到黑体接词时让出声部。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
     {
       "at": 32.666,
       "kind": "tap",
@@ -10,11 +123,12 @@
         "at": 33.071,
         "hits": null
       },
-      "basis": "首轮器乐段后至预副歌转折，两册标 ↕。本版约 148 BPM，首个后拍短击在 33.07 秒，延续至拖声起拍前，接声不变。",
+      "basis": "器乐后两册都标 ↕。从 33.071 秒的后拍里打，两组接词时保持挥法，至第一轮 P 前收棒。",
       "refs": [
         "audio",
         "mos901",
-        "mikuouen"
+        "mikuouen",
+        "symbols"
       ]
     },
     {
@@ -44,32 +158,186 @@
           58.207
         ]
       },
-      "basis": "EXPO 首轮 P 紧接平敲。按本版 148 BPM，45.639 秒在唱词前一拍转入新小节，46.855 秒首次上击。八轮后在 58.612 秒原短答前收手。",
+      "basis": "首轮 P 按八个完整小节编排。45.639 秒收棒，46.855 秒首次上击，58.207 秒末击后停手等短句。",
       "refs": [
         "audio",
-        "mikuouen"
+        "mikuouen",
+        "symbols"
       ]
     },
     {
       "at": 58.612,
       "kind": "raise",
       "set": {
-        "line": 58.612
+        "kind": "tap",
+        "label": "前挥",
+        "line": 58.612,
+        "at": 59.017,
+        "end": 61.855,
+        "hits": null
       },
-      "basis": "本版短答第一声在 58.612 秒。将缓抬挂到独立短答行，让上一行显示到 PPPH 最后一次上击。",
+      "basis": "手册从短句开始标 ←。等「ハイ」重音再前挥，保持到第一轮副歌。",
       "refs": [
-        "audio"
+        "audio",
+        "mikuouen",
+        "symbols"
       ]
     },
     {
       "at": 58.612,
       "kind": "reply",
-      "set": {
-        "line": 58.612
-      },
-      "basis": "本版短答第一声在 58.612 秒。将回应挂到独立短答行，保留两次起声与收尾时间。",
+      "remove": true,
+      "basis": "手册在「ハイ！どうぞ」只标前挥。58.612 秒是歌词行时间，起声在下一拍。",
       "refs": [
-        "audio"
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 60.639,
+      "kind": "fast",
+      "remove": true,
+      "basis": "前挥贯穿「ビビ」的八分音，等副歌 ↔ 再加速。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 61.855,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "end": 81.315,
+        "hits": null
+      },
+      "basis": "第一轮副歌从标题起标 ↔，跟每拍低鼓快挥，两对标题及中间一句连成一段。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 61.855,
+      "kind": "sing",
+      "remove": true,
+      "basis": "第一轮第一句只接手册加粗的四声短答，标题由台上唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 65.098,
+      "kind": "sing",
+      "remove": true,
+      "basis": "第一轮第二句只接手册加粗的四声短答，标题由台上唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 68.342,
+      "kind": "fast",
+      "remove": true,
+      "basis": "第一轮中间句延续 ↔，已并入起句的快挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 73.612,
+      "kind": "reply",
+      "remove": true,
+      "basis": "第一轮 No 一句只标快挥，四个音节不另领喊。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 74.828,
+      "kind": "tap",
+      "remove": true,
+      "basis": "第一轮第二对标题仍为 ↔，不中途换回前挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 74.828,
+      "kind": "sing",
+      "remove": true,
+      "basis": "第一轮后半第一句只接手册加粗的四声短答，标题由台上唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 78.071,
+      "kind": "sing",
+      "remove": true,
+      "basis": "第一轮后半第二句只接手册加粗的四声短答，标题由台上唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 81.315,
+      "kind": "fast",
+      "set": {
+        "kind": "tap",
+        "label": "前挥",
+        "end": 87.396,
+        "hits": null
+      },
+      "basis": "第一轮「ポロポロ」改为 ←，随下一句的分句重音挥到「独り言」，滚奏前收棒。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 87.801,
+      "kind": "fast",
+      "set": {
+        "kind": "jump",
+        "label": "里跳",
+        "at": 88.206,
+        "end": 90.058,
+        "hits": [
+          88.206,
+          89.017,
+          89.828
+        ]
+      },
+      "basis": "第二段 H 从 87.801 秒低鼓后的第二拍进入，双喊前共三击。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 99.152,
+      "kind": "tap",
+      "remove": true,
+      "basis": "手册把四个字母放在第二段 H 末尾。与第一段收尾一样，停下里跳单独接词。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
       ]
     },
     {
@@ -99,11 +367,701 @@
           126.315
         ]
       },
-      "basis": "第二轮 P 的鼓组与首轮相差 68.108 秒，起拍早于唱词。126.315 秒第八击后留出停顿，127.125 秒单独跟唱的「ハイ！」保留。",
+      "basis": "第二轮 P 比首轮晚 68.108 秒，仍为八轮。126.315 秒最后一次上击，短暂停顿后换前挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 127.125,
+      "kind": "sing",
+      "remove": true,
+      "basis": "第二轮的「ハイ！」和首轮一样只带出前挥，手册没有在这里标跟唱。",
       "refs": [
         "audio",
         "mikuouen"
       ]
+    },
+    {
+      "at": 127.531,
+      "kind": "fast",
+      "set": {
+        "kind": "tap",
+        "label": "前挥",
+        "line": 127.125,
+        "at": 127.125,
+        "end": 131.585,
+        "hits": null
+      },
+      "basis": "第二轮 ← 从「ハイ！」重音开始，经过加长的拟声段，等 131.585 秒副歌低鼓回来再快挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 131.585,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "end": 151.044,
+        "hits": null
+      },
+      "basis": "第二轮副歌从标题起标 ↔，跟每拍低鼓快挥，两对标题及中间一句连成一段。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 131.585,
+      "kind": "sing",
+      "remove": true,
+      "basis": "第二轮第一句只接手册加粗的四声短答，标题由台上唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 134.828,
+      "kind": "sing",
+      "remove": true,
+      "basis": "第二轮第二句只接手册加粗的四声短答，标题由台上唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 138.071,
+      "kind": "fast",
+      "remove": true,
+      "basis": "第二轮中间句延续 ↔，已并入起句的快挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 143.342,
+      "kind": "reply",
+      "remove": true,
+      "basis": "第二轮换词，图上仍只有 ↔，快挥经过这句再接下一对短答。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 144.558,
+      "kind": "tap",
+      "remove": true,
+      "basis": "第二轮第二对标题仍为 ↔，不中途换回前挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 144.558,
+      "kind": "sing",
+      "remove": true,
+      "basis": "第二轮后半第一句只接手册加粗的四声短答，标题由台上唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 147.801,
+      "kind": "sing",
+      "remove": true,
+      "basis": "第二轮后半第二句只接手册加粗的四声短答，标题由台上唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 151.044,
+      "kind": "fast",
+      "set": {
+        "kind": "tap",
+        "label": "前挥",
+        "end": 157.125,
+        "hits": null
+      },
+      "basis": "第二轮从「あれこれ」换 ←，按断奏重音挥完「キリキリ舞い」，在尾音散开前收手。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 153.679,
+      "kind": "sing",
+      "remove": true,
+      "basis": "「したい！」是录音中的复唱，手册在这里仅标前挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 164.423,
+      "kind": "hit",
+      "set": {
+        "kind": "tap",
+        "label": "前挥",
+        "at": 164.017,
+        "end": 177.396,
+        "hits": null
+      },
+      "basis": "说唱各行标 ←。等弱起后低鼓落稳再前挥，176.990 秒重音后收棒，让出下滑的长尾音。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 186.72,
+      "kind": "fast",
+      "set": {
+        "end": 203.12
+      },
+      "basis": "弱副歌在「イヤイヤ」恢复 ↔，末轮的「ポロポロ」也保持快挥，202.936 秒最后一下低鼓后停手等对白。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 191.99,
+      "kind": "reply",
+      "remove": true,
+      "basis": "弱副歌后半和第一轮一样，No 一句只保持快挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 193.206,
+      "kind": "sing",
+      "remove": true,
+      "basis": "末轮第一句只接手册加粗的四声短答，标题由台上唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 193.206,
+      "kind": "tap",
+      "remove": true,
+      "basis": "末轮标题接着前一句的 ↔ 继续快挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "at": 196.45,
+      "kind": "sing",
+      "remove": true,
+      "basis": "末轮第二句只接手册加粗的四声短答，标题由台上唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 199.693,
+      "kind": "fast",
+      "remove": true,
+      "basis": "末轮收句与前两轮不同，手册仍标 ↔，已并入前段快挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "737958d3-ec37-4b2a-b14c-ef40c04b49b8",
+      "cue": {
+        "line": 11.71,
+        "kind": "reply",
+        "label": "ブー ブー",
+        "at": 12.396,
+        "end": 13.136,
+        "hits": [
+          12.396,
+          12.801
+        ]
+      },
+      "basis": "跟「ホラ」后的两声，间隔一拍，在连续的「だ」前收声。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "5f2092c8-a6af-4fac-a81c-4ea7da30e4b2",
+      "cue": {
+        "line": 19.693,
+        "kind": "reply",
+        "label": "ブー ブー",
+        "at": 22.125,
+        "end": 22.926,
+        "hits": [
+          22.125,
+          22.531
+        ]
+      },
+      "basis": "按手册接第一对短喊，第二声占原来的后拍，不叠喊 Hai。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "0dbaf7fa-e91c-4b2f-a609-6b17ab1ef4b1",
+      "cue": {
+        "line": 19.693,
+        "kind": "jump",
+        "label": "里跳",
+        "at": 23.342,
+        "end": 24.382,
+        "hits": [
+          23.342,
+          24.152
+        ]
+      },
+      "basis": "双喊后回到第二、四拍，接下来的整小节留给四声 hey。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "id": "68add68b-2b81-4b50-ba94-5c9359877da8",
+      "cue": {
+        "line": 19.693,
+        "kind": "reply",
+        "label": "hey hey hey hey",
+        "at": 24.558,
+        "end": 26.152,
+        "hits": [
+          24.558,
+          24.963,
+          25.369,
+          25.774
+        ]
+      },
+      "basis": "四声逐拍进，第四声后等下一小节第二拍再里跳。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "c518626b-11b0-4573-852c-a1646c0d6dae",
+      "cue": {
+        "line": 19.693,
+        "kind": "jump",
+        "label": "里跳",
+        "at": 26.585,
+        "end": 28.436,
+        "hits": [
+          26.585,
+          27.396,
+          28.206
+        ]
+      },
+      "basis": "合成器动机重来，第二拍恢复里跳，三击后换回双喊。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "id": "683f7851-bba3-4316-ab34-6c0878376086",
+      "cue": {
+        "line": 19.693,
+        "kind": "reply",
+        "label": "ブー ブー",
+        "at": 28.612,
+        "end": 29.408,
+        "hits": [
+          28.612,
+          29.017
+        ]
+      },
+      "basis": "与前一对相距四小节，第二声在滑音里仍可从侧声道辨认。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "0fbb975f-9456-46a4-bd34-02c097e2f669",
+      "cue": {
+        "line": 19.693,
+        "kind": "jump",
+        "label": "里跳",
+        "at": 29.828,
+        "end": 30.869,
+        "hits": [
+          29.828,
+          30.639
+        ]
+      },
+      "basis": "跟滑音下的两次后拍。鼓组抽空后等一拍，再跟人声。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "id": "febc1d4b-9f59-44d1-a3e2-9e358878706a",
+      "cue": {
+        "line": 31.044,
+        "kind": "sing",
+        "label": "ジャジャジャジャーン",
+        "at": 31.45,
+        "end": 32.577,
+        "hits": [
+          31.45,
+          31.585,
+          31.72,
+          31.855
+        ]
+      },
+      "basis": "第一拍留给音效，第二拍跟唱三连音，第三拍起拉长第四声。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "f2d733e8-1168-473b-8217-2f7be351a512",
+      "cue": {
+        "line": 35.95,
+        "kind": "reply",
+        "label": "カバディ カバディ カバディ カバディ カバディ カバディ Fight!",
+        "at": 35.909,
+        "end": 38.712,
+        "hits": [
+          35.909,
+          36.315,
+          36.72,
+          37.125,
+          37.531,
+          37.936,
+          38.342
+        ]
+      },
+      "basis": "左右声道与中置人声交替，按本版每拍一次接六声，下一拍喊 Fight，留出「もぅ！」。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "7d437c53-8712-4f8c-910c-47036aac6f0e",
+      "cue": {
+        "line": 42.48,
+        "kind": "reply",
+        "label": "カバディ カバディ カバディ カバディ カバディ カバディ Fight!",
+        "at": 42.396,
+        "end": 45.217,
+        "hits": [
+          42.396,
+          42.801,
+          43.206,
+          43.612,
+          44.017,
+          44.423,
+          44.828
+        ]
+      },
+      "basis": "第二组从「なれないから」之后的强拍进，第七拍接 Fight，留出末拍再收棒拖声。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "2916fa40-b43c-4aad-b194-097cebaa1794",
+      "cue": {
+        "line": 87.801,
+        "kind": "reply",
+        "label": "ブー ブー",
+        "at": 90.234,
+        "end": 91.034,
+        "hits": [
+          90.234,
+          90.639
+        ]
+      },
+      "basis": "第二段首对短喊仍在第三、四拍，第四拍只接词。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "3eede5c3-0551-4d7b-9362-7ba53b08df05",
+      "cue": {
+        "line": 87.801,
+        "kind": "jump",
+        "label": "里跳",
+        "at": 91.45,
+        "end": 92.491,
+        "hits": [
+          91.45,
+          92.261
+        ]
+      },
+      "basis": "双喊后恢复两次里跳，在四声齐喊前收住。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "id": "a55ae3d8-2694-429b-b86b-ed2aed4ff124",
+      "cue": {
+        "line": 87.801,
+        "kind": "reply",
+        "label": "hey hey hey hey",
+        "at": 92.666,
+        "end": 94.26,
+        "hits": [
+          92.666,
+          93.071,
+          93.477,
+          93.882
+        ]
+      },
+      "basis": "从新小节第一拍接齐喊，逐拍四声，占满整小节。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "d1cb8b9d-2dff-4f59-b996-9188d79e5549",
+      "cue": {
+        "line": 87.801,
+        "kind": "jump",
+        "label": "里跳",
+        "at": 94.693,
+        "end": 96.545,
+        "hits": [
+          94.693,
+          95.504,
+          96.315
+        ]
+      },
+      "basis": "四声结束后等第一拍，接三个后拍再换双喊。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "id": "843cc1f1-8301-48b0-ad99-2d109371d48f",
+      "cue": {
+        "line": 87.801,
+        "kind": "reply",
+        "label": "ブー ブー",
+        "at": 96.72,
+        "end": 97.516,
+        "hits": [
+          96.72,
+          97.125
+        ]
+      },
+      "basis": "跟第二对短喊，两声相隔一拍。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "8f8b5ff5-6955-4b7e-9a22-9957e03c8a47",
+      "cue": {
+        "line": 87.801,
+        "kind": "jump",
+        "label": "里跳",
+        "at": 97.936,
+        "end": 98.977,
+        "hits": [
+          97.936,
+          98.747
+        ]
+      },
+      "basis": "第二段滑音后还有两击，末击后让出下一小节的四个字母。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "id": "bad2c0ce-3f47-4894-b8ff-4a82a4bab53c",
+      "cue": {
+        "line": 104.05,
+        "kind": "reply",
+        "label": "カバディ カバディ カバディ カバディ カバディ カバディ",
+        "at": 104.017,
+        "end": 106.41,
+        "hits": [
+          104.017,
+          104.423,
+          104.828,
+          105.234,
+          105.639,
+          106.044
+        ]
+      },
+      "basis": "第三组仍有六声。第七拍是铃音，接下来是惊呼，手册此处也省去 Fight。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "3752ff2a-2551-453a-b44b-663235b5bcb0",
+      "cue": {
+        "line": 110.57,
+        "kind": "reply",
+        "label": "カバディ カバディ カバディ カバディ カバディ カバディ Fight!",
+        "at": 110.504,
+        "end": 113.311,
+        "hits": [
+          110.504,
+          110.909,
+          111.315,
+          111.72,
+          112.125,
+          112.531,
+          112.936
+        ]
+      },
+      "basis": "末组恢复六声后接 Fight，留出一拍再进入第二段 P。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "29c4d4d7-6eae-4eda-a474-11ad986f0ccd",
+      "cue": {
+        "line": 158.97,
+        "kind": "raise",
+        "label": "上升气流",
+        "at": 158.95,
+        "end": 163.206
+      },
+      "basis": "对白两行共用一次 ↖，从轻声起句缓抬，末尾回声渐强时放下，留出说唱的弱起。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "id": "953fb1ff-b78a-4212-a500-52e9d4b78f2c",
+      "cue": {
+        "line": 179.57,
+        "kind": "tap",
+        "label": "前挥",
+        "at": 179.744,
+        "end": 180.012
+      },
+      "basis": "滑音结束后按 ← 随「ニャン！」短挥一下，随后弱副歌恢复正拍前挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "id": "685e7ffb-483a-4161-8593-8510ba07989f",
+      "cue": {
+        "line": 204.761,
+        "kind": "fast",
+        "label": "快挥",
+        "at": 204.963,
+        "end": 206.532
+      },
+      "basis": "对白停手，等「ビビ」弱起后的整拍恢复 ↔，206.179 秒跟最后一声「ビバ！」挥出，混响中收棒。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "symbols"
+      ]
+    },
+    {
+      "id": "fa44e4ea-fe15-400b-8d6a-c791d98ed676",
+      "cue": {
+        "line": 6.72,
+        "kind": "reply",
+        "label": "キュン",
+        "at": 8.147,
+        "end": 8.454
+      },
+      "basis": "手工调谱：序唱修正",
+      "refs": []
+    },
+    {
+      "id": "f6177930-7232-4351-9dca-562bcbdface2",
+      "cue": {
+        "line": 9.152,
+        "kind": "reply",
+        "label": "キュン",
+        "at": 9.684,
+        "end": 9.939
+      },
+      "basis": "手工调谱：序唱修正",
+      "refs": []
+    },
+    {
+      "id": "91a317e1-967d-47e2-a2d8-77d4121a8c1e",
+      "cue": {
+        "line": 14.423,
+        "kind": "reply",
+        "label": "ハイ ハイ",
+        "at": 15.05,
+        "end": 15.722,
+        "hits": [
+          15.05,
+          15.409
+        ]
+      },
+      "basis": "手工调谱：序唱修正",
+      "refs": []
     }
   ]
 }

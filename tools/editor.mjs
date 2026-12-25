@@ -24,7 +24,8 @@ function catalog(root) {
     if (track.file !== stem + '.m4a') throw new Error(track.id + ' 全曲名称不匹配')
     return { ...track, song, stem }
   })
-  return { tracks, defaultId: site.defaultTrack, calls: json('locales/' + site.defaultLocale).calls }
+  const { calls, other } = json('locales/' + site.defaultLocale)
+  return { tracks, defaultId: site.defaultTrack, calls, other, teams: site.teams }
 }
 
 function send(res, status, data) {
@@ -129,8 +130,15 @@ export function editorApi(root = new URL('../', import.meta.url), { fetcher, env
           const match = route.exec(path)
           if (!match) throw reject(404, '没有这个调谱地址')
           const [, id, media] = match
-          const { tracks, defaultId, calls } = catalog(root)
-          if (!id && req.method === 'GET') return send(res, 200, { defaultId, calls, tracks: tracks.map(({ id, song }) => ({ id, title: song.title })) })
+          const { tracks, defaultId, calls, other, teams } = catalog(root)
+          if (!id && req.method === 'GET') return send(res, 200, {
+            defaultId, calls,
+            tracks: tracks.map(({ id, song: { title, artist, aliases, units } }) => ({
+              id, title, artist, aliases,
+              teams: units.flatMap(key => [key, ...teams[key]]),
+              units: units.map(key => key === 'other' ? other : teams[key][1]),
+            })),
+          })
           const track = tracks.find(t => t.id === id)
           if (!track) throw reject(404, '曲目未登记练习录音')
           if (media && ['GET', 'HEAD'].includes(req.method)) {

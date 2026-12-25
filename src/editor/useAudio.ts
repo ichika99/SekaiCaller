@@ -119,18 +119,23 @@ export function useAudio(duration: Ref<number>, loop: Ref<Loop>, points: Compute
       const decoded = await new OfflineAudioContext(1, 1, 44100).decodeAudioData(data)
       if (job.signal.aborted) return
       const buckets = Math.ceil(decoded.duration * 200)
-      const result = new Float32Array(buckets * 2)
+      // 每 5 ms 留下峰值和均方，缩放时仍能分清瞬态与持续响度。
+      const result = new Float32Array(buckets * 3)
       const samples = decoded.getChannelData(0)
       const other = decoded.numberOfChannels > 1 ? decoded.getChannelData(1) : samples
       const size = samples.length / buckets
       for (let i = 0; i < buckets; i++) {
-        let low = 0, high = 0
-        for (let j = Math.floor(i * size), end = Math.floor((i + 1) * size); j < end; j++) {
-          low = Math.min(low, samples[j], other[j])
-          high = Math.max(high, samples[j], other[j])
+        let low = 0, high = 0, energy = 0
+        const begin = Math.floor(i * size), end = Math.floor((i + 1) * size)
+        for (let j = begin; j < end; j++) {
+          const left = samples[j], right = other[j]
+          low = Math.min(low, left, right)
+          high = Math.max(high, left, right)
+          energy += left * left + right * right
         }
-        result[i * 2] = low
-        result[i * 2 + 1] = high
+        result[i * 3] = low
+        result[i * 3 + 1] = high
+        result[i * 3 + 2] = energy / (2 * (end - begin))
       }
       peaks.value = result
     } catch { if (!job.signal.aborted) waveError.value = true }

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-15",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=1952528396",
   "lyrics": "https://music.163.com/api/song/lyric?id=1952528396&lv=-1",
   "draft": [
@@ -14,7 +14,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-15_drop pop candy.m4a",
-      "note": "长梦句放慢，第三轮重回「駆け出したい」后再快挥。"
+      "note": "按本站 130 BPM 的 SEKAI 版全曲核对三段里跳、句尾上击、三次「を上げて」和六处哼唱，拟声按实际分声记音。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2023-magical-mirai/10",
+      "note": "对照《MAGICAL MIRAI 2023》民间应援手册第 27 页的镜音铃、巡音流歌版，按 H、↕、↔ 换势，♥ 和小间奏第四声用 ↑（Hai）提示向上击出、可不喊，※ 处跟着哼唱。"
     }
   ]
 }

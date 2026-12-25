@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-11",
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "recording": "https://www.bilibili.com/video/BV1Ay4y1r7ZH/",
   "lyrics": "https://music.163.com/api/song/lyric?id=1924741051&lv=-1",
   "draft": [
@@ -14,7 +14,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-11_ビバハピ.m4a",
-      "note": "先听开场试麦再从「ミニスカート」进入反拍。十次标题和短答按本版齐唱定位，第二轮改接イェ，末轮断奏后才恢复。最后分出「ビビ」与「ビバ！」。首轮「ハイ！どうぞ」在 58.612 秒另起一行，避开上一句的末次上击。"
+      "note": "按本站 148 BPM 录音校准两段间奏的接词和收势，用左右声道差分核对四组六声「カバディ」及第三组后的断奏。"
     },
     {
       "id": "mos901",
@@ -24,7 +24,12 @@
     {
       "id": "mikuouen",
       "url": "https://mikuouen.live/#song/2019-expo/0",
-      "note": "核对 2019 EXPO 开场后平敲及两段 P，按本版 148 BPM 定出整小节，短答独立保留。"
+      "note": "对照干掉熊猫我就是国宝了编写的 MIKU EXPO 2019 手册第 8、9 页，按行首符号换势，按黑体选接词和跟唱。"
+    },
+    {
+      "id": "symbols",
+      "url": "https://mikuouen.live/#symbols",
+      "note": "核对 H 的后拍上击、P 的拖声与上击，以及 ↕、↔、←、↖ 的挥法。"
     }
   ]
 }

@@ -4,6 +4,7 @@ export const regularKinds: string[]
 export function isIntervalKind(kind: string): boolean
 export function cuePoints(cue: Cue): number[]
 export function usesHands(kind: string): boolean
+export function singCueForLine(lines: Line[], index: number, duration: number): Cue | undefined
 export const alertLabel: string
 export function ppphWord(index: number): 'wu' | 'hai'
 export function ppphRounds(points: number): number

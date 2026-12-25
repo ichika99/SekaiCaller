@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-2",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=1946819306",
   "lyrics": "https://music.163.com/api/song/lyric?id=1946819306&lv=-1",
   "draft": [
@@ -19,7 +19,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-2_ロキ.m4a",
-      "note": "片头鼓花后接八声 Woo。用第一轮抽薄的「信者」核对掌声，45.790 至 54.590 秒间隔两拍，第二轮低鼓加密处改里打。三轮只跟两声 Don’t Stop，桥段四声「は？」留给角色。尾奏在连续重击后收棒，弦响留白。"
+      "note": "150 BPM，前奏两组里跳分别喊 2、14 声，间奏 16 声，尾奏 13 声。两轮「BOY」后各留三掌，四声「は？」跟唱，末次「ベイビー」后从 172.590 秒起拍四掌。次数按本站录音编排。"
+    },
+    {
+      "id": "mos902",
+      "url": "temp/%23CALLBOOK%20COLLECTION%23%202010-2018%20%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF%E6%BC%94%E5%94%B1%E4%BC%9A%E6%9B%B2%E7%9B%AE%E5%BA%94%E6%8F%B4%E6%89%8B%E5%86%8C%20Ver.pdf#page=212",
+      "note": "【MIKUPA応援団】H.Mos《CALLBOOK Collection 2010–2018》Ver 9.02，按 PDF 第 4 页图例和第 212–213 页（书页 204–205）鏡音リン・みきとP 版的手势、跟喊和拍手位置，逐句对照一歌・初音ミク版。"
     }
   ]
 }
