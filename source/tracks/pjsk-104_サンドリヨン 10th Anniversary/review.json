@@ -5,12 +5,202 @@
       "at": 1.705,
       "kind": "raise",
       "set": {
+        "line": 18.74,
         "at": 18.83,
-        "line": 18.74
+        "end": 31.389
       },
-      "basis": "钟摆和钟声留白，随高音长声进入。",
+      "basis": "十周年版开头的高音仍在延续，第一段按上升气流做到低鼓真正进入。",
       "refs": [
-        "audio"
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 27.827,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "at": 31.489
+      },
+      "basis": "第二段引子以 31.49 秒的低鼓为界，按手册快速平敲，未沿用原版引子长度。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 44.141,
+      "kind": "hit",
+      "set": {
+        "kind": "tap",
+        "label": "前挥",
+        "at": 44.54
+      },
+      "basis": "手册前两行是前挥，按舞会句实际强拍进入。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 58.848,
+      "kind": "raise",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 59.24,
+        "end": 72.237
+      },
+      "basis": "马车句至舞会前为同一行平敲，按 147 BPM 后拍跟随，不在中间换势。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 65.366,
+      "kind": "fast",
+      "set": {
+        "line": 72.35,
+        "at": 72.302
+      },
+      "basis": "鼓花后从「見知らぬ」对应的正拍开始快挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 99.651,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 100.049
+      },
+      "basis": "短间奏和下一句同为平敲，等强拍后的第二拍再挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 111.081,
+      "kind": "hit",
+      "set": {
+        "at": 111.475,
+        "end": 124.413
+      },
+      "basis": "第二轮起句保留后拍，图中下一行前挥从「今更」开始。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 127.419,
+      "kind": "tap",
+      "set": {
+        "line": 124.58,
+        "at": 124.554
+      },
+      "basis": "按「今更」句和鼓组的强拍提前恢复前挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 138.836,
+      "kind": "fast",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 139.229,
+        "end": 152.202
+      },
+      "basis": "「すくう雫」这一行是后拍平敲，等到钟声句再加快。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 164.97,
+      "kind": "raise",
+      "set": {
+        "line": 152.35,
+        "kind": "fast",
+        "label": "快挥",
+        "at": 152.285,
+        "end": 180.1
+      },
+      "basis": "第二轮从钟声句至两人对答完毕为逐拍平敲，独奏过渡前收住。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 184.551,
+      "kind": "tap",
+      "set": {
+        "line": 180.267,
+        "kind": "raise",
+        "label": "上升气流",
+        "at": 180.27,
+        "end": 211.276
+      },
+      "basis": "两人唱完接短过渡，随器乐起手，随后两行都标缓抬，延至裙摆句前。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 204.141,
+      "kind": "fast",
+      "set": {
+        "line": 211.8,
+        "kind": "tap",
+        "label": "前挥",
+        "at": 211.456,
+        "end": 224.017
+      },
+      "basis": "末段重新进鼓，先按手册前挥箭头走完一行。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 230.261,
+      "kind": "tap",
+      "set": {
+        "line": 224.2,
+        "kind": "fast",
+        "label": "快挥",
+        "at": 224.115
+      },
+      "basis": "从「孤独な魂」换入逐拍快挥，持续到最后的重唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 262.929,
+      "kind": "raise",
+      "set": {
+        "kind": "tap",
+        "label": "前挥",
+        "end": 277.583
+      },
+      "basis": "最后的重唱后乐队继续奏至约 277.6 秒，随终止式前挥收棒。",
+      "refs": [
+        "audio",
+        "mikuouen"
       ]
     }
   ]

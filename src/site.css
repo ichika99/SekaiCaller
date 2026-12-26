@@ -3,7 +3,8 @@
 :root.dark{--faint:#98a4c2;color-scheme:dark;--ink:#f5f6ff;--muted:#b7c1df;--teal:#5ef4df;--bg:#181a36;--page:#252749;--soft:#30345c;--line:#393d66;--active:#164950;--pink:#ff96c2;--blue:#b9adff;--lav:#3b3965;--rose:#592f53;--rim:#31345b;--shade:#202342}
 body{margin:0;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;font:15px/1.52 'Noto Sans SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif}
 body:not([data-page=home]){background:radial-gradient(ellipse 50% 510px at 100% 0,#10e8c81a,transparent),radial-gradient(ellipse 35% 415px at 0 0,#a6b8ff30,transparent),var(--bg)}
-[lang=ja]{font-family:"Yu Gothic UI","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+body:lang(zh-TW),[lang=zh-TW]{font-family:"Noto Sans TC","Microsoft JhengHei UI","Microsoft JhengHei","PingFang TC",sans-serif}
+body:lang(ja),[lang=ja]{font-family:"Yu Gothic UI","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
 button,input,select{font:inherit;color:inherit;accent-color:var(--teal)}
 button,a,input,select{-webkit-tap-highlight-color:transparent}
 button,a{cursor:pointer;transition:background-color .14s,color .14s;touch-action:manipulation}
@@ -127,7 +128,8 @@ body[data-page=song]{overflow:hidden}
 .marks{display:flex;align-items:center;gap:5px;flex-wrap:wrap;justify-content:end;max-width:40%}
 .marks:empty{display:none}
 .cue{white-space:normal;overflow-wrap:anywhere;gap:5px;min-height:27px;padding:4px 9px;line-height:1.35;color:var(--cue-ink,var(--blue));background:var(--cue-bg,var(--lav));font-size:13px;border-radius:5px;font-weight:600}
-.cue strong{font-size:14px}
+.marks .cue.reply{white-space:nowrap}
+.cue strong{font-size:14px;white-space:normal}
 :is(.cue,.rail):is(.reply,.sing),.callGroups .voice{--cue-ink:var(--pink);--cue-bg:var(--rose);--cue-on:#be346e}
 :is(.cue,.rail).clap{--cue-ink:#904d08;--cue-bg:#fff0d3;--cue-on:#b55e08}
 :is(.cue,.rail):is(.ppph,.alert),.callGroups .ppph{--cue-ink:#af3828;--cue-bg:#ffebe5;--cue-on:#bf402c}
@@ -350,7 +352,7 @@ dialog:has(.sfxPanel) .modalhead{height:54px}
 dialog:has(.sfxPanel) .modalbody{padding-block:10px}
 
 /* Sound settings */
-.sfxPanel{display:grid;gap:8px}
+.sfxPanel{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
 .sfxRow{display:flex;align-items:center;gap:10px;justify-content:space-between;min-height:36px}
 .sfxRow>span{font-size:14px;color:var(--ink);font-weight:500;white-space:nowrap}
 .sfxCtrl{display:flex;align-items:center;gap:8px;flex:1;justify-content:flex-end;min-width:0}
@@ -461,6 +463,7 @@ body[data-page=song] #toast{bottom:calc(var(--dock) + 56px)}
 .slotLabel{font-size:14px;font-weight:750}
 .programHead .query,.programTools select{box-shadow:none}
 .programInfo small{line-height:1.8}
+.programInfo .link{white-space:nowrap}
 .showPage .paper{overflow:hidden}
 .programRow .number{font:850 italic 16px 'Segoe UI',sans-serif;font-variant-numeric:tabular-nums}
 .programRow .ready,.programRow .pending{justify-self:end}
@@ -861,7 +864,7 @@ body[data-page=song] #toast{bottom:calc(var(--dock) + 56px)}
   .bar nav a[aria-current]{background:var(--active)}
 }
 @media (max-width:360px){
-  .logo{width:135px}
+  .logo{width:min(135px,47%)}
   .tools{gap:5px}
 }
 @media (max-height:525px) and (min-width:561px){
@@ -1142,7 +1145,7 @@ body[data-page=song] #toast{bottom:calc(var(--dock) + 56px)}
   .sheetbar .compactSwitch i:after{width:10px;height:10px}
   .songView .sheetbar .compactSwitch[aria-checked=true] i:after{transform:translateX(11px)}
   #liveSeries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:8px}
-  #liveSeries button{font-size:clamp(11px,2.95vw,13px);line-height:1.28;min-height:38px;padding:6px 3px;border-radius:12px}
+  #liveSeries button{font-size:clamp(11px,2.95vw,13px);line-height:1.28;min-height:38px;padding:6px 3px;border-radius:12px;text-wrap:balance}
   #liveSeries:lang(en) button{font-size:11px}
   #liveYear{height:36px}
   .teamStrip button{box-shadow:0 2px 0 var(--rim)}

@@ -1,4 +1,128 @@
 {
   "draftSha256": "a61bc250190a122f0145d231c1994901eb34cf7e5f166dd3ffff9384a86d21a3",
-  "changes": []
+  "changes": [
+    {
+      "at": 66.45,
+      "kind": "fast",
+      "set": {
+        "end": 78.471
+      },
+      "basis": "图页第一、二轮句末各有双掌，先结束逐拍挥棒，留出换手。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 139.178,
+      "kind": "fast",
+      "set": {
+        "end": 151.199
+      },
+      "basis": "图页第一、二轮句末各有双掌，先结束逐拍挥棒，留出换手。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 211.925,
+      "kind": "fast",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流",
+        "end": 225.818
+      },
+      "basis": "末轮图中改为上升气流，随长句抬棒，不把前两轮的 CC 移来。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "e653597a-782f-5aa4-916e-749c6b7a3614",
+      "cue": {
+        "line": 73.286,
+        "kind": "clap",
+        "label": "拍手 ×2",
+        "at": 79.191,
+        "end": 79.854,
+        "hits": [
+          79.191,
+          79.641
+        ]
+      },
+      "basis": "按手册 CC 对齐两声短促齐唱下的重音。两掌相隔约一拍，属于本站配合原声的编排。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "bdfa608f-64e8-5790-b457-612c3fc45889",
+      "cue": {
+        "line": 80.458,
+        "kind": "fast",
+        "label": "快挥",
+        "at": 80.553,
+        "end": 95.188
+      },
+      "basis": "两掌后等下一句第一拍再接回逐拍挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "9fd2b8d4-929c-5f69-b230-8396eafd568a",
+      "cue": {
+        "line": 149.475,
+        "kind": "clap",
+        "label": "拍手 ×2",
+        "at": 151.919,
+        "end": 152.582,
+        "hits": [
+          151.919,
+          152.369
+        ]
+      },
+      "basis": "按手册 CC 对齐两声短促齐唱下的重音。两掌相隔约一拍，属于本站配合原声的编排。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "e0dfd841-80bf-572c-8d2b-a069aec7db66",
+      "cue": {
+        "line": 153.283,
+        "kind": "fast",
+        "label": "快挥",
+        "at": 153.28,
+        "end": 167.199
+      },
+      "basis": "两掌后等下一句第一拍再接回逐拍挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "14cd1ff5-eca6-590f-8c62-bf5d957101af",
+      "cue": {
+        "line": 226.039,
+        "kind": "fast",
+        "label": "快挥",
+        "at": 226.006,
+        "end": 240.01
+      },
+      "basis": "几何符号句结束后恢复乐队脉冲，接回后半合唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    }
+  ]
 }

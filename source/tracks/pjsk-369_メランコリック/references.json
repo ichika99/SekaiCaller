@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-369",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=2713559577",
   "lyrics": "https://music.163.com/api/song/lyric?id=2713559577&lv=-1",
   "draft": [
@@ -14,7 +14,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-369_メランコリック.m4a",
-      "note": "开头先听吉他滑音与弱起。长间奏前半随反拍排十五声，后半交给吉他。最后的标题长音留出回落，尾奏十五声后用逐拍短挥收束。"
+      "note": "140 BPM。前奏十四声，间奏两组各十五声。尾声长音后两组各十五声，末段截在乐队的终止短击之前。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2025-japan-tour/7",
+      "note": "开头与副歌按双向箭头逐拍。主歌用平敲，间奏和尾奏按图页 H 分乐句核对，桥段从「明日も」前挥，到「夢」起缓抬。"
     }
   ]
 }

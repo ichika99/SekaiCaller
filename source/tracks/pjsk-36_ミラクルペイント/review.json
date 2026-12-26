@@ -11,6 +11,229 @@
       "refs": [
         "audio"
       ]
+    },
+    {
+      "at": 9.877,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "at": 9.319
+      },
+      "basis": "拟声开头先跟长拍，乐队进来后随第一个重音开始快挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 18.249,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "图页的连续双向箭头跨过换唱，按约 107.5 BPM 的大拍逐拍小幅挥，句内三连音不另加速。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 35.552,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "at": 34.994
+      },
+      "basis": "原来的弱拍起手改回乐句强拍，按摇摆大拍逐拍跟进。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 53.97,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "图页的连续双向箭头跨过换唱，按约 107.5 BPM 的大拍逐拍小幅挥，句内三连音不另加速。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 72.389,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "at": 71.831
+      },
+      "basis": "原来的弱拍起手改回乐句强拍，按摇摆大拍逐拍跟进。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 89.691,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "图页的连续双向箭头跨过换唱，按约 107.5 BPM 的大拍逐拍小幅挥，句内三连音不另加速。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 108.11,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "at": 107.552
+      },
+      "basis": "原来的弱拍起手改回乐句强拍，按摇摆大拍逐拍跟进。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 116.482,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "图页的连续双向箭头跨过换唱，按约 107.5 BPM 的大拍逐拍小幅挥，句内三连音不另加速。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 129.877,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "图页的连续双向箭头跨过换唱，按约 107.5 BPM 的大拍逐拍小幅挥，句内三连音不另加速。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 134.342,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "图页的连续双向箭头跨过换唱，按约 107.5 BPM 的大拍逐拍小幅挥，句内三连音不另加速。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 151.645,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "at": 151.087
+      },
+      "basis": "原来的弱拍起手改回乐句强拍，按摇摆大拍逐拍跟进。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 170.063,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "图页的连续双向箭头跨过换唱，按约 107.5 BPM 的大拍逐拍小幅挥，句内三连音不另加速。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 187.924,
+      "kind": "raise",
+      "set": {
+        "end": 210.808
+      },
+      "basis": "图页三行上升气流涵盖整个桥段，配器转弱后随独唱起落，末副歌前收住。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 201.319,
+      "kind": "tap",
+      "remove": true,
+      "basis": "桥段后半仍属缓抬，未到末副歌不提前恢复前挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 211.924,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "at": 211.366
+      },
+      "basis": "原来的弱拍起手改回乐句强拍，按摇摆大拍逐拍跟进。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 228.11,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "图页的连续双向箭头跨过换唱，按约 107.5 BPM 的大拍逐拍小幅挥，句内三连音不另加速。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 251.552,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "图页的连续双向箭头跨过换唱，按约 107.5 BPM 的大拍逐拍小幅挥，句内三连音不另加速。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
     }
   ]
 }

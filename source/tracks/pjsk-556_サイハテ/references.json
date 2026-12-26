@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-556",
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=3675624036",
   "lyrics": "https://music.163.com/api/song/lyric?id=3675624036&lv=-1",
   "draft": [
@@ -19,7 +19,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-556_サイハテ.m4a",
-      "note": "两声「さよなら」随人声渐落，第二遍后还有两轮键盘，末轮缓收。"
+      "note": "146 BPM，起首键盘到第二组配器才接十五声。两处送别句尾音较长，间奏接十三声，尾奏先接十四声再随键盘里打。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2024-mmm/31",
+      "note": "对照图中两个主歌的平敲和副歌的逐拍。等完整节奏组进来再按前奏 H，间奏和尾奏都等「さよなら」唱完，尾奏后半回到平敲。"
     }
   ]
 }

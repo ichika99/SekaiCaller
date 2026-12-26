@@ -230,11 +230,253 @@
       "at": 175.128,
       "kind": "hit",
       "set": {
-        "at": 175.338
+        "kind": "fast",
+        "label": "快挥",
+        "at": 174.913,
+        "end": 187.774
       },
-      "basis": "尾段重新起拍，按这轮的反拍开始里打。",
+      "basis": "过门改为双向箭头的逐拍快挥，保留三声与两声之间的间隔。",
       "refs": [
-        "audio"
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 21.438,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "at": 21.015,
+        "end": 34.265
+      },
+      "basis": "过门改为双向箭头的逐拍快挥，保留三声与两声之间的间隔。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 34.536,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 34.958,
+        "end": 48.005
+      },
+      "basis": "第一轮重复短句按后拍平敲，最后的低语让空。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 78.902,
+      "kind": "hit",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "at": 78.479,
+        "end": 91.297
+      },
+      "basis": "过门改为双向箭头的逐拍快挥，保留三声与两声之间的间隔。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 92.005,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "降速段的四行都按斜箭头随句缓抬。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 110.061,
+      "kind": "hit",
+      "set": {
+        "kind": "tap",
+        "label": "前挥",
+        "at": 109.951,
+        "end": 128.173
+      },
+      "basis": "说唱后半改用前挥，按慢速段的正拍起势。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 129.284,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 129.699,
+        "end": 144.894
+      },
+      "basis": "恢复原速，重复短句改在后拍送出。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 188.228,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "收尾两行均标缓抬，最后的「人生」只跟唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "4f9aa796-2606-5e33-9365-cb959bbbd0ed",
+      "cue": {
+        "line": 0.741,
+        "kind": "raise",
+        "label": "上升气流",
+        "at": 0.798,
+        "end": 5.774
+      },
+      "basis": "引子按斜箭头随钟声抬落，低语之前收住。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "911883f6-16f9-52de-bbbf-c962bc0a5dd2",
+      "cue": {
+        "line": 17.08,
+        "kind": "sing",
+        "label": "失敬",
+        "at": 20.178,
+        "end": 20.765
+      },
+      "basis": "仅跟手册这一轮加黑的词，按人声起止，前面领句不带唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "dc695190-c990-5c78-9fa4-9d3225389934",
+      "cue": {
+        "line": 32.363,
+        "kind": "sing",
+        "label": "神っぽいな",
+        "at": 32.631,
+        "end": 33.994
+      },
+      "basis": "仅跟手册这一轮加黑的词，按人声起止，前面领句不带唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "35416957-c415-528c-88af-4dc20e7689e9",
+      "cue": {
+        "line": 186.265,
+        "kind": "sing",
+        "label": "神っぽいな",
+        "at": 186.509,
+        "end": 187.844
+      },
+      "basis": "仅跟手册这一轮加黑的词，按人声起止，前面领句不带唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "7714d1f2-2e27-5b1d-9d61-8467b786cac8",
+      "cue": {
+        "line": 198.048,
+        "kind": "sing",
+        "label": "人生",
+        "at": 201.285,
+        "end": 201.929
+      },
+      "basis": "仅跟手册这一轮加黑的词，按人声起止，前面领句不带唱。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "02191720-bd27-5e52-9a67-c472a50d906c",
+      "cue": {
+        "line": 50.963,
+        "kind": "sing",
+        "label": "My God",
+        "at": 54.153,
+        "end": 54.455
+      },
+      "basis": "按图中英文黑字，侧声道可分辨紧跟「それ」的低声，下一行从主唱回来时显示。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "6df54510-822f-5cdd-a64a-ea9f8393372e",
+      "cue": {
+        "line": 57.656,
+        "kind": "sing",
+        "label": "My God",
+        "at": 60.917,
+        "end": 61.219
+      },
+      "basis": "按图中英文黑字，侧声道可分辨紧跟「それ」的低声，下一行从主唱回来时显示。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "a78d5b03-53dc-5f77-82ce-e3df2cad2eb0",
+      "cue": {
+        "line": 147.428,
+        "kind": "sing",
+        "label": "My God",
+        "at": 150.598,
+        "end": 150.9
+      },
+      "basis": "按图中英文黑字，侧声道可分辨紧跟「それ」的低声，下一行从主唱回来时显示。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "86f64e08-a71c-51e6-bf91-a0638c13d36e",
+      "cue": {
+        "line": 154.12,
+        "kind": "sing",
+        "label": "My God",
+        "at": 157.359,
+        "end": 157.661
+      },
+      "basis": "按图中英文黑字，侧声道可分辨紧跟「それ」的低声，下一行从主唱回来时显示。",
+      "refs": [
+        "audio",
+        "mikuouen"
       ]
     }
   ]

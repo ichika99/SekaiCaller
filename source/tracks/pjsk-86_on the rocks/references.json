@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-86",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=28809495",
   "lyrics": "https://music.163.com/api/song/lyric?id=28809495&lv=-1",
   "draft": [
@@ -14,7 +14,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-86_on the rocks.m4a",
-      "note": "末轮两次标题短句之间接不同歌词，独奏随低音保持前挥。"
+      "note": "以 150 BPM 四分拍为准，忽略摇摆细分。第二次间奏在鼓花前收声，后段只挥不喊。末段两人仍在拟声对唱，待铜管接手后再上击十三声。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2023-japan-tour/7",
+      "note": "按手册区分两轮平敲、快速平敲和末轮缓抬。各处 H 只落在器乐后拍可持续的部分，长间奏分开带喊与鼓花。心形不另编动作。"
     }
   ]
 }

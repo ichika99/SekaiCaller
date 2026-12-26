@@ -12,6 +12,6 @@ export default defineConfig({
     port: 4175,
     strictPort: true,
     cors: false,
-    fs: { allow: ['src/editor', 'source/locales/editor', 'node_modules'].map(dir => resolve(dir)) },
+    fs: { allow: ['src/editor', 'src/cueRuns.mjs', 'src/components/Icon.vue', 'source/locales/editor', 'node_modules'].map(path => resolve(path)) },
   },
 })

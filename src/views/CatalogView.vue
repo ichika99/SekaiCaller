@@ -24,8 +24,8 @@ import SearchBox from '../components/SearchBox.vue'
 defineEmits<{ select: [song: Song]; details: [song: Song] }>()
 const headings = ['title', 'unit', 'artist', 'live', 'ready'] as const
 type SortKey = (typeof headings)[number] | 'default'
-const editions = new Map(shows.map((s) => [seriesId(s), fmtEdition(s)]))
-const units = Object.keys(teams).filter((u) => songs.some((s) => s.units.includes(u)))
+const editions = new Map(shows.map((s) => [seriesId(s), s]))
+const units = Object.keys(site.teams).filter((u) => songs.some((s) => s.units.includes(u)))
 const q = ref(''),
   unit = ref(''),
   live = ref(''),
@@ -68,7 +68,7 @@ const matches = computed(() => {
 const pages = computed(() => Math.max(1, Math.ceil(matches.value.length / size.value)))
 const slice = computed(() => matches.value.slice((page.value - 1) * size.value, page.value * size.value))
 const label = (k: SortKey) =>
-  k === 'default' ? L.standard : k === 'ready' ? L.song : k === 'live' ? L.edition : L[k]
+  k === 'default' ? L.value.standard : k === 'ready' ? L.value.song : k === 'live' ? L.value.edition : L.value[k]
 const links = (s: Song) => {
   const first = s.editions.find((a) => seriesId(a.show) === live.value)
   return (first ? [first, ...s.editions.filter((a) => a !== first)] : s.editions).slice(0, 2)
@@ -143,7 +143,7 @@ function reset() {
       <div class="filterSelects">
         <select id="live" v-model="live" :aria-label="L.edition">
           <option value="">{{ L.allShows }}</option>
-          <option v-for="[k, v] in editions" :key="k" :value="k">{{ v }}</option>
+          <option v-for="[k, show] in editions" :key="k" :value="k">{{ fmtEdition(show) }}</option>
         </select>
         <select id="callGroup" v-model="callGroup" :aria-label="L.callGroup">
           <option value="">{{ L.allCallGroups }}</option>

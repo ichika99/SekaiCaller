@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-27",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://www.bilibili.com/video/BV1Y5411D7iG/?p=5",
   "lyrics": "https://lrclib.net/api/get/3339673",
   "draft": [
@@ -19,7 +19,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-27_Just Be Friends.m4a",
-      "note": "先听引擎声和鼓引子，再按二、四拍试十五声里跳。前两次英文合唱都连着重复标题两遍，第二轮主歌先抬棒。末段从「これでおしまいさ」后只跟主线标题，不叠唱插入的和声，最后一句落在 294 秒附近。"
+      "note": "128 BPM。开头保留鼓引子后的十五声里跳。间奏减弱时缓抬，桥段起句不拍，低鼓回来后接八掌。尾声跟主线的标题词，拍到最后一次齐唱，留出长音。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/collection-2010-2018/21",
+      "note": "对照合集中两种 W 的疏密、合唱黑字、桥段和尾声的 C。三人版没有确认横挥领摆，保留纵向挥法，按本版的鼓组回归处收棒拍手。"
     }
   ]
 }

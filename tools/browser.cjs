@@ -5,6 +5,8 @@ const {chromium}=require('playwright')
 const assert=require('node:assert/strict')
 const url=process.env.SITE_URL||'http://127.0.0.1:4184/'
 const catalog=require('../dist/data/catalog.json')
+const {locales,defaultLocale}=catalog.site
+const languageCycle=[...locales.filter(lang=>lang!==defaultLocale),defaultLocale]
 const {defaultTrack,tracks}=require('../source/site.json')
 const defaultAudio=tracks.find(t=>t.id===defaultTrack)
 const defaultLink='[href="#song/'+defaultTrack+'"]'
@@ -79,6 +81,15 @@ function visibleMarkers(track) {
     assert.equal(await p.locator('#results .pending').count(),0)
     await click('#ready')
     await p.fill('#q',catalog.songs.find(s=>s.id===defaultTrack).title)
+    const query=await p.inputValue('#q')
+    for(const lang of languageCycle){
+      const d=catalog.dictionaries[lang]
+      await p.selectOption('#locale',lang)
+      assert.equal(await p.title(),d.catalog+' · '+catalog.site.name)
+      assert.equal(await p.inputValue('#q'),query)
+      assert.equal(await p.innerText('.teamStrip .other'),d.other)
+      assert((await p.textContent('#live option[value^="symphony-"]')).includes(d.symphonyShort))
+    }
     await click('#results .ready'+defaultLink)
     await p.waitForFunction(()=>document.querySelector('audio').duration>232)
     await snap('desk')
@@ -138,6 +149,18 @@ function visibleMarkers(track) {
     assert.equal(await p.locator('#rate').inputValue(),'0.75')
     await click('#keepPlaying')
     assert(!(await paused()))
+    const beforeSwitch=await position()
+    const firstSection=(first.reviewed||first.draft).sections[0].name
+    for(const lang of languageCycle){
+      const d=catalog.dictionaries[lang]
+      await p.selectOption('#locale',lang)
+      assert.equal(await p.getAttribute('html','lang'),lang)
+      assert.equal(await p.getAttribute('#toggle','aria-label'),d.pause)
+      assert.equal(await p.evaluate(()=>localStorage.getItem('pjsk.locale')),lang)
+      assert(!(await paused()))
+      assert(await position()>=beforeSwitch)
+      assert.equal(await p.textContent('#sections button span'),d.sections[firstSection]||firstSection)
+    }
     await click('.logo');await p.waitForSelector('#landing')
     assert(await paused())
     const stopped=await position()

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-148",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=34",
   "lyrics": "https://ameblo.jp/prsk-utwr/entry-12758409945.html",
   "draft": [
@@ -14,7 +14,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-148_ray.m4a",
-      "note": "按双人版交替起声定位，第一段随吉他逐步进拍。第二轮「理想で作った道を」低鼓抽空，改缓抬。只跟末轮二人合唱的「大丈夫だ」，末轮两次分开，第二次改随长句抬手。尾奏乐队与弦乐分段收势。"
+      "note": "按 132 BPM 逐轮对齐两掌及其前后的起落。末轮几何符号句随旋律缓抬，回到乐队节奏再快挥。最后两次「大丈夫だ」分开唱，尾奏乐队与弦乐分段收势。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/collection-2010-2018/28",
+      "note": "图中前两轮在句末各标 CC。双人版均有两次短促的齐声重音，按此编排双掌。第三轮只标缓抬。没有确认同版领摆，不把全曲 W 视为指定动作。"
     }
   ]
 }

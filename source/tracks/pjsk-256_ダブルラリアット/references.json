@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-256",
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=4888326",
   "lyrics": "https://music.163.com/api/song/lyric?id=4888326&lv=-1",
   "draft": [
@@ -24,7 +24,7 @@
     {
       "id": "mikuouen",
       "url": "https://mikuouen.live/#song/2023-japan-tour/23",
-      "note": "2023 日本巡演第 53 页的两处 P 段均覆盖到预副歌收句，按本站录音定起拍和收势。"
+      "note": "对照日本巡演的两处 P 和桥段。R 与 R′ 是旋转建议，没有本版引导，不作专属动作。器乐按鼓组疏密分开，倾角句缓抬。"
     }
   ]
 }

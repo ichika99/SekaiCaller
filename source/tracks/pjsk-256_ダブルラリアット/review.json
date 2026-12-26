@@ -83,6 +83,58 @@
         "mos901",
         "mikuouen"
       ]
+    },
+    {
+      "at": 14.551,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "图注 R′ 强调间奏速度，本站取持续的逐拍节奏，保持普通快挥，不加旋转。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 73.686,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "第二处器乐与第一处同型，按本版鼓组逐拍挥出。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 146.727,
+      "kind": "raise",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "回顾过去的问句标快速平敲，乐队仍在推进，缓抬留给下一句。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 160.631,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "倾角句乐队撤下，图页此处改标上升气流，按独唱长音起落。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-213",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=2122283419",
   "lyrics": "https://music.163.com/api/song/lyric?id=2122283419&lv=-1",
   "draft": [
@@ -24,12 +24,17 @@
     {
       "id": "audio",
       "url": "assets/pjsk-213_ヴァンパイア.m4a",
-      "note": "开头和第二轮减配的「あたし」没有同样的接喊。两段完整副歌各四声，尾声三声。两处器乐里跳各十四、六次，均为练习安排。"
+      "note": "首轮主歌的后拍短击对照手册 C 编为十五掌。两段完整副歌的带喊各四声，开场和弱段没有同样的回应。尾声跟本版三声 Hey。两处器乐里跳分别十四、六声。"
     },
     {
       "id": "parts",
       "url": "https://ameblo.jp/kamitukayoriko/entry-12973204270.html",
       "note": "分声整理提示尾声另有三次 Hey，按左右声道差分核对。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2024-mwy/17",
+      "note": "对照两段副歌的应声和黑字。首轮主歌 C 按本版后拍排掌。词中的 CC 与快速换手没有分明的独立短击，继续里打。尾声三声跟本版 na na 的间隔。"
     }
   ]
 }

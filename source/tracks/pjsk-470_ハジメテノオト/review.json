@@ -1,4 +1,151 @@
 {
   "draftSha256": "c5ab67b8ea1bdbdcee17c63704bcd3531000e4fd72387038080a4a1e216c6288",
-  "changes": []
+  "changes": [
+    {
+      "at": 19.771,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "手册全曲是连续的慢动作。本版随长乐句缓抬和放下，保持无声，不按每个正拍前挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "mirai26"
+      ]
+    },
+    {
+      "at": 62.971,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流",
+        "end": 78.491
+      },
+      "basis": "第一轮长音落下后有短暂停顿，留出滚鼓，再跟随过门。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "mirai26"
+      ]
+    },
+    {
+      "at": 112.166,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "手册全曲是连续的慢动作。本版随长乐句缓抬和放下，保持无声，不按每个正拍前挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "mirai26"
+      ]
+    },
+    {
+      "at": 125.381,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "手册全曲是连续的慢动作。本版随长乐句缓抬和放下，保持无声，不按每个正拍前挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "mirai26"
+      ]
+    },
+    {
+      "at": 163.776,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "手册全曲是连续的慢动作。本版随长乐句缓抬和放下，保持无声，不按每个正拍前挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "mirai26"
+      ]
+    },
+    {
+      "at": 192.585,
+      "kind": "raise",
+      "set": {
+        "end": 203.38
+      },
+      "basis": "第二轮相应位置同样有一次收声和滚鼓，先放下。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "mirai26"
+      ]
+    },
+    {
+      "at": 208.176,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "手册全曲是连续的慢动作。本版随长乐句缓抬和放下，保持无声，不按每个正拍前挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "mirai26"
+      ]
+    },
+    {
+      "at": 256.186,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "手册全曲是连续的慢动作。本版随长乐句缓抬和放下，保持无声，不按每个正拍前挥。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "mirai26"
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "dd87b169-3447-5051-81d2-97896ae09128",
+      "cue": {
+        "line": 79.785,
+        "kind": "raise",
+        "label": "上升气流",
+        "at": 79.783,
+        "end": 97.743
+      },
+      "basis": "过鼓后吉他带出下一轮长句，延续相同的缓抬。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "mirai26"
+      ]
+    },
+    {
+      "id": "6cadc71f-2d9a-57a6-aaea-ea22ef0608f8",
+      "cue": {
+        "line": 204.585,
+        "kind": "raise",
+        "label": "上升气流",
+        "at": 204.594,
+        "end": 208.143
+      },
+      "basis": "第二次过门第一击重新抬棒，延续到下一段歌声。",
+      "refs": [
+        "audio",
+        "mikuouen",
+        "mirai26"
+      ]
+    }
+  ]
 }

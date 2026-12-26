@@ -12,6 +12,7 @@ import {
   readyFor,
   dictionaries,
   locale,
+  setLocale,
   pref,
   loadPref,
   time,
@@ -51,10 +52,6 @@ function theme() {
   dark.value = !dark.value
   pref('dark', Number(dark.value))
 }
-function language(e: Event) {
-  pref('locale', (e.target as HTMLSelectElement).value)
-  location.reload()
-}
 const nav = { catalog: 'sing', live: 'live', song: 'book', guide: 'guide' }
 const menu = ref(false)
 const menuButton = ref<HTMLButtonElement>()
@@ -79,13 +76,18 @@ function returnHome() {
   if (route.value === 'home') window.scrollTo(0, 0)
 }
 const route = ref(''),
+  songTitle = ref(''),
   show = shallowRef<Show>(),
   no = ref(0),
   loadError = ref(false)
 const modal = ref<HTMLDialogElement>()
 const kind = ref(''),
   detail = shallowRef(song.value)
-const title = computed(() => (kind.value === 'details' ? detail.value.title : L[kind.value]))
+const title = computed(() => (kind.value === 'details' ? detail.value.title : L.value[kind.value]))
+watchEffect(() => {
+  document.documentElement.lang = locale.value
+  if (route.value) document.title = (songTitle.value || L.value[route.value]) + ' · ' + site.name
+})
 function chooseSection(i: number) {
   modal.value?.close()
   gotoSection(i)
@@ -130,7 +132,7 @@ async function navigate() {
   const selected = songsById.get(id)!
   show.value = shows.find((s) => s.id === bits[1])
   no.value = Number(bits[2]) || 0
-  document.title = (page === 'song' ? selected.title : L[page]) + ' · ' + site.name
+  songTitle.value = page === 'song' ? selected.title : ''
   document.body.dataset.page = route.value = page
   await nextTick()
   if (token !== revision) return
@@ -195,8 +197,13 @@ onBeforeUnmount(() => {
       <div class="tools">
         <label class="language" :title="L.locale">
           <Icon name="globe" /><span>{{ L.shortLanguage }}</span><Icon name="down" :size="13" />
-          <select id="locale" :value="locale" :aria-label="L.locale" @change="language">
-            <option v-for="v in site.locales" :key="v" :value="v">{{ dictionaries[v].language }}</option>
+          <select
+            id="locale"
+            :value="locale"
+            :aria-label="L.locale"
+            @change="setLocale(($event.target as HTMLSelectElement).value)"
+          >
+            <option v-for="v in site.locales" :key="v" :value="v" :lang="v">{{ dictionaries[v].language }}</option>
           </select>
         </label>
         <IconButton

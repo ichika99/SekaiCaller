@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-291",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://www.bilibili.com/video/BV1Zx4y1k72Q/?p=9",
   "lyrics": "https://lrclib.net/api/get/10690795",
   "draft": [
@@ -24,7 +24,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-291_フェレス.m4a",
-      "note": "前奏让过唱片噪声，按 110 BPM 的大拍跟贝斯。两轮副歌后各跟唱四次成对的 Rumor go，手部维持大拍，后面的英语与日语换人留给原唱。第二轮先让出「本当の私の価値は」，尾奏在最后三次合奏重击前收棒。"
+      "note": "110 BPM 大拍。前奏先听唱片声和贝斯，完整乐队进来再接七声。尾奏八声，到终止式之前停。两轮英文起音仍分别核对。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2023-magical-mirai/11",
+      "note": "按图页首尾 H 对齐乐队，避开唱片噪声。两次成组英文黑字各四行，以原有双词跟唱配逐拍快挥。第二轮换唱的手势与首轮不同。"
     }
   ]
 }

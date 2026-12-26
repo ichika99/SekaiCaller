@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-385",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=2702706953",
   "lyrics": "https://music.163.com/api/song/lyric?id=2702706953&lv=-1",
   "draft": [
@@ -19,7 +19,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-385_神っぽいな.m4a",
-      "note": "三轮「風」都跟喊 Fu，三声后隔开「ぽいじゃん」，再喊两声。92 秒处的说唱改按每分钟 103 拍，Do you know 前停手。末轮的五声比套用前两轮晚半拍，已按该轮鼓点和短促起声重定。"
+      "note": "分开核对两轮副歌的侧声道和混音，My God 紧贴「それ」的尾音。中间说唱降为 103 BPM 再回原速，末轮的五次 Fu 按该轮独立起声。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2024-mwy/20",
+      "note": "三轮「風」各三声加两声，照图页快挥。另跟「失敬」、首末过门的题名、四次 My God 和结尾「人生」。中间一轮题名未加黑，保留给原唱。"
     }
   ]
 }

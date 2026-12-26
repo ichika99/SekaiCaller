@@ -13,7 +13,7 @@ import { editorApi } from './editor.mjs'
 import { fillJumpHits, jumpInterval } from '../src/editor/jump-hits.mjs'
 import { searchTracks, normalizeSearch } from '../src/editor/track-search.mjs'
 import { DEFAULT_MEDIA_ORIGIN, recordingInfo } from './recordings.mjs'
-import { sheetIssues, alertLabel, cuePoints, isIntervalKind, ppphLabel, ppphRounds, ppphWord, regularKinds, singCueForLine } from '../src/editor/sheet-rules.mjs'
+import { sheetIssues, alertLabel, cuePoints, isIntervalKind, moveCue, pasteCue, ppphLabel, ppphRounds, ppphWord, regularKinds, singCueForLine } from '../src/editor/sheet-rules.mjs'
 import { cueRanges, cueRuns } from '../src/cueRuns.mjs'
 import { compileTrack } from './sheets.mjs'
 import { renderSpecialNote } from '../src/editor/special-note.mjs'
@@ -27,6 +27,22 @@ test('特别说明渲染 Markdown，只允许 HTTP(S) 链接，禁用原始 HTML
 })
 
 const { calls } = JSON.parse(readFileSync(new URL('../source/locales/zh-CN.json', import.meta.url)))
+
+test('粘贴整段 Call 对齐播放头与新歌词，保留相对落点，不更改原件', () => {
+  const lines = [{ at: 1, text: 'A' }, { at: 5, text: 'B' }]
+  const cue = { kind: 'reply', at: 1.123, end: 2.123, line: 1, label: 'Hi Hi', hits: [1.123, 1.444] }
+  const copy = pasteCue(cue, 5.0004, lines, 6)
+  assert.deepEqual(copy, { ...cue, at: 5, end: 6, line: 5, hits: [5, 5.321] })
+  assert.equal(moveCue(cue, 5).line, 1)
+  copy.hits[0] = 5.01
+  assert.deepEqual(cue.hits, [1.123, 1.444])
+  assert.equal(pasteCue(cue, 5.001, lines, 6), undefined)
+  const tap = { kind: 'tap', at: 7, end: 8, line: 5, label: '前挥' }
+  assert.deepEqual(pasteCue(tap, 0, lines, 9), { ...tap, at: 0, end: 1, line: 1 })
+  const duplicate = pasteCue(cue, cue.at, lines, 6)
+  assert.ok(sheetIssues({ sections: [{ at: 1, name: 'A' }], cues: [cue, duplicate] }, lines, 6, calls)
+    .some(issue => issue.message.includes('重叠')))
+})
 
 async function editorFixture(t, cues, review, fetcher = () => assert.fail('不应读取远端录音')) {
   const folder = mkdtempSync(join(tmpdir(), 'sekaicaller-editor-'))

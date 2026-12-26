@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onBeforeUnmount, ref, watch } from 'vue'
-import { calls, format, fmtShow, L, loadPref, pref, showInfo, teams, time } from '../catalog'
+import { calls, format, fmtShow, L, loadPref, locale, pref, showInfo, teams, time } from '../catalog'
 import { current, failed, gotoSection, playing, position, section, seek, seekRevision, song } from '../player'
 import { isIntervalKind, ppphRounds, regularKinds, usesHands, vocalKinds } from '../editor/sheet-rules.mjs'
 import { cueRanges, cueRuns } from '../cueRuns.mjs'
@@ -17,14 +17,14 @@ defineEmits<{ details: []; sections: [] }>()
 const lyrics = ref<HTMLElement>(),
   nav = ref<HTMLElement>(),
   follow = ref(true)
-const label = (i: number) => L.sections[sheet.sections[i].name] || sheet.sections[i].name
+const label = (i: number) => L.value.sections[sheet.sections[i].name] || sheet.sections[i].name
 const vocal = (c: Cue) => vocalKinds.includes(c.kind)
 const counted = (c: Cue) => c.kind === 'clap' || c.kind === 'ppph'
 function cueName(c: Cue) {
   if (vocal(c)) return c.label
-  if (c.kind === 'special' || c.kind === 'choreo') return L['move.' + c.label] || c.label
+  if (c.kind === 'special' || c.kind === 'choreo') return L.value['move.' + c.label] || c.label
   const times = counted(c) && c.label.match(/ ×\d+$/)
-  return calls[c.kind][0] + (times ? times[0] : '')
+  return calls.value[c.kind][0] + (times ? times[0] : '')
 }
 function highlight({ text, romaji }: Line, sing?: Cue) {
   const part = sing?.label.replace(/[!！]$/, '').replace(/ ×\d+$/, '')
@@ -160,6 +160,7 @@ function key(e: KeyboardEvent) {
 }
 watch(() => sheet, () => center(true), { flush: 'post' })
 watch(noteOpen, () => center(true), { flush: 'post' })
+watch(locale, align, { flush: 'post' })
 watch(current, () => center(), { flush: 'post' })
 watch(section, () => centerNav(), { flush: 'post' })
 watch(

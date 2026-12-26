@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-41",
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "recording": "https://www.bilibili.com/video/BV1Qk4y1H7h5/?p=2",
   "lyrics": "https://lrclib.net/api/get/5178541",
   "draft": [
@@ -29,7 +29,7 @@
     {
       "id": "mikuouen",
       "url": "https://mikuouen.live/#song/2020-expo-europe/1",
-      "note": "核对 2020 欧洲 EXPO 主歌平敲与第 10 页两处 P，每次只覆盖前三句，下一句恢复前挥。"
+      "note": "核对欧洲 EXPO 两段 P、拟声词下方的同拍黑字和 H。本站吉他在滤波过门之后才进，尾声仍唱 Sweetie，未另接器乐喊声。"
     }
   ]
 }

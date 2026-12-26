@@ -1,4 +1,532 @@
 {
   "draftSha256": "f80119a260e9238f09c5d0f3a3a27569cec45afd0fd943e627d6d1531bb8e383",
-  "changes": []
+  "changes": [
+    {
+      "at": 49.986,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 50.35
+      },
+      "basis": "介绍遥控器的第一行标后拍平敲，按第二拍击出。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 73.256,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 73.617,
+        "end": 81.901
+      },
+      "basis": "按键串之后仍按平敲，到短促的领句才转正拍。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 102.97,
+      "kind": "sing",
+      "set": {
+        "at": 102.717,
+        "end": 103.04
+      },
+      "basis": "第一轮拖声实际在「あげて」前已响，按高声起点提早，先收再接 oh。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 125.616,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 125.98
+      },
+      "basis": "介绍遥控器的第一行标后拍平敲，按第二拍击出。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 148.896,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 149.252,
+        "end": 157.544
+      },
+      "basis": "第二轮指令以后继续平敲，末句另转前挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 183.801,
+      "kind": "tap",
+      "set": {
+        "kind": "jump",
+        "label": "里跳",
+        "at": 184.165,
+        "end": 194.565,
+        "hits": [
+          184.165,
+          184.892,
+          185.62,
+          186.347,
+          187.074,
+          187.801,
+          188.529,
+          189.256,
+          189.983,
+          190.71,
+          191.438,
+          192.165,
+          192.892,
+          193.62,
+          194.347
+        ]
+      },
+      "basis": "第二轮后保留独立器乐 H，低音切入后的后拍每两拍一次，末小节切分前收。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 238.346,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流",
+        "end": 246.301
+      },
+      "basis": "末轮重返主唱前两句标上升气流，配器抽薄，延续长句。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 275.436,
+      "kind": "fast",
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      },
+      "basis": "末轮改为按键串，按图页 W4 的两拍间隔前挥。无本版台上领摆依据，省去雨刷。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 276.49,
+      "kind": "sing",
+      "remove": true,
+      "basis": "末副歌后半的应声与按键串重叠，图页此处没有把 oh 列为同唱，保留手势，把叠唱留给原声。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 282.32,
+      "kind": "sing",
+      "remove": true,
+      "basis": "末副歌后半的应声与按键串重叠，图页此处没有把 oh 列为同唱，保留手势，把叠唱留给原声。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "6aefd490-7687-5119-8900-724532034bd2",
+      "cue": {
+        "line": 82.13,
+        "kind": "tap",
+        "label": "前挥",
+        "at": 81.985,
+        "end": 84.861
+      },
+      "basis": "「まだまだ」独立标前挥，留出跟喊的位置。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "eabe83b2-be56-5ef0-b925-8fd29aecb664",
+      "cue": {
+        "line": 157.775,
+        "kind": "tap",
+        "label": "前挥",
+        "at": 157.62,
+        "end": 160.497
+      },
+      "basis": "第二次短领句落回正拍。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "7ee98bb4-cd7a-5a10-97dc-bef1febd1044",
+      "cue": {
+        "line": 246.473,
+        "kind": "tap",
+        "label": "前挥",
+        "at": 246.354,
+        "end": 250.679
+      },
+      "basis": "末副歌前单句回正拍，不将缓抬带入加速段。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "19f4b9c2-637f-56c8-b89f-9fbeaa7b596a",
+      "cue": {
+        "line": 56.181,
+        "kind": "reply",
+        "label": "Foooooooo!!!",
+        "at": 61.089,
+        "end": 61.535
+      },
+      "basis": "第一段说明词末尾有一声独立上扬声，图页下排同拍接，给按键串留空。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "e3e874e5-4bd0-5cfb-ba2c-33ce0385e0e4",
+      "cue": {
+        "line": 86.352,
+        "kind": "sing",
+        "label": "YEAH!",
+        "at": 87.436,
+        "end": 87.859
+      },
+      "basis": "指令词另起一行，只跟句末 YEAH。这样前行的 oh 与末尾的短唱各有自己的下划线。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "51dec8ec-069a-53a3-aa24-db31f2278ab4",
+      "cue": {
+        "line": 92.171,
+        "kind": "sing",
+        "label": "YEAH!",
+        "at": 93.254,
+        "end": 93.677
+      },
+      "basis": "指令词另起一行，只跟句末 YEAH。这样前行的 oh 与末尾的短唱各有自己的下划线。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "7b29f393-e0f2-587b-9561-f4e772dafa58",
+      "cue": {
+        "line": 97.986,
+        "kind": "sing",
+        "label": "YEAH!",
+        "at": 99.073,
+        "end": 99.496
+      },
+      "basis": "指令词另起一行，只跟句末 YEAH。这样前行的 oh 与末尾的短唱各有自己的下划线。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "7b90ac6a-cb8a-5318-bcda-7ada69105364",
+      "cue": {
+        "line": 103.817,
+        "kind": "sing",
+        "label": "YEAH!",
+        "at": 104.887,
+        "end": 105.31
+      },
+      "basis": "指令词另起一行，只跟句末 YEAH。这样前行的 oh 与末尾的短唱各有自己的下划线。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "67bf4918-0b11-5947-abad-b9ef6bf01d74",
+      "cue": {
+        "line": 161.986,
+        "kind": "sing",
+        "label": "YEAH!",
+        "at": 163.065,
+        "end": 163.488
+      },
+      "basis": "指令词另起一行，只跟句末 YEAH。这样前行的 oh 与末尾的短唱各有自己的下划线。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "3140fa1d-c260-5a66-8cd2-bc014f6b9641",
+      "cue": {
+        "line": 167.806,
+        "kind": "sing",
+        "label": "YEAH!",
+        "at": 168.885,
+        "end": 169.308
+      },
+      "basis": "指令词另起一行，只跟句末 YEAH。这样前行的 oh 与末尾的短唱各有自己的下划线。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "159cc47e-ec13-5bb1-ae0f-186a47edfeab",
+      "cue": {
+        "line": 173.628,
+        "kind": "sing",
+        "label": "YEAH!",
+        "at": 174.7,
+        "end": 175.123
+      },
+      "basis": "指令词另起一行，只跟句末 YEAH。这样前行的 oh 与末尾的短唱各有自己的下划线。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "bf084d2d-14d1-51f6-bb54-825ba2ac5830",
+      "cue": {
+        "line": 179.441,
+        "kind": "sing",
+        "label": "YEAH!",
+        "at": 180.516,
+        "end": 180.939
+      },
+      "basis": "指令词另起一行，只跟句末 YEAH。这样前行的 oh 与末尾的短唱各有自己的下划线。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "91937e1a-1b78-50a0-8e62-e429e77fd530",
+      "cue": {
+        "line": 252.168,
+        "kind": "sing",
+        "label": "YEAH!",
+        "at": 253.247,
+        "end": 253.67
+      },
+      "basis": "指令词另起一行，只跟句末 YEAH。这样前行的 oh 与末尾的短唱各有自己的下划线。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "0b0013ea-74c3-5caf-8f02-23d49800ef3e",
+      "cue": {
+        "line": 257.989,
+        "kind": "sing",
+        "label": "YEAH!",
+        "at": 259.066,
+        "end": 259.489
+      },
+      "basis": "指令词另起一行，只跟句末 YEAH。这样前行的 oh 与末尾的短唱各有自己的下划线。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "f606b379-21ae-55f2-af4f-4959f3be98ec",
+      "cue": {
+        "line": 263.81,
+        "kind": "sing",
+        "label": "YEAH!",
+        "at": 264.887,
+        "end": 265.31
+      },
+      "basis": "指令词另起一行，只跟句末 YEAH。这样前行的 oh 与末尾的短唱各有自己的下划线。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "b4d2be69-7f2d-5983-b589-cc53439d5a82",
+      "cue": {
+        "line": 269.633,
+        "kind": "sing",
+        "label": "YEAH!",
+        "at": 270.704,
+        "end": 271.127
+      },
+      "basis": "指令词另起一行，只跟句末 YEAH。这样前行的 oh 与末尾的短唱各有自己的下划线。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "dcb595ab-d1d7-5bd4-8a49-f49f4d67e0f2",
+      "cue": {
+        "line": 103.073,
+        "kind": "sing",
+        "label": "oh",
+        "at": 103.445,
+        "end": 103.765
+      },
+      "basis": "把衬声、oh 和英文指令分开。只跟动词后的这一声，不把前面长声里的字母当作跟唱词。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "576e6144-26a2-5647-b351-7bd0bb99cdfb",
+      "cue": {
+        "line": 178.697,
+        "kind": "sing",
+        "label": "oh",
+        "at": 179.07,
+        "end": 179.39
+      },
+      "basis": "把衬声、oh 和英文指令分开。只跟动词后的这一声，不把前面长声里的字母当作跟唱词。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "ce240686-c5f8-5875-b558-363bca6f7e3c",
+      "cue": {
+        "line": 268.887,
+        "kind": "sing",
+        "label": "oh",
+        "at": 269.251,
+        "end": 269.571
+      },
+      "basis": "把衬声、oh 和英文指令分开。只跟动词后的这一声，不把前面长声里的字母当作跟唱词。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "3cc801c1-73c0-5631-b603-30b7c0f8b0a8",
+      "cue": {
+        "line": 178.142,
+        "kind": "sing",
+        "label": "ahhhhhhhh",
+        "at": 178.372,
+        "end": 178.68
+      },
+      "basis": "本版后两轮衬声均可定位，按实际拼写跟唱、听清起音后收在动词之前。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "311dc8e9-5cb7-5eb7-87eb-21434e978e01",
+      "cue": {
+        "line": 268.245,
+        "kind": "sing",
+        "label": "aohhhhhhhh",
+        "at": 268.557,
+        "end": 268.872
+      },
+      "basis": "本版后两轮衬声均可定位，按实际拼写跟唱、听清起音后收在动词之前。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "c9c623ed-39d1-54cc-8fe4-5d0488c6aaa5",
+      "cue": {
+        "line": 94.078,
+        "kind": "sing",
+        "label": "モーター状態",
+        "at": 95.419,
+        "end": 96.514
+      },
+      "basis": "状态词在图页单独加黑，第二轮换词，随录音尾字收声。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "82bac62d-1d42-5a57-88b8-0749c4c0b86e",
+      "cue": {
+        "line": 169.686,
+        "kind": "sing",
+        "label": "スタンバイ状態",
+        "at": 171.053,
+        "end": 172.148
+      },
+      "basis": "状态词在图页单独加黑，第二轮换词，随录音尾字收声。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "adf9b7f1-9179-5db5-9271-e816782eda6f",
+      "cue": {
+        "line": 259.819,
+        "kind": "sing",
+        "label": "モーター状態",
+        "at": 261.24,
+        "end": 262.335
+      },
+      "basis": "状态词在图页单独加黑，第二轮换词，随录音尾字收声。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "471fa4ef-2ffa-56bc-b3b7-772f5b068ec6",
+      "cue": {
+        "line": 225.676,
+        "kind": "sing",
+        "label": "uhhhh.. WOW!!!",
+        "at": 225.724,
+        "end": 227.15
+      },
+      "basis": "长间奏前的蓄声与短喊在本版连成一组，跟唱后再接器乐里跳。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    }
+  ]
 }

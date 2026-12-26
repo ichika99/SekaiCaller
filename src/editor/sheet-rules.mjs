@@ -7,6 +7,21 @@ export function cuePoints(cue) {
   return cue.hits?.length ? cue.hits : [cue.at]
 }
 export const usesHands = kind => kind !== 'sing' && kind !== 'reply'
+// 整段移动时用毫秒计算相对位置，保留原来的歌词锚点。
+export function moveCue(cue, time) {
+  const ms = Math.round(time * 1000)
+  const delta = ms - Math.round(cue.at * 1000)
+  const shift = t => (Math.round(t * 1000) + delta) / 1000
+  const moved = { ...cue, at: ms / 1000, end: shift(cue.end) }
+  if (cue.hits) moved.hits = cue.hits.map(shift)
+  return moved
+}
+export function pasteCue(cue, time, lines, duration) {
+  const copy = moveCue(cue, time)
+  if (copy.at < 0 || copy.end > duration || !lines.length) return
+  copy.line = (lines.findLast(line => line.at <= copy.at) ?? lines[0]).at
+  return copy
+}
 export function singCueForLine(lines, index, duration) {
   const line = lines[index]
   if (!line?.text.trim() || line.text.trim() === '♪') return

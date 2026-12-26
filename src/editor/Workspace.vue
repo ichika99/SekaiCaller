@@ -3,6 +3,7 @@ import { computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef, watch 
 import type { Cue, Line, Section } from '../types'
 import words from '../../source/locales/editor/zh-CN.json'
 import Glyph from './Glyph.vue'
+import EditHistory from './EditHistory.vue'
 import JumpFill from './JumpFill.vue'
 import SeekWave from './SeekWave.vue'
 import TrackPicker from './TrackPicker.vue'
@@ -11,10 +12,11 @@ import SheetNavigator from './SheetNavigator.vue'
 import PlayClock from './PlayClock.vue'
 import TrackRecords from './TrackRecords.vue'
 import type { References, Review } from './records'
-import { alertLabel, cuePoints, isIntervalKind, ppphLabel, ppphRounds, ppphWord, sheetIssues, singCueForLine, usesHands, vocalKinds } from './sheet-rules.mjs'
+import { alertLabel, cuePoints, isIntervalKind, moveCue, pasteCue, ppphLabel, ppphRounds, ppphWord, sheetIssues, singCueForLine, usesHands, vocalKinds } from './sheet-rules.mjs'
 import { clamp, clock, roundTime, useAudio, type Loop } from './useAudio'
+import { useEditHistory, type Row } from './useEditHistory'
+import { useTheme } from './theme'
 
-type Row = { id: string; cue: Cue }
 type SheetData = {
   id: string; duration: number; revision: string; lines: Line[]; sections: Section[]; rows: Row[]
   references: References; review: Review
@@ -24,10 +26,15 @@ type Target = 'whole' | 'at' | 'end' | number
 type Issue = { id?: string; message: string }
 const voices = new Set(vocalKinds)
 const base = '/__editor/tracks'
+const { light, toggleTheme } = useTheme()
+const themeLabel = computed(() => light.value ? words.darkTheme : words.lightTheme)
+const modifier = /Mac/.test(navigator.platform) ? '⌘' : 'Ctrl+'
 const catalog = shallowRef<Catalog>()
 const sheet = shallowRef<SheetData>()
 const rows = shallowRef<Row[]>([]), savedRows = shallowRef<Row[]>([])
-const past = shallowRef<Row[][]>([]), future = shallowRef<Row[][]>([])
+const copiedCue = shallowRef<Cue>()
+const feedback = ref('')
+let feedbackTimer: number
 const selectedId = ref(''), target = ref<Target>('whole')
 const duration = computed(() => sheet.value?.duration ?? 0)
 const currentTrack = computed(() => catalog.value?.tracks.find(t => t.id === sheet.value?.id))
@@ -98,8 +105,8 @@ const nearbyIndex = computed(() => {
   return i < 0 ? ordered.value.length : i
 })
 const nearby = computed(() => {
-  const i = Math.max(0, Math.min(nearbyIndex.value, ordered.value.length - 4))
-  return ordered.value.slice(i, i + 4)
+  const i = Math.max(0, Math.min(nearbyIndex.value - 1, ordered.value.length - 7))
+  return ordered.value.slice(i, i + 7)
 })
 const loopValid = computed(() => loop.value.a !== null && loop.value.b !== null && roundTime(loop.value.b - loop.value.a) >= 0.1)
 const onScreen = (t: number) => t >= start.value && t <= finish.value
@@ -114,6 +121,8 @@ const pointLabel = (c: Cue, i: number) => c.kind === 'ppph'
   : String(i + 1)
 const val = (e: Event) => (e.target as HTMLInputElement).value
 const kindName = (kind: string) => catalog.value?.calls[kind]?.[0] ?? kind
+const history = useEditHistory(rows, specialNote, kindName)
+const { states, cursor, saved } = history
 const sec = (n: number) => n.toFixed(3)
 
 async function request<T>(url: string, init?: RequestInit): Promise<T> {
@@ -131,7 +140,9 @@ async function openTrack(id: string) {
     sheet.value = data
     specialNote.value = data.review.specialNote ?? ''
     savedRows.value = rows.value = data.rows
-    past.value = future.value = []
+    history.reset()
+    copiedCue.value = undefined
+    feedback.value = ''
     selectedId.value = ''
     target.value = 'whole'
     note.value = notice.value = saveError.value = ''
@@ -195,9 +206,12 @@ function changeZoom(value: number) {
   zoom.value = value
   loadLane(center - span.value * 0.45)
 }
-function browse(direction: number) {
+function panTo(a: number) {
   follow.value = false
-  loadLane(start.value + direction * span.value * 0.8)
+  loadLane(a)
+}
+function browse(direction: number) {
+  panTo(start.value + direction * span.value * 0.8)
 }
 function seekLane(e: PointerEvent) {
   if (e.button !== 0 || !chart.value) return
@@ -245,51 +259,36 @@ function adjacent(direction: number) {
   locate(ordered.value[index]?.id)
 }
 function changed() { notice.value = saveError.value = ''; remoteIssues.value = [] }
-function record(before: Row[]) {
-  if (signature(before) === signature(rows.value)) return
-  past.value = [...past.value.slice(-79), before]
-  future.value = []
-  changed()
+function record(id?: string, action?: string) {
+  if (history.record(id, action)) changed()
 }
 function replace(id: string, cue: Cue) {
   rows.value = rows.value.map(row => row.id === id ? { id, cue } : row)
 }
-function patch(part: Partial<Cue>) {
+function patch(part: Partial<Cue>, action?: string) {
   const row = selected.value
   if (!row || saving.value) return
-  const before = rows.value
   replace(row.id, { ...row.cue, ...part })
-  record(before)
+  record(row.id, action)
 }
-function reconcile() {
-  if (!selected.value) selectedId.value = ''
+function restore(index: number) {
+  if (!states.value[index] || index === cursor.value || saving.value || loading.value || drag) return
+  const id = history.restore(index)
+  if (id && id !== selectedId.value) choose(id)
+  if (!selected.value) choose('')
   if (typeof target.value === 'number' && target.value >= (selected.value?.cue.hits?.length ?? 0)) target.value = 'whole'
+  feedback.value = ''
   changed()
-}
-function undo() {
-  if (!past.value.length || saving.value || drag) return
-  future.value = [...future.value, rows.value]
-  rows.value = past.value.at(-1)!
-  past.value = past.value.slice(0, -1)
-  reconcile()
-}
-function redo() {
-  if (!future.value.length || saving.value || drag) return
-  past.value = [...past.value, rows.value]
-  rows.value = future.value.at(-1)!
-  future.value = future.value.slice(0, -1)
-  reconcile()
 }
 function countLabel(c: Cue, hits: number[]) {
   if (c.kind === 'ppph') return ppphLabel(hits.length)
   return voices.has(c.kind) ? c.label : c.label.replace(/ ×\d+$/, '') + (hits.length > 1 ? ' ×' + hits.length : '')
 }
 function relative(c: Cue, part: Target, time: number): Cue {
-  const hits = c.hits ? [...c.hits] : undefined
   if (part === 'whole') {
-    const d = roundTime(clamp(time - c.at, -c.at, duration.value - c.end))
-    return { ...c, at: roundTime(c.at + d), end: roundTime(c.end + d), hits: hits?.map(t => roundTime(t + d)) }
+    return moveCue(c, clamp(time, 0, duration.value - c.end + c.at))
   }
+  const hits = c.hits ? [...c.hits] : undefined
   if (part === 'end') return { ...c, end: roundTime(clamp(time, ((hits?.at(-1) ?? c.at) + 0.001), duration.value)) }
   if (part === 'at' || part === 0 && hits?.[0] === c.at) {
     const tied = hits?.[0] === c.at
@@ -308,9 +307,8 @@ const targetTime = (cue: Cue, part: Target) => part === 'end' ? cue.end : typeof
 function moveTo(part: Target, time: number) {
   const row = selected.value
   if (!row || saving.value || !Number.isFinite(time)) return
-  const before = rows.value
   replace(row.id, relative(row.cue, part, time))
-  record(before)
+  record(row.id)
 }
 function align(part: Target) {
   const row = selected.value
@@ -360,13 +358,30 @@ function setKind(kind: string) {
   const label = kind === 'alert' ? alertLabel : hand ? countLabel({ ...c, kind, label: kindName(kind) }, hits!) : voices.has(c.kind) ? c.label : ''
   patch({ kind, hits, label })
 }
-function insertCue(cue: Cue) {
+function insertCue(cue: Cue, action?: string) {
   const id = 'added:' + crypto.randomUUID()
-  const before = rows.value
-  rows.value = [...before, { id, cue }]
+  rows.value = [...rows.value, { id, cue }]
   choose(id)
   reveal(cue.at)
-  record(before)
+  record(id, action)
+}
+function flash(message: string) {
+  feedback.value = message
+  clearTimeout(feedbackTimer)
+  feedbackTimer = window.setTimeout(() => { feedback.value = '' }, 2300)
+}
+function copySelection() {
+  if (!selected.value || drag) return
+  // 行与落点按不可变数据编辑，后续改动不会影响这份副本。
+  copiedCue.value = selected.value.cue
+  flash(words.copied + ' · ' + cueLabel(copiedCue.value))
+}
+function pasteSelection() {
+  if (!sheet.value || !copiedCue.value || saving.value || drag) return
+  const cue = pasteCue(copiedCue.value, position.value, sheet.value.lines, duration.value)
+  if (!cue) return flash(words.pasteOverflow)
+  insertCue(cue, words.paste)
+  flash(words.pasted + ' · ' + cueLabel(cue))
 }
 function addCue(kind: 'tap' | 'reply' | 'sing') {
   if (!sheet.value || saving.value) return
@@ -384,10 +399,10 @@ function addCue(kind: 'tap' | 'reply' | 'sing') {
 }
 function removeCue() {
   if (!selected.value || saving.value) return
-  const before = rows.value
-  rows.value = before.filter(r => r.id !== selectedId.value)
-  selectedId.value = ''
-  record(before)
+  const id = selectedId.value
+  rows.value = rows.value.filter(r => r.id !== id)
+  choose('')
+  record(id)
 }
 const canAddHit = computed(() => {
   const c = selected.value?.cue
@@ -406,7 +421,7 @@ function applyJumpHits(hits: number[]) {
   const c = selected.value?.cue
   if (c?.kind !== 'jump' || saving.value || drag) return
   target.value = 'whole'
-  patch({ hits, label: countLabel(c, hits) })
+  patch({ hits, label: countLabel(c, hits) }, words.fillHits)
 }
 function removeHit() {
   const c = selected.value?.cue, i = target.value
@@ -437,10 +452,10 @@ function dragMove(e: PointerEvent) {
 }
 function dragStop(e: PointerEvent, cancel = false) {
   if (!drag || e.pointerId !== drag.pointer) return
-  const { before, moved } = drag
+  const { before, moved, row } = drag
   drag = undefined
   if (cancel) rows.value = before
-  else if (moved) record(before)
+  else if (moved) record(row.id)
 }
 async function save() {
   if (!sheet.value || !dirty.value || saving.value || issues.value.length || drag) return
@@ -457,6 +472,7 @@ async function save() {
     sheet.value = { ...snapshot, revision, review }
     specialNote.value = review.specialNote ?? ''
     savedRows.value = edited
+    saved.value = cursor.value
     note.value = ''
     notice.value = words.saved
   } catch (e) {
@@ -471,7 +487,7 @@ function hotkey(e: KeyboardEvent) {
   const key = e.key.toLowerCase()
   if ((e.ctrlKey || e.metaKey) && (key === 's' || key === 'k')) {
     e.preventDefault()
-    if (element?.matches('input, select')) element.blur()
+    if (element?.matches('input, select, textarea')) element.blur()
     if (key === 'k') void picker.value?.show()
     else void save()
     return
@@ -479,11 +495,15 @@ function hotkey(e: KeyboardEvent) {
   if (!sheet.value || element?.closest('input, select, [contenteditable], textarea, summary, a')) return
   let action: (() => void) | undefined
   if (e.ctrlKey || e.metaKey) {
-    if (e.key.toLowerCase() === 'z') action = e.shiftKey ? redo : undo
-    if (e.key.toLowerCase() === 'y') action = redo
+    if (key === 'z') action = () => restore(cursor.value + (e.shiftKey ? 1 : -1))
+    if (key === 'y') action = () => restore(cursor.value + 1)
+    if (!e.altKey && !e.shiftKey && !e.repeat) {
+      if (key === 'c' && selected.value && !window.getSelection()?.toString()) action = copySelection
+      if (key === 'v' && copiedCue.value && !saving.value) action = pasteSelection
+    }
   } else if (!e.altKey) {
     if (e.code === 'Space' && !element?.closest('button')) action = toggle
-    if (e.key === 'Escape') action = () => choose('')
+    if (e.key === 'Escape' && !document.querySelector('#edit-history:popover-open')) action = () => choose('')
     if (e.key === ',' || e.key === '.') action = () => adjacent(e.key === ',' ? -1 : 1)
     if (selected.value && (key === 'i' || key === 'o')) action = () => align(key === 'i' ? 'at' : 'end')
     if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') action = () => nudge(e.key === 'ArrowLeft' ? -1 : 1, e.shiftKey ? step.value * 10 : step.value)
@@ -519,6 +539,7 @@ onMounted(() => {
   window.addEventListener('beforeunload', unload)
 })
 onBeforeUnmount(() => {
+  clearTimeout(feedbackTimer)
   window.removeEventListener('resize', revealHit)
   window.removeEventListener('keydown', hotkey)
   window.removeEventListener('beforeunload', unload)
@@ -532,10 +553,8 @@ onBeforeUnmount(() => {
       :disabled="loading || saving" @select="switchTrack" />
     <div class="top-actions">
       <span v-if="sheet" class="status" :class="{ unsaved: dirty }" role="status">{{ saving ? words.saving : dirty ? words.dirty : notice === words.saved ? words.saved : words.clean }}</span>
-      <div class="history">
-        <button class="icon-button" :disabled="!past.length || saving || loading" :title="words.undo + ' (Ctrl+Z)'" :aria-label="words.undo" @click="undo"><Glyph name="undo" /></button>
-        <button class="icon-button" :disabled="!future.length || saving || loading" :title="words.redo + ' (Ctrl+Y)'" :aria-label="words.redo" @click="redo"><Glyph name="redo" /></button>
-      </div>
+      <button class="icon-button theme-button" :title="themeLabel" :aria-label="themeLabel" @click="toggleTheme"><Glyph :name="light ? 'moon' : 'sun'" /></button>
+      <EditHistory :steps="states" :cursor="cursor" :saved="saved" :disabled="saving || loading || !sheet" @restore="restore" />
       <button class="primary" :disabled="!dirty || saving || loading || !!issues.length" :title="words.save + ' (Ctrl+S)'" @click="save"><Glyph name="save" />{{ words.save }}</button>
     </div>
   </header>
@@ -582,8 +601,9 @@ onBeforeUnmount(() => {
             <button v-for="(s, i) in sheet.sections" :key="s.at" :style="blockStyle(s.at, sheet.sections[i + 1]?.at ?? duration, 0, duration)"
               :title="clock(s.at) + ' · ' + s.name" :aria-current="currentSection === s" @click="jump(s.at)">{{ s.name }}</button>
           </div>
-          <SeekWave class="overview-plot" :peaks="peaks" :duration="duration" :start="0" :span="duration" color="#7789b8"
-            @seek="jump" @scrub="scrubbing = $event">
+          <SeekWave class="overview-plot" :peaks="peaks" :duration="duration" :start="0" :span="duration"
+            :color="light ? '#5872aa' : '#7789b8'" :viewport-start="start" :viewport-span="span"
+            :title="words.windowHint" @pan="panTo" @scrub="scrubbing = $event">
             <span v-if="waveError || (!peaks && !audioError)" class="wave-hint">{{ waveError ? words.waveError : words.waveLoading }}</span>
             <span class="played" :style="blockStyle(0, position, 0, duration)"></span>
             <span v-if="loopValid" class="overview-loop" :style="blockStyle(loop.a!, loop.b!, 0, duration)"></span>
@@ -591,7 +611,9 @@ onBeforeUnmount(() => {
             <span v-for="s in sheet.sections" :key="s.at" class="section-mark" :title="s.name" :style="{ left: pct(s.at, 0, duration) }"></span>
             <span class="overview-headline" :style="{ left: pct(position, 0, duration) }"></span>
           </SeekWave>
-          <input class="sr-only overview-slider" type="range" min="0" :max="duration" step="0.001" :value="position" :aria-label="words.overview" @input="jump(Number(val($event)))" />
+          <input class="sr-only overview-slider" type="range" min="0" :max="duration - span" step="0.001"
+            :value="start" :aria-label="words.panWindow" :aria-valuetext="clock(start) + ' – ' + clock(finish)"
+            @input="panTo(Number(val($event)))" @keydown.left.prevent="panTo(start - 1)" @keydown.right.prevent="panTo(start + 1)" />
         </div>
 
         <div class="timeline-tools">
@@ -621,7 +643,7 @@ onBeforeUnmount(() => {
           <div ref="chart" class="chart" @pointermove="dragMove" @pointerup="dragStop($event)" @pointercancel="dragStop($event, true)" @lostpointercapture="dragStop($event, true)">
             <div v-if="loopValid && loop.b! > start && loop.a! < finish" class="loop-fill" :class="{ enabled: loop.enabled }" :style="blockStyle(loop.a!, loop.b!)"></div>
             <div v-for="t in ticks" :key="t" class="tick" :class="{ right: t > finish - span * 0.045 }" :style="{ left: pct(t) }"><span>{{ clock(t, zoom <= 4 ? 1 : 0) }}</span></div>
-            <SeekWave class="ruler" :peaks="peaks" :duration="duration" :start="start" :span="span" color="#899dcb"
+            <SeekWave class="ruler" :peaks="peaks" :duration="duration" :start="start" :span="span" :color="light ? '#49649a' : '#899dcb'" :title="words.seekHint"
               @seek="jump($event, true)" @scrub="scrubbing = $event" />
             <div class="lyric-lane" @pointerdown.self="seekLane">
               <button v-for="line in windowLines" :key="line.at" :style="blockStyle(line.at, line.end)"
@@ -660,6 +682,14 @@ onBeforeUnmount(() => {
             <button class="loop-point" @click="setLoopPoint('b')"><strong>{{ words.setB }}</strong><span v-if="loop.b !== null">{{ clock(loop.b) }}</span></button>
             <button class="icon-button" :disabled="loop.a === null && loop.b === null" :aria-label="words.clearLoop" :title="words.clearLoop" @click="loop = { a: null, b: null, enabled: false }"><Glyph name="close" :size="16" /></button>
           </div>
+          <div class="clipboard-controls">
+            <button :disabled="!selected || saving" :title="words.copyHint + ' (' + modifier + 'C)'" @click="copySelection">
+              <Glyph name="copy" :size="15" />{{ words.copy }}
+            </button>
+            <button :disabled="!copiedCue || saving" :title="words.pasteHint + ' (' + modifier + 'V)' + (copiedCue ? ' · ' + cueDescription(copiedCue) : '')" @click="pasteSelection">
+              <Glyph name="paste" :size="15" />{{ words.paste }}
+            </button>
+          </div>
           <div class="add-controls">
             <button class="hand" :disabled="saving" @click="addCue('tap')"><Glyph name="plus" :size="15" />{{ words.addHand }}</button>
             <button class="voice" :disabled="saving" @click="addCue('reply')"><Glyph name="plus" :size="15" />{{ words.addVoice }}</button>
@@ -671,6 +701,7 @@ onBeforeUnmount(() => {
         </div>
       </section>
 
+      <p v-if="feedback" class="feedback" role="status">{{ feedback }}</p>
       <p v-if="audioError" class="notice warning" role="status">
         {{ audioError }} <button @click="load(base + '/' + sheet.id + '/audio')">{{ words.retry }}</button>
       </p>
@@ -681,6 +712,8 @@ onBeforeUnmount(() => {
       </section>
 
       <div class="lower">
+        <SheetNavigator :key="sheet.id" :lines="sheet.lines" :sections="sheet.sections" :rows="ordered" :calls="catalog.calls" :position="position"
+          :current-line="currentLine" :selected-id="selectedId" :anchor="selected?.cue.line" @jump="jump" @select="locate" />
         <section v-if="!selected" class="panel inspector nearby">
           <header class="panel-header"><h2>{{ words.nearby }}</h2><small>{{ words.dragHelp }}</small></header>
           <button v-for="{ id, cue } in nearby" :key="id" :class="{ live: cue.at <= position && cue.end > position }" @click="locate(id)">
@@ -763,15 +796,13 @@ onBeforeUnmount(() => {
             </div>
           </section>
         </template>
-        <SheetNavigator :key="sheet.id" :lines="sheet.lines" :rows="ordered" :calls="catalog.calls" :position="position"
-          :current-line="currentLine" :selected-id="selectedId" :anchor="selected?.cue.line" @jump="jump" @select="locate" />
       </div>
       <footer class="footer">
         <small>{{ words.shortcuts }}</small>
         <input v-model="note" :disabled="saving" :aria-label="words.notes" :placeholder="words.notes" :title="words.notesHint" maxlength="240" />
       </footer>
       <TrackRecords v-model="specialNote" :references="sheet.references" :review="sheet.review" :saving="saving"
-        @update:model-value="changed" @jump="jump" />
+        @update:model-value="changed" @commit-note="record()" @jump="jump" />
     </template>
   </main>
   <dialog ref="confirmSwitch" class="dialog" role="alertdialog" aria-labelledby="discard-title"

@@ -1,4 +1,172 @@
 {
   "draftSha256": "b593f04ce3e8aef5da8c566f2a03e1926eacd78b367023631d4e001ea0b453cf",
-  "changes": []
+  "changes": [
+    {
+      "at": 7.078,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 7.391
+      },
+      "basis": "按手册平敲，核对本版后拍的短击进入。保留歌声停顿，不随音节加密。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 36.131,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 36.447
+      },
+      "basis": "按手册平敲，核对本版后拍的短击进入。保留歌声停顿，不随音节加密。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 45.92,
+      "kind": "raise",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 46.233
+      },
+      "basis": "按手册平敲，核对本版后拍的短击进入。保留歌声停顿，不随音节加密。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 51.92,
+      "kind": "fast",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 52.236
+      },
+      "basis": "按手册平敲，核对本版后拍的短击进入。保留歌声停顿，不随音节加密。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 56.341,
+      "kind": "fast",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 56.658
+      },
+      "basis": "按手册平敲，核对本版后拍的短击进入。保留歌声停顿，不随音节加密。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 86.657,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 86.974
+      },
+      "basis": "按手册平敲，核对本版后拍的短击进入。保留歌声停顿，不随音节加密。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 91.709,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 92.026
+      },
+      "basis": "按手册平敲，核对本版后拍的短击进入。保留歌声停顿，不随音节加密。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 111.92,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 112.233
+      },
+      "basis": "按手册平敲，核对本版后拍的短击进入。保留歌声停顿，不随音节加密。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 121.394,
+      "kind": "fast",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 121.706
+      },
+      "basis": "按手册平敲，核对本版后拍的短击进入。保留歌声停顿，不随音节加密。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 135.92,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 136.236
+      },
+      "basis": "按手册平敲，核对本版后拍的短击进入。保留歌声停顿，不随音节加密。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 151.078,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "末轮之前的桥段两行均标上升气流，到副歌回归再恢复里打。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 162.446,
+      "kind": "fast",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 162.762
+      },
+      "basis": "按手册平敲，核对本版后拍的短击进入。保留歌声停顿，不随音节加密。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    }
+  ]
 }

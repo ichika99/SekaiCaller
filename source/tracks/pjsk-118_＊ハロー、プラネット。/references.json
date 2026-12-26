@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-118",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://www.bilibili.com/video/BV1c5411n7Lr/",
   "lyrics": "https://lrclib.net/api/get/7426943",
   "draft": [
@@ -20,6 +20,11 @@
       "id": "audio",
       "url": "assets/pjsk-118_＊ハロー、プラネット。.m4a",
       "note": "第一声电子音在四秒后。三轮各接四次「オハヨーハヨー」，只提示短促的第二声，第一组在 94.484 秒。压低音量的最后两问留给ミク。间奏转入低声独唱前收势，尾奏电子长音渐停后不再加动作。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/collection-2010-2018/33",
+      "note": "按合集的长句缓抬和两段 H 复核。本版三轮问候各接四次第二声，间奏前段与尾奏首段带喊，稀疏电子尾音只随旋律抬棒。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-242",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://www.bilibili.com/video/BV1Jt421p76Y/",
   "lyrics": "https://lrclib.net/api/get/6188300",
   "draft": [
@@ -14,7 +14,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-242_トリノコシティ.m4a",
-      "note": "第二段倒数到「1人」后接无词合唱，最后一段回到键盘。"
+      "note": "核对两轮低音和合唱，尾声等无词合唱退出，178.36 秒键盘重现后里打，在结尾断奏后停下。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/collection-2010-2018/55",
+      "note": "按图页核对开头与两段器乐的平敲、两轮问句缓抬及结尾无词声部。开头钢琴保留正拍，低音进来后以后拍为主。"
     }
   ]
 }

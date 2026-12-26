@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-510",
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "recording": "https://www.bilibili.com/video/BV1K7W4zFEN3/",
   "lyrics": "https://music.163.com/api/song/lyric?id=31653490&lv=-1",
   "draft": [
@@ -29,7 +29,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-510_失敗作少女.m4a",
-      "note": "第二轮副歌之后有现场领喊，高音独唱之前先停手，最后的雨声和欢呼不算拍子。"
+      "note": "雨声过后按 120 BPM 进十五声，首轮间奏七声，第二轮先六声，给领喊留空。领喊后从 118.886 秒接十六声，尾奏两组各十五声。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/collection-2010-2018/39",
+      "note": "手册的 H 覆盖前奏、两次间奏和尾奏。感谢祭版另外有「せーの」现场领喊，单独按该轮速度接声，不追开头和结尾的环境声。"
     }
   ]
 }

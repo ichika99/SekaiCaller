@@ -56,6 +56,181 @@
           74.932
         ]
       }
+    },
+    {
+      "at": 29.05,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 29.344,
+        "end": 38.035
+      },
+      "basis": "第一主歌改平敲，第一拍回收，后一拍击出。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 38.756,
+      "kind": "hit",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流",
+        "at": 38.16,
+        "end": 46.588
+      },
+      "basis": "「愛されたい」起整组缓抬，副歌入口换快挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 76.109,
+      "kind": "raise",
+      "set": {
+        "end": 85.037
+      },
+      "basis": "第二主歌先保持缓抬至人声问答前。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 82.286,
+      "kind": "hit",
+      "set": {
+        "line": 85.3,
+        "kind": "tap",
+        "label": "前挥",
+        "at": 85.521,
+        "end": 94.771
+      },
+      "basis": "第二轮两句「正直者」用正拍前挥，乐队进来再起手。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 94.933,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "高音长句跟着斜箭头抬落，第二轮副歌前收势。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 150.227,
+      "kind": "fast",
+      "set": {
+        "end": 159.497
+      },
+      "basis": "末段前两句仍按快挥，问句起转正拍隔拍挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 170.227,
+      "kind": "tap",
+      "set": {
+        "kind": "jump",
+        "label": "里跳",
+        "at": 170.521,
+        "end": 178.352,
+        "hits": [
+          170.521,
+          171.109,
+          171.697,
+          172.286,
+          172.874,
+          173.462,
+          174.05,
+          174.639,
+          175.227,
+          175.815,
+          176.403,
+          176.992,
+          177.58,
+          178.168
+        ]
+      },
+      "basis": "歌声消退后乐队从第一个后拍接十四声，留出最后起唱前的过鼓。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 179.639,
+      "kind": "fast",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 179.933
+      },
+      "basis": "收尾按图中平敲，末尾没有附加谢词，随乐队切断。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "fb98da6f-bcf3-525b-932f-bfba3195ab40",
+      "cue": {
+        "line": 159.743,
+        "kind": "tap",
+        "label": "前挥",
+        "at": 159.642,
+        "end": 169.671
+      },
+      "basis": "末两行按单箭头换为前挥，唱到拖音结束，乐队再接 H。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "db7d2932-23af-5835-bab4-fa5799a384ac",
+      "cue": {
+        "line": 54.366,
+        "kind": "sing",
+        "label": "I don't know",
+        "at": 54.618,
+        "end": 56.037
+      },
+      "basis": "两轮都让出领词，按本版英文答句起声，收在下一句之前。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "id": "b973d1dc-7e64-55ce-ba0f-d6cdffafc311",
+      "cue": {
+        "line": 110.78,
+        "kind": "sing",
+        "label": "I don't know",
+        "at": 111.093,
+        "end": 112.544
+      },
+      "basis": "两轮都让出领词，按本版英文答句起声，收在下一句之前。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
     }
   ]
 }

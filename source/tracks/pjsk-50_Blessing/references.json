@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-50",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=1966112474",
   "lyrics": "https://music.163.com/api/song/lyric?id=1966112474&lv=-1",
   "draft": [
@@ -14,7 +14,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-50_Blessing.m4a",
-      "note": "前两轮各两次 Hip hip HOORAY，尾声连五次，最后一声拉长收棒。"
+      "note": "110 BPM。开头铜管段后拍上击八次，第一轮过门对照手册 C 随录音中的短击排八掌。前两轮各两次齐唱，尾声连五次，末声拉长收棒。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2025-mwy/25",
+      "note": "对照手册前奏 H、间奏 C 及三轮副歌。按本版两次短器乐分别排八声、八掌，桥段的清唱示范留白，合唱按实际轮次跟进。"
     }
   ]
 }

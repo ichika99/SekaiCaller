@@ -7,7 +7,7 @@ import { renderSpecialNote } from './special-note.mjs'
 import './special-note.css'
 
 const { references, review, saving } = defineProps<{ references: References; review: Review; saving: boolean }>()
-defineEmits<{ jump: [time: number] }>()
+defineEmits<{ jump: [time: number]; commitNote: [] }>()
 const specialNote = defineModel<string>({ required: true })
 const preview = computed(() => renderSpecialNote(specialNote.value))
 const external = (url: string) => /^https?:\/\//i.test(url)
@@ -28,7 +28,7 @@ const entries = computed(() => [
     <p class="muted">{{ words.publicHint }}</p>
     <div class="record-columns">
       <label>Markdown
-        <textarea v-model="specialNote" :aria-label="words.specialNote + ' Markdown'" :placeholder="words.noteExample" :disabled="saving" rows="6"></textarea>
+        <textarea v-model="specialNote" :aria-label="words.specialNote + ' Markdown'" :placeholder="words.noteExample" :disabled="saving" rows="6" @change="$emit('commitNote')"></textarea>
       </label>
       <div>{{ words.preview }}
         <div v-if="preview" class="note-content" v-html="preview"></div>

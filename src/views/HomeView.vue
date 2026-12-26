@@ -135,7 +135,7 @@ onDeactivated(() => {
     </section>
     <section v-if="picks.length" class="picks wrap" :aria-label="L.featured">
       <div class="pickTop">
-        <h2 class="lab"><i class="motif"></i>{{ L.featured }}<small v-if="locale === 'zh-CN'">{{ L.featuredTag }}</small></h2>
+        <h2 class="lab"><i class="motif"></i>{{ L.featured }}<small v-if="locale !== 'en'">{{ L.featuredTag }}</small></h2>
         <button v-if="pool.length > pageSize" class="more" @click="shuffle"><Icon name="shuffle" :size="17" />{{ L.shuffle }}</button>
       </div>
       <div class="songTiles" aria-live="polite">
@@ -151,7 +151,7 @@ onDeactivated(() => {
     </section>
     <section v-if="concerts.length" class="picks wrap" :aria-label="L.live">
       <div class="pickTop">
-        <h2 class="lab"><i class="motif"></i>{{ L.live }}<small v-if="locale === 'zh-CN'">{{ L.liveTag }}</small></h2>
+        <h2 class="lab"><i class="motif"></i>{{ L.live }}<small v-if="locale !== 'en'">{{ L.liveTag }}</small></h2>
         <a class="more" href="#live">{{ L.shows }}<Icon name="arrow" :size="18" /></a>
       </div>
       <div class="songTiles">

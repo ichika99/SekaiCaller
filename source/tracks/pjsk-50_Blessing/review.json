@@ -11,6 +11,195 @@
       "refs": [
         "audio"
       ]
+    },
+    {
+      "at": 8.996,
+      "kind": "tap",
+      "set": {
+        "kind": "jump",
+        "label": "里跳",
+        "at": 9.525,
+        "end": 17.437,
+        "hits": [
+          9.525,
+          10.616,
+          11.707,
+          12.798,
+          13.889,
+          14.98,
+          16.07,
+          17.161
+        ]
+      },
+      "basis": "题名段后的铜管短句有四小节，按 110 BPM 后拍逐次上击。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 17.726,
+      "kind": "hit",
+      "set": {
+        "at": 18.255
+      },
+      "basis": "首轮主歌延用前奏最后一次上击的后拍相位，改为无声里打。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 35.156,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 35.706,
+        "end": 56.948
+      },
+      "basis": "图中四行平敲含英文领句，继续每两拍一次的里打，至副歌前收住。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 52.627,
+      "kind": "raise",
+      "remove": true,
+      "basis": "最后一句延续前面的平敲，不在这里单独换势。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 74.436,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥",
+        "end": 82.774
+      },
+      "basis": "第一轮副歌后半快挥，收棒后给间奏拍手留准备时间。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 83.156,
+      "kind": "tap",
+      "set": {
+        "kind": "clap",
+        "label": "拍手 ×8",
+        "at": 83.706,
+        "end": 91.643,
+        "hits": [
+          83.706,
+          84.797,
+          85.888,
+          86.979,
+          88.07,
+          89.161,
+          90.251,
+          91.342
+        ]
+      },
+      "basis": "第一轮过门的 C 只在这里出现。初拍等过铜管起音，取随后短击，每两拍一掌，八掌后恢复持棒。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 91.911,
+      "kind": "hit",
+      "set": {
+        "at": 92.435
+      },
+      "basis": "拍手后回到主歌的第二拍，保留换手。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 109.341,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 109.891,
+        "end": 131.13
+      },
+      "basis": "图中四行平敲含英文领句，继续每两拍一次的里打，至副歌前收住。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 126.808,
+      "kind": "raise",
+      "remove": true,
+      "basis": "最后一句延续前面的平敲，不在这里单独换势。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 148.636,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "Hip hip 句仍标快速平敲，跟唱时继续小幅快挥，到各轮收句为止。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 177.546,
+      "kind": "hit",
+      "set": {
+        "at": 178.06
+      },
+      "basis": "四种示范结束后恢复后拍平敲，避开前一句的收尾。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 212.976,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "弱副歌保留缓抬，等英文短句的脉冲重新清楚后接图页的逐拍挥。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 246.796,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "Hip hip 句仍标快速平敲，跟唱时继续小幅快挥，到各轮收句为止。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
     }
   ]
 }

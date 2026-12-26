@@ -1,4 +1,83 @@
 {
   "draftSha256": "458b1800334b64e775fefd2681067a6e2b688989c0fa7db62ebdc0ad23ba1c7a",
-  "changes": []
+  "changes": [
+    {
+      "at": 7.681,
+      "kind": "hit",
+      "set": {
+        "at": 8.127
+      },
+      "basis": "钢琴引子后按本版 135 BPM 从第二拍里打，不抢低音的第一击。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 21.906,
+      "kind": "hit",
+      "set": {
+        "at": 22.347
+      },
+      "basis": "主歌延续前奏后半同一组弱拍，按低音落下后的拍位挥出。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 78.796,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 79.237
+      },
+      "basis": "第一轮副歌后间奏合成器保持后拍，图页仍为平敲。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 93.021,
+      "kind": "hit",
+      "set": {
+        "at": 93.459
+      },
+      "basis": "第二轮主歌继续沿用器乐的后拍相位。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 166.802,
+      "kind": "raise",
+      "set": {
+        "end": 178.054
+      },
+      "basis": "尾部无词声仍在持续，按图页上升气流，不在第一处换气就收手。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 171.241,
+      "kind": "tap",
+      "set": {
+        "line": 178.357,
+        "kind": "hit",
+        "label": "里打",
+        "at": 178.801,
+        "end": 197.662
+      },
+      "basis": "待尾部无词和声退去，键盘回归后换平敲。结尾随最后一组切分收手，单音回声留白。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    }
+  ]
 }

@@ -247,6 +247,7 @@ body:has(.dock.mini:not([hidden])) #landing{padding-bottom:calc(var(--dock) + 12
   .track .arrowTiny{top:50%;bottom:auto;right:15px;translate:0 -50%;width:28px;height:28px}
 }
 @media(max-width:360px){
+  .lab small{display:none}
   .showPick strong{font-size:14px}
   .showPick small{font-size:11px}
   .faces{width:20.8cqw;top:6cqw;gap:2cqw}.unitKey{aspect-ratio:1.92}

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-286",
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=2122283435",
   "lyrics": "https://music.163.com/api/song/lyric?id=2122283435&lv=-1",
   "draft": [
@@ -19,7 +19,7 @@
     {
       "id": "audio",
       "url": "assets/pjsk-286_Hello, Worker.m4a",
-      "note": "开头木质短音随鼓组变化，未当作拍手。前奏和过门各排十四、十声里跳，间奏的吉他主旋律用前挥。尾声先留给独唱，后半再起，吉他短击处收棒。"
+      "note": "按约 168 BPM 区分前奏十四次上击与尾奏短句。木质短击随鼓组变化，不独立拍掌。两处吉他间奏分别随拍前挥、缓抬，末段先等演唱退去。"
     },
     {
       "id": "words",
@@ -34,7 +34,7 @@
     {
       "id": "mikuouen",
       "url": "https://mikuouen.live/#song/2023-magical-mirai/23",
-      "note": "核对《Hello, Worker》图页左栏与两轮预副歌的缓抬范围。民间参考，依本站录音另定起止。"
+      "note": "开场后半与尾奏按图页 H，第一轮副歌后的短间奏改为前挥。第二轮主歌、长吉他段和后段叙述句依原图分开处理，尾声先留给人声。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-705",
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=3466543157",
   "lyrics": "https://music.163.com/api/song/lyric?id=3466543157&lv=-1",
   "draft": [
@@ -24,7 +24,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-705_ラズベリー＊モンスター.m4a",
-      "note": "后段连唱四次 Wow，约每 2.5 秒一次。收住最后一声，给下一句留换气。"
+      "note": "按约 192 BPM 和实际演奏定位，间奏十四声，末轮 Yeah 落下后按乐队后拍接十六声。报时按两位歌手各自入声，四次 Wow 保留约两秒半的间隔。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2020-expo-europe/0",
+      "note": "按图中黑字跟唱两处报时和四声 Wow。本站版开头「Bye LOVE」和 Ah 连续拉长，未照搬其下的器乐 H。首轮题名两次缓抬，末轮同词改为逐拍，尾奏从歌声结束后接 H。"
     }
   ]
 }

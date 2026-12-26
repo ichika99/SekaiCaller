@@ -117,11 +117,15 @@ function navigate(e: KeyboardEvent) {
 </template>
 
 <style scoped>
-.song-search { justify-content: flex-start; gap: 9px; width: clamp(230px, 29vw, 440px); padding: 0 9px 0 12px; color: #d6dcee; background: var(--panel-deep); border-color: #3b435e; }
+.song-search { justify-content: flex-start; gap: 9px; width: clamp(230px, 29vw, 440px); padding: 0 9px 0 12px; color: var(--ink); background: var(--panel-deep); border-color: var(--control-edge); }
 .song-search svg { color: var(--accent); }
 .search-count { font-size: 11px; color: var(--muted); }
-kbd { padding: 2px 5px; font-family: inherit; font-size: 11px; border: 1px solid #48506b; border-radius: 4px; background: #262c41; color: #c0c9e0; }
+kbd { padding: 2px 5px; font-family: inherit; font-size: 11px; border: 1px solid var(--control-edge); border-radius: 4px; background: var(--control); color: var(--secondary); }
 .song-search kbd { margin-left: auto; }
+@media (max-width: 600px) {
+  .song-search { width: auto; padding-inline: 8px; gap: 5px; }
+  .song-search kbd { display: none; }
+}
 .picker { width: min(590px, 94vw); margin: min(12vh, 110px) auto auto; }
 .picker-body { display: flex; flex-direction: column; max-height: min(76vh, 638px); }
 .query, .result-head, .result, footer { display: flex; align-items: center; gap: 12px; }
@@ -134,12 +138,12 @@ kbd { padding: 2px 5px; font-family: inherit; font-size: 11px; border: 1px solid
 .group { padding: 8px 10px 4px; color: var(--accent); }
 .results { overflow-y: auto; overscroll-behavior: contain; padding: 0 8px 8px; }
 .result { border-radius: 8px; padding: 7px 10px; cursor: pointer; border: 1px solid transparent; }
-.result[aria-selected=true] { background: #303c60; border-color: #54699e; }
-.result img { border-radius: 6px; background: #252b40; }
+.result[aria-selected=true] { background: var(--selected); border-color: var(--selected-edge); }
+.result img { border-radius: 6px; background: var(--control); }
 .identity { display: grid; min-width: 0; gap: 3px; flex: 1; }
 .identity > * { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .identity strong { font-size: 15px; }
-.identity span, .number { color: #b7c0d6; font-size: 12px; }
+.identity span, .number { color: var(--secondary); font-size: 12px; }
 .number { font-variant-numeric: tabular-nums; }
 .current { color: var(--loop); }
 .no-results { padding: 6% 0; text-align: center; color: var(--muted); font-size: 14px; }

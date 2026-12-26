@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-104",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=1358188100",
   "lyrics": "https://music.163.com/api/song/lyric?id=1358188100&lv=-1",
   "draft": [
@@ -14,7 +14,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-104_サンドリヨン 10th Anniversary.m4a",
-      "note": "舞会句两轮分开，后段对唱留在原声，最后的器乐余韵缓收。"
+      "note": "十周年版的引子要到 31.49 秒才有完整的低鼓。分别核两轮对唱的正拍和后拍，乐队尾声跟至终止式，不续挥尾响。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2021-magical-mirai/5",
+      "note": "用原版两轮舞会、换唱和钟声句对齐十周年版。保留本版加长引子，按实际鼓点安排后拍和逐拍，末段重唱前的句子单独前挥。"
     }
   ]
 }

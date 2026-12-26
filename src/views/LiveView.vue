@@ -60,10 +60,10 @@ function setlists(dates: Show[]) {
       previous?.show.slot === 'day' && s.slot === 'night' &&
       previous.show.city === s.city && previous.show.date === s.date && sameProgram(previous.show, s)
     ) {
-      previous.label = L.sharedSet
+      previous.label = L.value.sharedSet
       continue
     }
-    let label = L[s.slot]
+    let label = L.value[s.slot]
     if (s.series === 'thanks' && days.length > 1 && s.slot !== 'eve') {
       const day = format('festivalDay', days.indexOf(s.date) + 1)
       label = s.slot === 'specialLive' ? day : day + ' · ' + label
@@ -72,11 +72,13 @@ function setlists(dates: Show[]) {
   }
   return slots
 }
-const cards = [...byCard.values()]
-  .map((dates) => ({ first: dates[0], slots: setlists(dates) }))
-  .sort((a, b) => b.first.date.localeCompare(a.first.date))
+const cards = computed(() =>
+  [...byCard.values()]
+    .map((dates) => ({ first: dates[0], slots: setlists(dates) }))
+    .sort((a, b) => b.first.date.localeCompare(a.first.date)),
+)
 const years = computed(() => {
-  const matching = cards.filter(({ first }) => !series.value || series.value === first.series)
+  const matching = cards.value.filter(({ first }) => !series.value || series.value === first.series)
   return [...new Set(matching.map(({ first }) => yearOf(first)))]
 })
 function selectSeries(key: string) {
@@ -88,7 +90,7 @@ const groups = computed(() =>
     .filter((key) => !series.value || key === series.value)
     .map((key) => ({
       key,
-      cards: cards.filter(({ first }) => first.series === key && (!year.value || yearOf(first) === year.value)),
+      cards: cards.value.filter(({ first }) => first.series === key && (!year.value || yearOf(first) === year.value)),
     }))
     .filter((group) => group.cards.length),
 )

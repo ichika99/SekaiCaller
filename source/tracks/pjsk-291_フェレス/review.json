@@ -1,4 +1,132 @@
 {
   "draftSha256": "83dc23de9284df9edfcdb37efb157c79bb0295d010b93b075c26249cc0d41a45",
-  "changes": []
+  "changes": [
+    {
+      "at": 11.576,
+      "kind": "fast",
+      "set": {
+        "kind": "jump",
+        "label": "里跳",
+        "at": 12.116,
+        "end": 18.962,
+        "hits": [
+          12.116,
+          13.207,
+          14.298,
+          15.389,
+          16.48,
+          17.571,
+          18.661
+        ]
+      },
+      "basis": "完整乐队进来后按大拍的二、四拍上击，不追快速细分。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 72.666,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "英文四行仍是双向箭头，随大拍逐拍挥，声部只跟每句前面的两组标题词。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 90.666,
+      "kind": "raise",
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      },
+      "basis": "两次主唱之间的过门图中为前挥，先跟吉他短句。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 94.485,
+      "kind": "fast",
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      },
+      "basis": "过门后整段换唱继续前挥，不套首轮主歌的里打。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 103.212,
+      "kind": "hit",
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      },
+      "basis": "过门后整段换唱继续前挥，不套首轮主歌的里打。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 128.848,
+      "kind": "tap",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流"
+      },
+      "basis": "第二次预副歌有三行上升气流，保留到主唱准备进副歌。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 162.121,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "英文四行仍是双向箭头，随大拍逐拍挥，声部只跟每句前面的两组标题词。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 179.576,
+      "kind": "tap",
+      "set": {
+        "kind": "jump",
+        "label": "里跳",
+        "at": 180.122,
+        "end": 188.05,
+        "hits": [
+          180.122,
+          181.213,
+          182.304,
+          183.395,
+          184.486,
+          185.577,
+          186.667,
+          187.758
+        ]
+      },
+      "basis": "尾奏按低鼓交替的后拍八次，188.30 秒的强终止不补喊。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    }
+  ]
 }

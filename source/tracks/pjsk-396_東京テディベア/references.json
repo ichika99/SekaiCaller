@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-396",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=2714329475",
   "lyrics": "https://music.163.com/api/song/lyric?id=2714329475&lv=-1",
   "draft": [
@@ -14,12 +14,17 @@
     {
       "id": "audio",
       "url": "assets/pjsk-396_東京テディベア.m4a",
-      "note": "按四拍为一组对照首句弱起和两轮副歌。两处吉他过门各排十四声里跳，第二轮下沉后改缓抬，末段留出结束切断。"
+      "note": "204 BPM。前奏和第一间奏各十四声。末次吉他在长音落下后接十四个后拍，收在最后一段人声前，两轮英文尾句分别量取。"
     },
     {
       "id": "text",
       "url": "https://www.uta-net.com/song/375826/",
       "note": "对照 Leo/need 版核准「踵潰した」「心貫く」的日文字形。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2025-japan-tour/8",
+      "note": "两轮副歌黑字均只跟 I don’t know，保留 why not 领句。第一间奏和末次吉他段标 H，第二间奏前挥。手册末尾的另句在本站录音里没有。"
     }
   ]
 }

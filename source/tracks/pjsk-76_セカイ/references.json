@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-76",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=1914691467",
   "lyrics": "https://music.163.com/api/song/lyric?id=1914691467&lv=-1",
   "draft": [
@@ -14,7 +14,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-76_セカイ.m4a",
-      "note": "开头吉他随句抬起，复核两轮男声短答。尾奏鼓组结束后听完吉他，不再续挥。"
+      "note": "133 BPM。前奏、短间奏和尾奏各从鼓组进入后的反拍起喊，分别八、四、十二声，最后一次在吉他独奏脱离鼓组前收住。两处短答按本站歌声定位。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2025-japan-tour/27",
+      "note": "对照前后器乐 H 和两轮不同的副歌。开头等吉他长音之后进鼓，第二轮副歌按平敲，末轮前半先缓抬，两处 Yeah 随本版接唱。"
     }
   ]
 }

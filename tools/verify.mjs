@@ -31,8 +31,14 @@ for (const [kind, value] of Object.entries(settings)) {
   assert.equal(value.sound, ['jump','ppph','wave','clap'].includes(kind) ? true : null)
   if (isIntervalKind(kind)) assert(!Object.hasOwn(catalog.cueSfx.voices,kind))
 }
-for(const d of Object.values(dictionaries)){
-  for(const k of Object.keys(base))assert(d[k],k+' 缺少界面词条')
+for(const [locale,d] of Object.entries(dictionaries)){
+  for(const [k,value] of Object.entries(base)){
+    assert(d[k],locale+' 缺少界面词条 '+k)
+    if(typeof value==='string'){
+      assert.equal(typeof d[k],'string',locale+' 界面词条应为字符串 '+k)
+      assert.deepEqual(d[k].match(/\{n\}/g),value.match(/\{n\}/g),locale+' 占位符不匹配 '+k)
+    }
+  }
   for(const key of Object.keys(site.callGroups))assert(d['group.'+key],key+' 缺少应援大类名称')
   assert.deepEqual(Object.keys(d.calls).sort(),Object.keys(base.calls).sort())
   assert.equal(typeof d.sectionTitle,'string')

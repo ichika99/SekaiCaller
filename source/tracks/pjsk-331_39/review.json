@@ -1,4 +1,170 @@
 {
   "draftSha256": "2a53560dea95f8fcca916a7089672e711ad8bc9a266f097a978af974f49bac1f",
-  "changes": []
+  "changes": [
+    {
+      "at": 0.713,
+      "kind": "raise",
+      "set": {
+        "kind": "tap",
+        "label": "前挥"
+      },
+      "basis": "开头电子短音跟随单向箭头轻挥，乐队进入后保持正拍。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 15.446,
+      "kind": "tap",
+      "set": {
+        "kind": "hit",
+        "label": "里打",
+        "at": 15.786,
+        "end": 36.152
+      },
+      "basis": "第一轮两行主歌都按平敲，从强拍之后的下一拍送出。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 30.531,
+      "kind": "hit",
+      "set": {
+        "line": 36.326,
+        "kind": "tap",
+        "label": "前挥",
+        "at": 36.36
+      },
+      "basis": "「それでも」才转前挥，等到副歌再加密。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 66.536,
+      "kind": "jump",
+      "set": {
+        "kind": "tap",
+        "label": "前挥",
+        "at": 66.195,
+        "end": 80.987,
+        "hits": null
+      },
+      "basis": "首轮副歌后图中为前挥，不在吉他上叠加整段 Hai。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 81.276,
+      "kind": "hit",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流",
+        "at": 81.278,
+        "end": 91.332
+      },
+      "basis": "第二次自我介绍图中改为上升气流。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 97.731,
+      "kind": "tap",
+      "set": {
+        "line": 91.685,
+        "kind": "hit",
+        "label": "里打",
+        "at": 91.904,
+        "end": 121.774
+      },
+      "basis": "从「ワクワク」恢复平敲，延至道歉句之前。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 112.816,
+      "kind": "fast",
+      "set": {
+        "line": 121.902,
+        "kind": "raise",
+        "label": "上升气流",
+        "at": 121.936
+      },
+      "basis": "「ごめんね」起转为缓抬，和后续长句接起来。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 147.113,
+      "kind": "fast",
+      "set": {
+        "kind": "raise",
+        "label": "上升气流",
+        "end": 156.589
+      },
+      "basis": "再现副歌的第一行仍为缓抬，等到第二次接声才加速。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 166.306,
+      "kind": "tap",
+      "set": {
+        "kind": "fast",
+        "label": "快挥"
+      },
+      "basis": "尾声连续三行延续逐拍，致谢长音再放慢。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    },
+    {
+      "at": 187.216,
+      "kind": "jump",
+      "set": {
+        "kind": "tap",
+        "label": "前挥",
+        "at": 186.88,
+        "end": 197.653,
+        "hits": null
+      },
+      "basis": "末声之后按图中前挥跟住吉他，后半的终止式不补喊。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "b0794f8a-959d-5f68-bfc9-cd2e7016454e",
+      "cue": {
+        "line": 156.819,
+        "kind": "fast",
+        "label": "快挥",
+        "at": 156.714,
+        "end": 166.271
+      },
+      "basis": "第二个 39 前恢复快挥，短词跟唱在独立声部。",
+      "refs": [
+        "audio",
+        "mikuouen"
+      ]
+    }
+  ]
 }

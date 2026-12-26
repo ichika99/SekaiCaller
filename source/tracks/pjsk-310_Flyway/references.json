@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-310",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://www.bilibili.com/video/BV1b54y117oM/?p=94",
   "lyrics": "https://lrclib.net/api/get/9244205",
   "draft": [
@@ -14,7 +14,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-310_Flyway.m4a",
-      "note": "以首句弱起和两轮「凪いだり」复核视频起点。鼓组在副歌后抽离，两次短尾句都随旋律缓抬，最后一句唱完停手。"
+      "note": "按 190 BPM 的拍与半速听感复核。连续平敲不逐个标点。两次「凪いだり」都从抽空处随歌声缓抬，最后一句唱完停手。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2025-mmm/14",
+      "note": "图中大部分为后拍平敲。首尾两次短尾句配器撤下，按本站版继续缓抬。桥段两行上升气流，乐队回来后再切后拍，末音不补器乐。"
     }
   ]
 }

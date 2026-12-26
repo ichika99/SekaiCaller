@@ -1,6 +1,6 @@
 {
   "songId": "pjsk-536",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "recording": "https://music.163.com/song?id=2692010006",
   "lyrics": "https://music.163.com/api/song/lyric?id=2692010006&lv=-1",
   "draft": [
@@ -14,7 +14,12 @@
     {
       "id": "audio",
       "url": "assets/pjsk-536_Fire◎Flower (Rerec).m4a",
-      "note": "最后一轮末句伴奏撤掉，只跟声部，前一拍先收棒。"
+      "note": "175 BPM。按重录版重新听两轮主歌的后拍和副歌边界。桥段末字在吉他开始后仍响，190.30 秒后只接十声，最后一次合唱的末句保留纯声部。"
+    },
+    {
+      "id": "mikuouen",
+      "url": "https://mikuouen.live/#song/2025-japan-tour/4",
+      "note": "按原曲图页和六人 Rerec 版的词段对照。三处 Ah Oh 均保留四句，三轮题名接句延续逐拍。桥段单向前挥，吉他独奏只在拖音消退后接 H。"
     }
   ]
 }
