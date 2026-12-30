@@ -1,4 +1,4 @@
-import { reactive, watch } from 'vue'
+import { reactive, ref, watch } from 'vue'
 import { cueSfx, loadPref, pref } from './catalog'
 
 const defaults = cueSfx.defaults.cues
@@ -16,7 +16,10 @@ function loadSettings() {
 }
 
 export const cueSettings = reactive(loadSettings())
+export const replyRomaji = ref(loadPref('replyRomaji', '0') === '1')
 watch(cueSettings, () => pref('cues', JSON.stringify(cueSettings)))
+watch(replyRomaji, (v) => pref('replyRomaji', v ? '1' : '0'))
 export function resetCues() {
   Object.assign(cueSettings, structuredClone(defaults))
+  replyRomaji.value = false
 }

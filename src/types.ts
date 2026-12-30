@@ -40,10 +40,11 @@ export interface Section {
   at: number
   name: string
 }
+export type RomajiSpan = [start: number, end: number, reading: string]
 export interface Line {
   at: number
   text: string
-  romaji?: [start: number, end: number, reading: string][]
+  romaji?: RomajiSpan[]
 }
 export interface Cue {
   at: number
@@ -51,6 +52,7 @@ export interface Cue {
   line: number
   kind: string
   label: string
+  romaji?: RomajiSpan[]
   hits?: number[]
 }
 export interface Sheet {

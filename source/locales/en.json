@@ -355,5 +355,6 @@
   "sfxKind": "Cue",
   "sfxSilent": "No sound",
   "sfxReset": "Reset cues",
+  "replyRomaji": "Reply & sing romaji",
   "sfxHint": "Hidden cues stay silent and remember your sound choice."
 }

@@ -96,16 +96,22 @@ for(const id of available){
   const f='data/'+id+'.json'
   files.push(f)
   const {draft,reviewed,lines,duration,source:deployed,specialNoteHtml}=JSON.parse(read('dist/'+f))
-  for(const {text,romaji=[]} of lines){
+  const checkRomaji=(text,romaji=[],context)=>{
     let offset=0
-    const checkGap=end=>assert(!/[\p{sc=Han}\p{sc=Hiragana}\p{sc=Katakana}]/u.test(text.slice(offset,end)),id+' 缺少罗马音 '+text)
+    const checkGap=end=>assert(!/[\p{sc=Han}\p{sc=Hiragana}\p{sc=Katakana}]/u.test(text.slice(offset,end)),id+' 缺少罗马音 '+context+' '+text)
     for(const [start,end,reading] of romaji){
-      assert(Number.isInteger(start)&&Number.isInteger(end)&&offset<=start&&start<end&&end<=text.length,id+' 注音范围错误 '+text)
-      assert(/^[a-z']+$/.test(reading),id+' 注音格式错误 '+reading)
+      assert(Number.isInteger(start)&&Number.isInteger(end)&&offset<=start&&start<end&&end<=text.length,id+' 注音范围错误 '+context+' '+text)
+      assert(/^[a-z']+$/.test(reading),id+' 注音格式错误 '+context+' '+reading)
       checkGap(start)
       offset=end
     }
     checkGap(text.length)
+  }
+  for(const {text,romaji=[]} of lines)checkRomaji(text,romaji,'line')
+  for(const sheet of [draft,reviewed].filter(Boolean)){
+    for(const c of sheet.cues){
+      if(c.kind==='reply'||c.kind==='sing')checkRomaji(c.label,c.romaji ?? [],c.kind)
+    }
   }
   const revision=JSON.parse(read('source/tracks/'+encodeURIComponent(assetStem(songsById.get(id)))+'/review.json'))
   assert.equal(Boolean(reviewed),Boolean(revision.sections||revision.changes.length||revision.additions?.length),id+' 修订谱面输出不符')

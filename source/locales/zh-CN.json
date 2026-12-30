@@ -221,5 +221,6 @@
   "sfxKind": "应援类型",
   "sfxSilent": "无音效",
   "sfxReset": "恢复默认",
+  "replyRomaji": "回应／跟唱罗马音",
   "sfxHint": "隐藏标记时自动静音，保留音效选择。"
 }

@@ -1,8 +1,11 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { time, hitTimeline as cfg } from '../catalog'
-import { hits, position, seek } from '../player'
+import { replyRomaji } from '../cueSettings'
+import { hits, position, seek, sheet } from '../player'
+import { splitCueWords } from '../romaji'
 import { ppphWord } from '../editor/sheet-rules.mjs'
+import Icon from './Icon.vue'
 
 const bar = ref<HTMLElement>()
 const mobile = ref(false),
@@ -11,6 +14,53 @@ const win = computed(() => (mobile.value ? cfg.windowSec.mobile : cfg.windowSec.
 const start = computed(() => position.value - win.value * cfg.pastRatio)
 const translate = (t: number) =>
   'translate3d(' + (((t - start.value) * width.value) / win.value).toFixed(1) + 'px,0,0)'
+const vocalCues = computed(() =>
+  (sheet.value?.cues ?? [])
+    .filter((c) => c.kind === 'reply' || c.kind === 'sing')
+    .sort((a, b) => a.at - b.at),
+)
+const hasVocals = computed(() => vocalCues.value.length > 0)
+const activeCall = computed(() => {
+  const list = vocalCues.value
+  if (!list.length) return null
+  const t = position.value
+  const c =
+    list.findLast((r) => t >= r.at - 0.05 && t <= r.end) ??
+    list.find((r) => t >= r.at - 0.6 && t < r.at - 0.05) ??
+    list.findLast((r) => t > r.end && t <= r.end + 0.15)
+  if (!c) return null
+  const romaji = replyRomaji.value ? c.romaji : undefined
+  const rawWords = c.label.split(' ').filter(Boolean)
+  const multiHit = c.kind === 'reply' && Boolean(c.hits && c.hits.length === rawWords.length && c.hits.length > 1)
+  const words = splitCueWords(c.label, multiHit, romaji)
+  if (multiHit && c.hits) {
+    let activeIdx = -1
+    for (let i = 0; i < c.hits.length; i++) {
+      const next = c.hits[i + 1] ?? c.end + 0.15
+      if (t >= c.hits[i] - 0.05 && t < next) {
+        activeIdx = i
+        break
+      }
+    }
+    if (words.length > 6 && words.every((w) => w.text === words[0].text)) {
+      return {
+        kind: c.kind,
+        annotated: Boolean(romaji?.length),
+        repeated: { word: words[0], count: words.length, current: activeIdx >= 0 ? activeIdx + 1 : 0, on: activeIdx >= 0 },
+      }
+    }
+    return {
+      kind: c.kind,
+      annotated: Boolean(romaji?.length),
+      words: words.map((w, i) => ({ ...w, on: i === activeIdx })),
+    }
+  }
+  return {
+    kind: c.kind,
+    annotated: Boolean(romaji?.length),
+    words: [{ ...words[0], on: t >= c.at - 0.05 && t <= c.end }],
+  }
+})
 const ticks = computed(() => {
   const step = win.value <= 5 ? 1 : 2,
     items = []
@@ -91,7 +141,36 @@ function end(e: PointerEvent) {
 }
 </script>
 <template>
-  <div class="miniDock" :class="{ compact: mobile }">
+  <div class="miniDock" :class="{ compact: mobile, hasReplies: hasVocals, annotatedReplies: hasVocals && replyRomaji }">
+    <div v-if="hasVocals" class="miniReplies" :class="{ annotated: activeCall?.annotated }" aria-live="polite">
+      <template v-if="activeCall">
+        <Icon class="replyKind" :class="activeCall.kind" :name="activeCall.kind" :size="13" />
+        <span
+          v-if="activeCall.repeated"
+          class="replyWord"
+          :class="[activeCall.kind, { on: activeCall.repeated.on }]"
+          lang="ja"
+        >
+          <component v-for="(p, k) in activeCall.repeated.word.parts" :key="k" :is="p.reading ? 'ruby' : 'span'">
+            {{ p.text }}<rt v-if="p.reading" lang="ja-Latn" aria-hidden="true">{{ p.reading }}</rt>
+          </component>
+          {{ activeCall.repeated.current ? activeCall.repeated.current + '/' : '×' }}{{ activeCall.repeated.count }}
+        </span>
+        <span
+          v-else
+          v-for="(w, i) in activeCall.words"
+          :key="i"
+          class="replyWord"
+          :class="[activeCall.kind, { on: w.on }]"
+          lang="ja"
+        >
+          <component v-for="(p, k) in w.parts" :key="k" :is="p.reading ? 'ruby' : 'span'">
+            {{ p.text }}<rt v-if="p.reading" lang="ja-Latn" aria-hidden="true">{{ p.reading }}</rt>
+          </component>
+        </span>
+      </template>
+      <span v-else class="replyIdle">…</span>
+    </div>
     <div
       ref="bar"
       class="miniTrack"

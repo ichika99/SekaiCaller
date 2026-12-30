@@ -65,9 +65,18 @@ export function compileContent({dev=false,previous,dirty=new Set()}={}){
     const cached=dev && previous?.callsKey===callsKey && !dirty.has(stem) && previous.data.get(t.id)
     const sheet=cached && cached.duration===t.duration && cached.source===source
       ? cached : {...compileTrack(t,stem,calls),source}
-    if(sheet!==cached)for(const line of sheet.lines){
-      const romaji=romajiFor(line.text)
-      if(romaji.length)line.romaji=romaji
+    if(sheet!==cached){
+      for(const line of sheet.lines){
+        const romaji=romajiFor(line.text)
+        if(romaji.length)line.romaji=romaji
+      }
+      for(const part of [sheet.draft,sheet.reviewed].filter(Boolean)){
+        for(const cue of part.cues){
+          if(cue.kind!=='reply'&&cue.kind!=='sing')continue
+          const romaji=romajiFor(cue.label)
+          if(romaji.length)cue.romaji=romaji
+        }
+      }
     }
     data.set(t.id,sheet)
   }

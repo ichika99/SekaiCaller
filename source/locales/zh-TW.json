@@ -355,5 +355,6 @@
   "sfxKind": "應援類型",
   "sfxSilent": "無音效",
   "sfxReset": "還原預設值",
+  "replyRomaji": "回應／跟唱羅馬字",
   "sfxHint": "隱藏標記時會自動靜音，保留原本的音效設定。"
 }

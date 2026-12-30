@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { calls, time } from '../catalog'
+import { replyRomaji } from '../cueSettings'
 import { position, seek } from '../player'
+import { splitCueWords } from '../romaji'
 import { cuePoints } from '../editor/sheet-rules.mjs'
 import type { Cue } from '../types'
 
@@ -18,10 +20,11 @@ const points = computed(() => cuePoints(c))
 const start = computed(() => points.value[0] ?? c.at)
 const active = computed(() => position.value >= start.value && position.value < until)
 // Spaces only separate responses when the chart supplies separate hits.
-const words = computed(() => points.value.length > 1 ? c.label.split(' ') : [c.label])
+const romaji = computed(() => (c.kind === 'reply' && replyRomaji.value ? c.romaji : undefined))
+const words = computed(() => splitCueWords(c.label, points.value.length > 1, romaji.value))
 const repeated = computed(() => {
   if (c.kind !== 'reply' || points.value.length <= 6) return
-  if (words.value.every(word => word === words.value[0])) return words.value[0]
+  if (words.value.every(word => word.text === words.value[0].text)) return words.value[0]
 })
 const state = computed(() => {
   const t = position.value
@@ -60,11 +63,19 @@ const syllable = computed(() =>
         >
       </template>
       <template v-else-if="repeated"
-        ><em :class="{ saying: state === 'beat' }">{{ repeated }}</em>
+        ><em :class="{ saying: state === 'beat' }"
+          ><component v-for="(p, k) in repeated.parts" :key="k" :is="p.reading ? 'ruby' : 'span'"
+            >{{ p.text }}<rt v-if="p.reading" lang="ja-Latn" aria-hidden="true">{{ p.reading }}</rt></component
+          ></em
+        >
         {{ active ? (syllable ?? -1) + 1 + '/' : '×' }}{{ points.length }}</template
       ><template v-else
         ><template v-for="(word, i) in words" :key="i"
-          >{{ i ? ' ' : '' }}<em :class="{ saying: i === syllable }">{{ word }}</em></template
+          >{{ i ? ' ' : '' }}<em :class="{ saying: i === syllable }"
+            ><component v-for="(p, k) in word.parts" :key="k" :is="p.reading ? 'ruby' : 'span'"
+              >{{ p.text }}<rt v-if="p.reading" lang="ja-Latn" aria-hidden="true">{{ p.reading }}</rt></component
+            ></em
+          ></template
         ></template
       ></strong
     >

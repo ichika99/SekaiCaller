@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Icon from './Icon.vue'
-import { cueSettings, resetCues } from '../cueSettings'
+import { cueSettings, replyRomaji, resetCues } from '../cueSettings'
 import { L, calls } from '../catalog'
 import { mode, vol, sfxOffset, bumpLead, testSfx, audible } from '../useCueSfx'
 </script>
@@ -42,6 +42,19 @@ import { mode, vol, sfxOffset, bumpLead, testSfx, audible } from '../useCueSfx'
         <button type="button" class="sfxStep" data-do="sfxMore" :aria-label="L.sfxMore" @click="bumpLead(1)">
           +
         </button>
+      </div>
+    </div>
+    <div class="sfxRow">
+      <span>{{ L.replyRomaji }}</span>
+      <div class="sfxCtrl">
+        <button
+          type="button"
+          id="replyRomajiToggle"
+          role="switch"
+          :aria-checked="replyRomaji"
+          :aria-label="L.replyRomaji"
+          @click="replyRomaji = !replyRomaji"
+        ></button>
       </div>
     </div>
     <div class="sfxHint">
